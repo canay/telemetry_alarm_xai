@@ -1,0 +1,843 @@
+{
+ "schema_version": 1,
+ "operation_id": "f07-rb4-esa-adb-revision-20260926",
+ "created_at": "2026-09-28T04:26:06+03:00",
+ "run_id": "2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm",
+ "run_status": {
+  "at": "2026-09-28T01:25:38.264188+00:00",
+  "completed_units": 147,
+  "exit_code": 0,
+  "planned_units": 147,
+  "reason": "all planned units",
+  "run_id": "2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm",
+  "status": "COMPLETED"
+ },
+ "excluded_by_design": [
+  "arm/<set>/Z.f32 (standardized features)",
+  "arm/<set>/fits/*.joblib|*.pt (model binaries)",
+  "arm/prep/ (preparation caches)",
+  "arm/<set>/braw/ (raw deviation series; masses are stored)",
+  "pipeline source code (RUN/src, RUN/code_snapshot, RUN/code_delta_reviewed_20260926)"
+ ],
+ "counts": {
+  "files": 163,
+  "bytes": 2350133636
+ },
+ "files": [
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/grid.json",
+   "bytes": 121,
+   "sha256": "0a0a4fef15d16b0cad873ba59eb27ff72be6e08b204a69bd00a47d89c699ee16"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/meta.npz",
+   "bytes": 36179294,
+   "sha256": "38132d148fbe5902950de6a950145f8f22650e5c88861e5084cf9612ecef651d"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/stale.f32",
+   "bytes": 11782644,
+   "sha256": "2a292cd0fa0091fbd5d87003add5b8b3705c8b601742c3c28c482761b80f1186"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/stats.json",
+   "bytes": 13202,
+   "sha256": "afc27d3ff93404983c3315dbf9ee442566f2302986157b511cc7945cb6df2262"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "c8fbdf812f929982e7727a67897d0c058e0bfef8f08d835af88bcd18522fee92"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "896f14645f55cc0d88cab4d75aad5aee6186f449c5a3f383611aac1379a7b0b1"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "dbfe6e6dfe770b5e37301d0dfcff17f032639a4311ad5413f789939160d1d639"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "9cb47bc53e0dbaf30cf1fc554afe64a1cbf8da2024ed4780e94a0ebdca8e9d61"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "1d34bdbd2e5b1f069cdc89ad21b28230fdb74377aea6b6ae6223050305212c56"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "0913b4267fa4289ed4d31790831fc17f23c02c8cf79000905b3ee9fee18c7d88"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "f1558090aaa5fc599b9dc6ab6675535426068c744092209f17bdfbc2c7494b0e"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "08fe40dd83b2061eab9c2a63f71bc2645aa4b60a615d353610cb58e508a8be6d"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "30deb5905456e9c5e96a98ec4cc2a7eb215c14c78b986dbedef0f8e25c5e496c"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "cb3bd09e25ffdbf71950f2d5ba86891e3cd052105577b8f17c840bb021c10902"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "1b368ca5641dea20cd95f32e5cbcb72a00248a4724b7621c655a5a8db99c322e"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "66074d5e13c948e527569c6243c8eef140868b3fd60413062eccbc11b80fcb93"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "46bd47c67601a67945ef60eaa725b3e269b6780eed50459bc51485268ef4a591"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "fa3c22390661b3d07a8eb3d464681174a7ffcf8d7e99ad20a3eefe683d1f1b0b"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "f16a05ad5545e9a28019e180990f9cf3d9df0f088631e7c36d11d4ce9db6e682"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "9ffcb988692533a6d65944e114263f623165de36766857e6db1ae0975cc46ff1"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "1520826c3dd3a30f039ea8783815a3a20d3abc6ce23867cd4f3b136aa97ec374"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "f61c45366be3b0b6ada020c5478efe9c4d93ca3f247e03a5c8ac2ad5028592f0"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "dde38e1354cc49739c422ecbd39890cfa29bb7dd1f9b05abab630883643e293c"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "7a88462d2b59a49356b2aa7e08a70f6591aa70dda7fc732c31efdc6025887952"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "5b39849c264ade95b45292cae54bd6a9c7082678d4bf1433c103318f30e2208c"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "8f02c95d640803eeb7ab823c4c55f9468fbb4665bdcb03fefa1b499a0c2416ab"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "2e55a2b650cffc57deeec591bb5518926c870f5965c7895f0e8f4d85761e7fb5"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "5015b74b42fdf7cabfd7135d08582f2644913944ef8ff79f615acb869d27fc33"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "659accf7c229ab67675aefe1a6112768ce6b0e67efbc5f14d3384ae9c448ce31"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "1046dc76672681af263a6dea33c0ac0a20bdce60025c80b384766be1948f9b2a"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "414f36cce15b787091d99295493d80c1485008b3dc6562549de8d6319d2299ac"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "6c6227c892620689bfc70fff4766ca1643cdd2fc4e708d8ee7dac382dfbf800d"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "439a7b572a580bc8225cbaeac060c4c7a5dad824652117eee746b4675f86561f"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "d93eace9043d52dce01519f3b729274842ba04a0ae7476cd750289ebaee3bcaf"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "1cb03ee9e09cb32f2ce92904ff55194c46cbd1e873d7311ef0a3cc3300262c7f"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "a155de172bc1f9b633a19365f53417897f3726d5616ca66d00fd3fc375cd024c"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "9e03f438f42d27ec7f366614d4d377b901642b9a33de144ab1ff2762ff4f3ab0"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "c0075141498ff193a973d55245e82e025c2351ec8fdd21269010fc27774c212f"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "386d409ce6ab59b2731081ac1661f802f3c290cf920e83b00e59ab72ba1274c5"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "da3123696e0d74c517df9adcf54ce5257325bb4184037654dccfdc2cae212f2c"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/ae.npz",
+   "bytes": 89932561,
+   "sha256": "df13651daa74843e3caa6ed8778c5c799e5267896804f7c7a31ae2c8e1da6ccb"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/dtree.npz",
+   "bytes": 14694309,
+   "sha256": "bce1c2da6339cd667953454da4549ef6b1e8deddc94462067704b376dadfd9d6"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/hgb.npz",
+   "bytes": 62946933,
+   "sha256": "e9a2753a397e92325e16611da37b152a290233b690e1c67644297a02a6c6c5b6"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/iforest.npz",
+   "bytes": 199489557,
+   "sha256": "104ba23429ef7f9a1ef3ed9cbd042ca2f2cd72860bd9eb0253fc53cb8c02ecd7"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/lr.npz",
+   "bytes": 99672973,
+   "sha256": "2d58f40c61927f214c4bf631e548b32bca76de0545714f5b6f7d6239c46f5dde"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/pca.npz",
+   "bytes": 74362225,
+   "sha256": "04485f8201a824bef1f271ea7370ab683bd903a0f8e91112e908f6161ea2ce06"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_ae_r0.npz",
+   "bytes": 54053921,
+   "sha256": "8acdce78614dffb64d5fe1ccb7f59d2cdc8028298d3d0f834575949cabec8b69"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_ae_r1.npz",
+   "bytes": 54053921,
+   "sha256": "7e65d6215f5888a62bea5d2c84891c1b50da5afa601972a2faf0acb0ecc95d71"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_ae_r2.npz",
+   "bytes": 54053921,
+   "sha256": "e09afd311cbb8feb4561f671bc98c0ac602368bd10c7ca8af240da5751c24d26"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_dtree_r0.npz",
+   "bytes": 84183,
+   "sha256": "ce3047a711112647e9aa4d3fa4900a9e8b6685ee71fdfcbd4986613128312644"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_dtree_r1.npz",
+   "bytes": 84183,
+   "sha256": "becfc03ee79114df0b643b96000e80eaaaeedb2dd6e1c1959d7c3740cca07b35"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_dtree_r2.npz",
+   "bytes": 84183,
+   "sha256": "44a4bdba9ea292eba7937a8a000b6b1de71e123f116b39daa7af9e2df6a3bad0"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_hgb_r0.npz",
+   "bytes": 22395063,
+   "sha256": "017c0e14c2d176562f66912aad145eb87bfcc24c769f88d47c1c4917ab43b56d"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_hgb_r1.npz",
+   "bytes": 22395063,
+   "sha256": "0d53cd78b992fa5209562f0f833805f3292fbbc2917eae7d2558fb5dc340afba"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_hgb_r2.npz",
+   "bytes": 22395063,
+   "sha256": "650dc9be0ee7b85604130c050bd1614c9f1206d4e91ea968b51d9b57e78ac900"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_iforest_r0.npz",
+   "bytes": 89304087,
+   "sha256": "bcedd30307d54de4e0d12adb88623f26909d4cdbd37a6e97fb055f62c31d7a0b"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_iforest_r1.npz",
+   "bytes": 89304087,
+   "sha256": "eeab586fd5f3b1dddfeafbfd30b081e07843822aa0bb4615fce52a42ead535ac"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_iforest_r2.npz",
+   "bytes": 89304087,
+   "sha256": "d6dbc382eadde2f5a81ea87bce98097aa087544ce83f7db352d031e0fa9ea3bb"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_lr_r0.npz",
+   "bytes": 56376191,
+   "sha256": "3287499754b45b1f7025273aef2a50d4ef00967b3ae244b2173ea47bdfc9aab4"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_lr_r1.npz",
+   "bytes": 56376191,
+   "sha256": "e4c82e95229ef8b888312165cb4e3e43f99516becc0a45f9299ad544dadfa84c"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_lr_r2.npz",
+   "bytes": 56376191,
+   "sha256": "59c964803aa6b8e29236fe3a3c928903dd65013d041d6c8ad04fe40b5e0fac50"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_pca_r0.npz",
+   "bytes": 42700601,
+   "sha256": "21987e2254a05d672480aa6ae1e721d18c0478c17a54f6becaba030361d4ea95"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_pca_r1.npz",
+   "bytes": 42700601,
+   "sha256": "25740074d2efbfea8ac70cd8299c9e3f04d2804f195e27e64ad825cbc4a490cc"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_pca_r2.npz",
+   "bytes": 42700601,
+   "sha256": "5809d1f26356b956857168529eee1163ca68086bbabc29ffd4a6d5a1617579d3"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_ae.npz",
+   "bytes": 394532,
+   "sha256": "792d9655cb562208b445db07b0ac10245a111522ad89bf468cd76d0fb9993f59"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_dtree.npz",
+   "bytes": 95524,
+   "sha256": "e025febb583172ba933422083bd2c3d318cb8abda4753845147c76e437731705"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_hgb.npz",
+   "bytes": 263716,
+   "sha256": "b459f01e3d188aa395451bcc25c0c213bf970c117a664024a85c96fd0ee2ba60"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_iforest.npz",
+   "bytes": 408548,
+   "sha256": "f14b1d527f01b9ab5f02e85238be0d895e98dec95eb9899bc259e41a32cb4408"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_lr.npz",
+   "bytes": 357156,
+   "sha256": "48f52e809411743e4202401963e32121d6215738679d1e7c85c27e70b9644ca8"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_pca.npz",
+   "bytes": 385188,
+   "sha256": "f0f2c23647e5a04bcf32fee32b85679616a84f7cec5857b8c4c562c8f42a57e2"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/meta.npz",
+   "bytes": 36175758,
+   "sha256": "175dfd956dcbc72c36ccf776ded0da20ce489055acfa4ed73dfe8f7488d3d748"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/stale.f32",
+   "bytes": 11782644,
+   "sha256": "31e5215eacc5735a67092cb9dd8360757ef32bf762a6a72751d79bc484a68212"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/stats.json",
+   "bytes": 1762,
+   "sha256": "3ac9b6b2a74eb84ae9dabf715cc29959d76472d04775114eba9bb89994b69f1e"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "e046d0d933938c3d92e746d64e2f7f1ecb04a3462ef8fbffb65a7b3d4bfb4d33"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "08e4e10ca3a20044ed23781239f298a7f5eb79c83efd78db3b5bb061e1773281"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "546dc049958d4b153a7e2bc5e8d40a86e1c419e0194c4be6d7be2a7072f177c1"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "5d6c86a511f90d1aed965a35595336ab46344634505714a74c01ba5fa6013667"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "aac760dc3a854f96a107994024eacdf35b4f3b09cd372a128629bfb19c4abd8b"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "ab80ff97b9907e293148e8c1ade923a74f6457a6e4d2f5350fc77bc7d3726030"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "7e36aa61d355d7a335c5858b68010b3348d3b339b765d79763fce2548e256e6d"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "655239f6aa78e6431aefeb3819ce0eb745efc0361cdd67812efbe2c261455bb2"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "8b06c5a7ce10e71a97cb1214bb3d6db3ebb5ef0ca4a6493b1ee670660877b230"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "d16f52a689a4f11d6ac56813ce0f4ee776a8668fffc70e66509ab15c2ed6da98"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "fce36f9d4ae63f58a9d51fb924b088e52493d10dd59237e255d7e5b8ed6453ba"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "0b73a0b7d15c3cc83740a289b2917d91c70dfd1713fb5433e71a3e5bd81245a4"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "03d24b120f74bd264b1402d6b0debcf6f93d5c721abd7b4e545aca73241edb4a"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "d70db6199d787e15293439543d12021a99482d51531a40067973e6d4ae2f1952"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "5fcf6018884dc3f05ddca734165a5f686ce7525104bbe00bb82fe639a2fad156"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "47f04caa4ff427ef42f64cb4772a823a1592132c4fd37ee7fc57f5938e258b13"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "029a02f46aed9a70bbc18ff271a1c1f1d0211bb20da808400f0e6b413a312ff0"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "13b49c87f765c0149cfef2219db4642da49a7f5718c48432d762d204b87b3c42"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "c847b1eef8efff292f104391451a82e64812e1cd5fed81cb67157285b311beee"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "e0973a62212a23e5e5b7b74c16f6ad600713acf581b778e20d6d5c5165762c04"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "87202d4c19699133468ef7be5dec037337024988c3b1253aa85003a851cec074"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "90fa221287a642aa347d9ae445915633039bafeaf7e150991ae257e868ac8823"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "fc4ba65161f58ccc38686a302f5920f0ce1f1a02b9a8f9aa42e656dca258f4ce"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "abe51b9292d7b15a61fc6a4cf983c9629609cef0682eade2f30235850318f5e3"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "c47d161e13cd2d2b8831f05118c87fc06a4754e26321544606db218f7f3879a1"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "8259947b786d59966671b23243db9a3c76fdf2468ffdd09c0d9dbd07c282232f"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "94699377b2c85f98bb61da18ae15b19e93f61a0ea0977d08cd9453b64340a11b"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "f26fdfba70f3a2515437a0a93099db0a3dcfd46f6a5455d67feec7624dabf177"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "e6c81906dbc9f9b5b5e76f7771766bee761abb4d0f5fdab5564f4d25c95ee288"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "15de3d307d42d5a95e1f273a6aa28776ad33ad5ded642d12697d8ba66680013b"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r0.test.npy",
+   "bytes": 11782760,
+   "sha256": "d992d2184efa8cafb1c3962ed93e04fe3905d86338c55191149e04251c15c9fa"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r0.val.npy",
+   "bytes": 424040,
+   "sha256": "d18df38b4da818a5baf8ccac3d41221d75cd17a56f928387a33bc400ae26a537"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r1.test.npy",
+   "bytes": 11782760,
+   "sha256": "8bb6f2ec20a61475495c5d8a91d59ba25f44c4ba56bdba7ee12c9584c1ce4c70"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r1.val.npy",
+   "bytes": 424040,
+   "sha256": "2bcf3450932d586f01f394101d0784c07d882919c98e4fe722544018b3f9d334"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r2.test.npy",
+   "bytes": 11782760,
+   "sha256": "a040c18f2f3e040a430c6ca3108c6d3c2a3db4edde138edc9b4498d86cd6b34b"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r2.val.npy",
+   "bytes": 424040,
+   "sha256": "129660161c42a4878f3cc76e109dbca227bc7ecbe76ebbc22b0e61f7f566f1f2"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/ae.npz",
+   "bytes": 33176657,
+   "sha256": "2280ca6a3a3798c2d0f0e01cf1690ca1eeaed720abed8a7b3c23f29de94f8828"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/dtree.npz",
+   "bytes": 42272377,
+   "sha256": "76f408cf43e612c52e3d6b7aa52c4d874ad2b6894dd7f71e93c407aa2aefdb07"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/hgb.npz",
+   "bytes": 38667057,
+   "sha256": "414cf6c93a4388b9aa72163515d875cbed872fdda343dcc70ef1ad103be66758"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/iforest.npz",
+   "bytes": 29727685,
+   "sha256": "d367a137e76287b7829c826cb65499a7ad4b37ee45bf08fa228d6f55bcf53499"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/lr.npz",
+   "bytes": 46462709,
+   "sha256": "588acee8f2d95ab3af066961c9a14306e1f32d787baf12e70da8752970c7fe74"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/pca.npz",
+   "bytes": 16701993,
+   "sha256": "9028eb337a1b603f826415c057bb977353cb38899f10ffde5654290194d08f27"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_ae_r0.npz",
+   "bytes": 11222537,
+   "sha256": "78518271ad37728a96585065316a2b17135d8b5da65dbe71620c8d8d373ecf49"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_ae_r1.npz",
+   "bytes": 11222537,
+   "sha256": "cb53e07940f7da38e7a56b0b018503f802772e8c788b6960dc3d83398ea0ff7a"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_ae_r2.npz",
+   "bytes": 11222537,
+   "sha256": "0684cbfaefe74217f50d5cc24e759c3d45569aed7d567204b8261f98e54c4558"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_dtree_r0.npz",
+   "bytes": 8516159,
+   "sha256": "37fa62096fac1eaf59aa8921466c63ac25e5fd0029b192f611d6be8b238c6336"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_dtree_r1.npz",
+   "bytes": 8516159,
+   "sha256": "46dafe51186ec71eb70de98bec81853cf818bb78d572608ba4036e65a3a3c651"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_dtree_r2.npz",
+   "bytes": 8516159,
+   "sha256": "e40657294b7371fcb19cdadd9f048e7993c1ca4fbfc8acd318c1ddc7d5e914b4"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_hgb_r0.npz",
+   "bytes": 5237039,
+   "sha256": "42464fbfd5438fb0fafafbe50ee953ba4f26bcd18732adef4fb0865f83bf64ab"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_hgb_r1.npz",
+   "bytes": 5237039,
+   "sha256": "fa17ec0b820815f10ca1c7ba3fb67a949c016ce970ba4e38195415731a4720cf"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_hgb_r2.npz",
+   "bytes": 5237039,
+   "sha256": "d1c650abc9b9a7927b19d2429eb98c93d879884fa2c98b45a512d86b616d49f9"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_iforest_r0.npz",
+   "bytes": 6333719,
+   "sha256": "45b7d39c0012ee197e39c7d3aa31944199fee392869ad711caadf2ea12fea134"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_iforest_r1.npz",
+   "bytes": 6333719,
+   "sha256": "4575f3e2bbb458f00fc14fc478bd9a0331cb0e12b76a487fc54e13e8decbb4b7"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_iforest_r2.npz",
+   "bytes": 6333719,
+   "sha256": "9da6926023c6641beea698267456c8b9a475281f31491b2de091a1d79b21f16c"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_lr_r0.npz",
+   "bytes": 18448547,
+   "sha256": "b6900faf422acf20437f2d235c6acf1da957db9f2989383e6e9e64923fe5a345"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_lr_r1.npz",
+   "bytes": 18448547,
+   "sha256": "f56f4f908531d1af53951c492a19e3afc4eb185a660578bf3078a021200f2a11"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_lr_r2.npz",
+   "bytes": 18448547,
+   "sha256": "28b27403fd423b94d3a4d5b6d9c2cbfba81e37ebf45636de48fa06a4320f6c50"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_pca_r0.npz",
+   "bytes": 1533501,
+   "sha256": "527e81bf639a87c332a621af5083996b702b687412f37b02a097376b8752dad2"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_pca_r1.npz",
+   "bytes": 1533501,
+   "sha256": "16992d60e5b7d6e8ede77d4f96d702aaa1449b83c699bc203dd8a62225ef6ff9"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_pca_r2.npz",
+   "bytes": 1533501,
+   "sha256": "5b45bb232a6389c6b791247cdd067077f25b20856c3cbb36be42ad21c8aff615"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_ae.npz",
+   "bytes": 33828,
+   "sha256": "1ffe3e8e693bcb22416655813f0d860532071334e665c5da23231b8585789542"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_dtree.npz",
+   "bytes": 29732,
+   "sha256": "4582a169e646fd118812a3409c47510378674c54fed8a17e97d8ccd1f170dbb7"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_hgb.npz",
+   "bytes": 34340,
+   "sha256": "412ad81890356360e033e398c48669b8b7cc3bafe54c6347ca7fe958b851e444"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_iforest.npz",
+   "bytes": 33316,
+   "sha256": "8e6457244d0da0900dad74fc8fe739bd11bc8e20277b128a62e79982ccf94b54"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_lr.npz",
+   "bytes": 35364,
+   "sha256": "6595b14ed6e5427858923dc23df9beac7751249add7d8743851a02bd34a9faad"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_pca.npz",
+   "bytes": 33828,
+   "sha256": "72ed60c20e007a1148ed51b0434df214cec2be5d013ceb8155e8eb0d88410e25"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/meta/anomaly_types.csv",
+   "bytes": 13299,
+   "sha256": "e0cadee4ee9697c5ca8d4f9e81067454d7d7a00d063ee0de33cbc77660eec8bc"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/meta/channels.csv",
+   "bytes": 3782,
+   "sha256": "27a4d6819642effc2a590d49e5bd2c7a915c06a1eb78502c34bed055d1c76d5d"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/meta/labels.csv",
+   "bytes": 245564,
+   "sha256": "1564d630f1ec1387d699ec81531ce57118051a220c8b7cba050a446a652b9082"
+  },
+  {
+   "path": "C:/ESA_ADB_RAW/work/meta/telecommands.csv",
+   "bytes": 13176,
+   "sha256": "32519ed13c68067cfafeef0df9ac5f04aeaf534cf03e526ce9e76c02c2a5c09d"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 4563,
+   "sha256": "fe04fa7c95eda0487729881cd91ff497ea707b191c4bad0db145627f812e54f3"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 164807,
+   "sha256": "e3fe404136e07aba2c405584a477cdb56da0c52dd4d5ad656e273adf0101059f"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 11829,
+   "sha256": "0a9e392ec24ca48a5a9fba91b2e39cfdb3fdfc3e2998c054d2048343e52ee3d7"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 38922,
+   "sha256": "4dc090de3c8a04ff32f437fe306533265a75becaad6854a3e28e8d4d9b22fd08"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 3569,
+   "sha256": "266782b6a0bfe0d59ad710c49c4b98258962c42ffa67eaa2d063f692e8cd33f3"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 1179,
+   "sha256": "b0068498fb37c276f7d6ee1c71336a98492e4d94d03e5518301990b65cbbba57"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 2985,
+   "sha256": "a15af8664e18c5b02da8ea84eabb067d2693468463e44ed37518850742ab39c7"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 70529126,
+   "sha256": "44c2be55e80f0c0dc1ea783b6def6f683828c404757aa6ff72acdfea4cd8056d"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 605,
+   "sha256": "420cf2a79bda58509647111838e4091d832f81cf5d816cec581373bbe3acea91"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 293934,
+   "sha256": "417bb2c94210b286c3b427945e7b6d0d9b37782ec2a1e83bd781f805eabdd2d0"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 17027,
+   "sha256": "b18f9ebc2e9fc4e230296f54f17028f50261179218e5e2b5f675ea73a9dcf088"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 36427,
+   "sha256": "831a08db6df18be541b7ba010b2f3409c3e1eb5c5c7f32bb0ddf9d7d582ffcbb"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 768406,
+   "sha256": "63963e54b5e7a6307046131d11aa6dc65fb48c24c5a7772a23fade40315a1b20"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 17530,
+   "sha256": "8dbc3c2079a9cbec0e9a52dcf2dceb37e9435fcdfd1987224de180fa63da164c"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 3809,
+   "sha256": "bb02667cffdd2d61a55932480e8ef1d11bed956b1b0cd50451138af2375d83b3"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 1298,
+   "sha256": "5f4102954f631015813e7c43675b28996e0a5abf82b7b4f5644eb78c790626e6"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 3445,
+   "sha256": "3f1af8ea55d728b11b698e3812932a0fb0ccaa9e1e563bda5b1a32094561fcd4"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 43705344,
+   "sha256": "baedafd2deb7c20146382e6d145c78714634947100b3461932bf29a85aee91ef"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 625,
+   "sha256": "6082a47fc1f39d3139b03a6a5566048ef014f47448f8e8ec9556ce2bb1f537a2"
+  },
+  {
+   "path": "<controlled-workspace>",
+   "bytes": 43408,
+   "sha256": "bb15984da89c7763f3d0be44a02c5b758330207ecdd26b05ef274312fdcaed52"
+  }
+ ]
+}

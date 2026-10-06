@@ -1,6 +1,6 @@
-# When explanations help alarm review: Scenario-conditioned utility in spacecraft telemetry
+# Locating the fault is not ranking the alarm: Evaluating explanations against channel deviation in spacecraft telemetry
 
-Curated replication and public-freeze package for the study “When explanations help alarm review: Scenario-conditioned utility in spacecraft telemetry.”
+Curated replication and public-freeze package for the study “Locating the fault is not ranking the alarm: Evaluating explanations against channel deviation in spacecraft telemetry.”
 
 This repository separates anomaly detection, fault-channel salience, explanation stability, and operational alarm-review utility over aligned episodes. Release `v1.1.0` froze, before any confirmatory generation, the exact V4 scenario-heterogeneity protocol, code, seed range, five-condition decision rule, null calibrations, joint-power calculation, and provenance driver. The bundled V3 outputs are explicitly exploratory; they are not confirmatory evidence.
 

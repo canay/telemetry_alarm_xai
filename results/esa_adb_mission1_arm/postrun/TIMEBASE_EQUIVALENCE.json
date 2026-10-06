@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "run_id": "2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm",
+ "design_timebase": "esa_adb_mission1_anonymized_timeline_grid30s_window20_stride5",
+ "artifact_timebase": "esa_adb_mission1_anonymized_timeline_grid30s_window20_stride5",
+ "external_timebase": "esa_adb_mission1_anonymized_timeline_grid30s_window20_stride5",
+ "external_timebase_scope": "ESA-AD Mission1 labels.csv timestamps (ISO 8601 UTC on the dataset's anonymized timeline) mapped to integer nanoseconds on the same epoch as the 30 s grid",
+ "grid": {
+  "grid_end_ns": 1388534400000000000,
+  "grid_start_ns": 946684800000000000,
+  "n_grid": 14728321,
+  "n_windows": 2945661
+ },
+ "window": {
+  "samples": 20,
+  "stride": 5,
+  "span_seconds": 570
+ },
+ "boundaries_ns": {
+  "validation_start": 1159660800000000000,
+  "test_start": 1167609600000000000,
+  "drift_start": 1341100800000000000
+ },
+ "period_counts": {
+  "0": 1419837,
+  "1": 52989,
+  "2": 1472829,
+  "3": 6
+ },
+ "label_range_ns": {
+  "min_start": 950146276347000000,
+  "max_end": 1386312299943000000,
+  "rows": 3589,
+  "rows_inside_grid": 3589,
+  "informational": true
+ },
+ "checks": {
+  "primary_period_matches_rule": true,
+  "light_period_matches_rule": true,
+  "grid_start_on_30s": true,
+  "grid_end_on_30s": true,
+  "n_grid_matches_span": true,
+  "n_windows_rule": true,
+  "test_start_on_grid": true
+ },
+ "equivalent": true
+}

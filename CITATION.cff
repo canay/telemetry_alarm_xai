@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this replication package, please cite the associated article and this software release."
-title: "Replication package for From salience to decisions: A scenario-conditioned benchmark for explainable spacecraft-telemetry alarm review"
+title: "Replication package for Locating the fault is not ranking the alarm: Evaluating explanations against channel deviation in spacecraft telemetry"
 type: software
 authors:
   - family-names: Canay

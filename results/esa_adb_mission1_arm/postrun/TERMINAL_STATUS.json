@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "run_id": "2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm",
+ "status": "completed",
+ "exit_code": 0,
+ "terminal_at_utc": "2026-09-28T01:25:38.264188+00:00",
+ "planned_units": 147,
+ "completed_units": 147,
+ "unit_status_counts": {
+  "completed": 147
+ },
+ "source_status": {
+  "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/run_status.json",
+  "sha256": "3e678374d9e9c9eb84ac9462c294e825e05c7ddbf5fd1754c2e33e5157ccb589",
+  "value": {
+   "at": "2026-09-28T01:25:38.264188+00:00",
+   "completed_units": 147,
+   "exit_code": 0,
+   "planned_units": 147,
+   "reason": "all planned units",
+   "run_id": "2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm",
+   "status": "COMPLETED"
+  }
+ },
+ "attempts": [
+  {
+   "attempt": "post-freeze 1",
+   "started_at": "2026-09-26T22:22:49+03:00",
+   "ended_at": "2026-09-26T22:26:44+03:00",
+   "supervisor_rc": 3,
+   "terminal": {
+    "at": "2026-09-26T19:26:42.543583+00:00",
+    "completed_units": 63,
+    "exit_code": 3,
+    "planned_units": 147,
+    "reason": "resource ceiling before fit:primary:dtree:0: available 2653 MB, free 2.6 GB",
+    "run_id": "2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm",
+    "status": "FAILED"
+   },
+   "record": {
+    "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/logs/postfreeze_launch_record_attempt1.json",
+    "sha256": "bac8ee972425b76cdddd27781b350d58de4ad19beb442b8ed67a028db81bf939"
+   }
+  },
+  {
+   "attempt": "post-freeze 2 (validated resume)",
+   "started_at": "2026-09-28T03:28:35+03:00",
+   "resume_after_resource_ceiling": true,
+   "terminal": {
+    "at": "2026-09-28T01:25:38.264188+00:00",
+    "completed_units": 147,
+    "exit_code": 0,
+    "planned_units": 147,
+    "reason": "all planned units",
+    "run_id": "2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm",
+    "status": "COMPLETED"
+   },
+   "record": {
+    "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/logs/postfreeze_launch_record.json",
+    "sha256": "a07c4023a7c9efb484462bd00d6ae1f126cee54b2099ad6a8cea031fb95858ea"
+   }
+  }
+ ],
+ "note": "Derived record: the pipeline's own run_status.json writes upper-case COMPLETED; this file restates it in the lower-case vocabulary of the central freeze validator and binds the source by hash."
+}

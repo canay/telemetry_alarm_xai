@@ -1,0 +1,1469 @@
+set,model,event,category,class,subperiod,m,C,source,auroc,hit1,hit3,best_rank,r_precision,chance_hit1,chance_hit3,chance_rprec,peak_window,peak_stale,top_channel,top_guarded
+light,lr,id_116,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1532354,False,channel_43,False
+light,lr,id_116,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1532354,False,channel_41,False
+light,lr,id_116,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1532354,False,channel_41,False
+light,lr,id_116,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1532354,False,channel_43,False
+light,lr,id_117,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1547427,False,channel_41,False
+light,lr,id_117,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1547427,False,channel_45,False
+light,lr,id_117,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1547427,False,channel_41,False
+light,lr,id_117,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1547427,False,channel_41,False
+light,lr,id_118,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1554179,False,channel_46,False
+light,lr,id_118,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1554179,False,channel_46,False
+light,lr,id_118,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1554179,False,channel_41,False
+light,lr,id_118,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1554179,False,channel_42,False
+light,lr,id_121,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1627191,False,channel_43,False
+light,lr,id_121,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1627191,False,channel_43,False
+light,lr,id_121,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1627191,False,channel_43,False
+light,lr,id_121,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1627191,False,channel_42,False
+light,lr,id_122,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,lr,id_122,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,lr,id_122,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,lr,id_122,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,lr,id_123,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,lr,id_123,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,lr,id_123,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,lr,id_123,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,lr,id_124,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,lr,id_124,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,lr,id_124,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,lr,id_124,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,lr,id_125,Rare Event,class_2,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1680439,False,channel_43,False
+light,lr,id_125,Rare Event,class_2,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1680439,False,channel_43,False
+light,lr,id_125,Rare Event,class_2,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1680439,False,channel_43,False
+light,lr,id_125,Rare Event,class_2,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1680439,False,channel_43,False
+light,lr,id_128,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1767073,False,channel_43,False
+light,lr,id_128,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1767073,False,channel_46,False
+light,lr,id_128,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1767073,False,channel_41,False
+light,lr,id_128,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1767073,False,channel_43,False
+light,lr,id_129,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_44,False
+light,lr,id_129,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_44,False
+light,lr,id_129,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_44,False
+light,lr,id_129,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_44,False
+light,lr,id_130,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1814616,False,channel_46,False
+light,lr,id_130,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1814616,False,channel_45,False
+light,lr,id_130,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1814616,False,channel_46,False
+light,lr,id_130,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1814616,False,channel_46,False
+light,lr,id_132,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,lr,id_132,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,lr,id_132,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,lr,id_132,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,lr,id_133,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1934866,False,channel_43,False
+light,lr,id_133,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1934866,False,channel_43,False
+light,lr,id_133,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1934866,False,channel_44,False
+light,lr,id_133,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1934866,False,channel_41,False
+light,lr,id_134,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1977147,False,channel_43,False
+light,lr,id_134,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1977147,False,channel_41,False
+light,lr,id_134,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1977147,False,channel_41,False
+light,lr,id_134,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1977147,False,channel_41,False
+light,lr,id_136,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_43,False
+light,lr,id_136,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_43,False
+light,lr,id_136,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_43,False
+light,lr,id_136,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_45,False
+light,lr,id_138,Anomaly,class_15,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2059021,False,channel_43,False
+light,lr,id_138,Anomaly,class_15,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2059021,False,channel_43,False
+light,lr,id_138,Anomaly,class_15,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2059021,False,channel_43,False
+light,lr,id_138,Anomaly,class_15,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2059021,False,channel_44,False
+light,lr,id_139,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2091773,False,channel_43,False
+light,lr,id_139,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2091773,False,channel_43,False
+light,lr,id_139,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2091773,False,channel_45,False
+light,lr,id_139,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2091773,False,channel_43,False
+light,lr,id_14,Rare Event,class_4,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2843756,False,channel_46,False
+light,lr,id_14,Rare Event,class_4,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2843756,False,channel_46,False
+light,lr,id_14,Rare Event,class_4,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2843756,False,channel_46,False
+light,lr,id_14,Rare Event,class_4,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2843756,False,channel_43,False
+light,lr,id_140,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_44,False
+light,lr,id_140,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_41,False
+light,lr,id_140,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_44,False
+light,lr,id_140,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_44,False
+light,lr,id_142,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,lr,id_142,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,lr,id_142,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,lr,id_142,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,lr,id_145,Anomaly,class_22,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_43,False
+light,lr,id_145,Anomaly,class_22,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_43,False
+light,lr,id_145,Anomaly,class_22,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_41,False
+light,lr,id_145,Anomaly,class_22,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_43,False
+light,lr,id_147,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_45,False
+light,lr,id_147,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_45,False
+light,lr,id_147,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_41,False
+light,lr,id_147,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_41,False
+light,lr,id_149,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_43,False
+light,lr,id_149,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_43,False
+light,lr,id_149,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_43,False
+light,lr,id_149,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_43,False
+light,lr,id_15,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1538998,False,channel_43,False
+light,lr,id_15,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1538998,False,channel_46,False
+light,lr,id_15,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1538998,False,channel_41,False
+light,lr,id_15,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1538998,False,channel_43,False
+light,lr,id_150,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_42,False
+light,lr,id_150,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_42,False
+light,lr,id_150,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_42,False
+light,lr,id_150,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_42,False
+light,lr,id_153,Anomaly,class_17,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2330457,False,channel_43,False
+light,lr,id_153,Anomaly,class_17,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2330457,False,channel_43,False
+light,lr,id_153,Anomaly,class_17,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2330457,False,channel_45,False
+light,lr,id_153,Anomaly,class_17,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2330457,False,channel_43,False
+light,lr,id_154,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_46,False
+light,lr,id_154,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_46,False
+light,lr,id_154,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_41,False
+light,lr,id_154,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_43,False
+light,lr,id_155,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_45,False
+light,lr,id_155,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_42,False
+light,lr,id_155,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_45,False
+light,lr,id_155,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_43,False
+light,lr,id_157,Anomaly,class_17,pre_drift,5,6,native,0.8,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376751,False,channel_43,False
+light,lr,id_157,Anomaly,class_17,pre_drift,5,6,occlusion,0.4,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376751,False,channel_43,False
+light,lr,id_157,Anomaly,class_17,pre_drift,5,6,raw,0.8,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376751,False,channel_43,False
+light,lr,id_157,Anomaly,class_17,pre_drift,5,6,feature,0.6,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376751,False,channel_43,False
+light,lr,id_159,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2406023,False,channel_45,False
+light,lr,id_159,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2406023,False,channel_45,False
+light,lr,id_159,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2406023,False,channel_41,False
+light,lr,id_159,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2406023,False,channel_45,False
+light,lr,id_160,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2443292,False,channel_45,False
+light,lr,id_160,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2443292,False,channel_45,False
+light,lr,id_160,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2443292,False,channel_45,False
+light,lr,id_160,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2443292,False,channel_45,False
+light,lr,id_164,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2503133,False,channel_43,False
+light,lr,id_164,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2503133,False,channel_43,False
+light,lr,id_164,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2503133,False,channel_43,False
+light,lr,id_164,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2503133,False,channel_43,False
+light,lr,id_165,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_43,False
+light,lr,id_165,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_43,False
+light,lr,id_165,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_43,False
+light,lr,id_165,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_43,False
+light,lr,id_166,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2528150,False,channel_43,False
+light,lr,id_166,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2528150,False,channel_41,False
+light,lr,id_166,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2528150,False,channel_43,False
+light,lr,id_166,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2528150,False,channel_43,False
+light,lr,id_169,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2623647,False,channel_45,False
+light,lr,id_169,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2623647,False,channel_46,False
+light,lr,id_169,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2623647,False,channel_45,False
+light,lr,id_169,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2623647,False,channel_43,False
+light,lr,id_172,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2675847,False,channel_46,False
+light,lr,id_172,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2675847,False,channel_45,False
+light,lr,id_172,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2675847,False,channel_46,False
+light,lr,id_172,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2675847,False,channel_46,False
+light,lr,id_174,Rare Event,class_15,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2684641,False,channel_46,False
+light,lr,id_174,Rare Event,class_15,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2684641,False,channel_46,False
+light,lr,id_174,Rare Event,class_15,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2684641,False,channel_45,False
+light,lr,id_174,Rare Event,class_15,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2684641,False,channel_44,False
+light,lr,id_175,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2720752,False,channel_46,False
+light,lr,id_175,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2720752,False,channel_46,False
+light,lr,id_175,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2720752,False,channel_46,False
+light,lr,id_175,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2720752,False,channel_45,False
+light,lr,id_176,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2758455,False,channel_45,False
+light,lr,id_176,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2758455,False,channel_45,False
+light,lr,id_176,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2758455,False,channel_45,False
+light,lr,id_176,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2758455,False,channel_45,False
+light,lr,id_177,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2783061,False,channel_46,False
+light,lr,id_177,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2783061,False,channel_46,False
+light,lr,id_177,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2783061,False,channel_46,False
+light,lr,id_177,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2783061,False,channel_46,False
+light,lr,id_18,Anomaly,class_9,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1828024,False,channel_45,False
+light,lr,id_18,Anomaly,class_9,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1828024,False,channel_41,False
+light,lr,id_18,Anomaly,class_9,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1828024,False,channel_43,False
+light,lr,id_18,Anomaly,class_9,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1828024,False,channel_43,False
+light,lr,id_180,Rare Event,class_2,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_43,False
+light,lr,id_180,Rare Event,class_2,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_46,False
+light,lr,id_180,Rare Event,class_2,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_43,False
+light,lr,id_180,Rare Event,class_2,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_45,False
+light,lr,id_182,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2881776,False,channel_43,False
+light,lr,id_182,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2881776,False,channel_45,False
+light,lr,id_182,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2881776,False,channel_41,False
+light,lr,id_182,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2881776,False,channel_43,False
+light,lr,id_183,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,lr,id_183,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,lr,id_183,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,lr,id_183,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,lr,id_184,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,lr,id_184,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,lr,id_184,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,lr,id_184,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,lr,id_186,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,lr,id_186,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,lr,id_186,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,lr,id_186,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,lr,id_187,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,lr,id_187,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,lr,id_187,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,lr,id_187,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,lr,id_24,Rare Event,class_10,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2727951,False,channel_43,False
+light,lr,id_24,Rare Event,class_10,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2727951,False,channel_43,False
+light,lr,id_24,Rare Event,class_10,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2727951,False,channel_41,False
+light,lr,id_24,Rare Event,class_10,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2727951,False,channel_43,False
+light,lr,id_26,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,lr,id_26,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,lr,id_26,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,lr,id_26,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,lr,id_27,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_45,False
+light,lr,id_27,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_43,False
+light,lr,id_27,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_42,False
+light,lr,id_27,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_42,False
+light,lr,id_28,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1678540,False,channel_45,False
+light,lr,id_28,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1678540,False,channel_46,False
+light,lr,id_28,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1678540,False,channel_45,False
+light,lr,id_28,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1678540,False,channel_46,False
+light,lr,id_29,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1774478,False,channel_45,False
+light,lr,id_29,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1774478,False,channel_45,False
+light,lr,id_29,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1774478,False,channel_42,False
+light,lr,id_29,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1774478,False,channel_44,False
+light,lr,id_31,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1776269,False,channel_45,False
+light,lr,id_31,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1776269,False,channel_43,False
+light,lr,id_31,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1776269,False,channel_45,False
+light,lr,id_31,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1776269,False,channel_45,False
+light,lr,id_32,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1849470,False,channel_46,False
+light,lr,id_32,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1849470,False,channel_46,False
+light,lr,id_32,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1849470,False,channel_46,False
+light,lr,id_32,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1849470,False,channel_46,False
+light,lr,id_33,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1932232,False,channel_43,False
+light,lr,id_33,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1932232,False,channel_43,False
+light,lr,id_33,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1932232,False,channel_43,False
+light,lr,id_33,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1932232,False,channel_43,False
+light,lr,id_34,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1986532,False,channel_43,False
+light,lr,id_34,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1986532,False,channel_43,False
+light,lr,id_34,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1986532,False,channel_43,False
+light,lr,id_34,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1986532,False,channel_43,False
+light,lr,id_40,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2045147,False,channel_43,False
+light,lr,id_40,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2045147,False,channel_43,False
+light,lr,id_40,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2045147,False,channel_43,False
+light,lr,id_40,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2045147,False,channel_43,False
+light,lr,id_42,Anomaly,class_1,drift,1,6,native,0.4,0,0,4,0.0,0.16666666666666663,0.5,0.16666666666666666,2720890,False,channel_46,False
+light,lr,id_42,Anomaly,class_1,drift,1,6,occlusion,0.2,0,0,4,0.0,0.16666666666666663,0.5,0.16666666666666666,2720890,False,channel_44,False
+light,lr,id_42,Anomaly,class_1,drift,1,6,raw,1.0,1,1,1,1.0,0.16666666666666663,0.5,0.16666666666666666,2720890,False,channel_41,False
+light,lr,id_42,Anomaly,class_1,drift,1,6,feature,1.0,1,1,1,1.0,0.16666666666666663,0.5,0.16666666666666666,2720890,False,channel_41,False
+light,lr,id_44,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_45,False
+light,lr,id_44,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_43,False
+light,lr,id_44,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_41,False
+light,lr,id_44,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_41,False
+light,lr,id_47,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2141841,False,channel_45,False
+light,lr,id_47,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2141841,False,channel_46,False
+light,lr,id_47,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2141841,False,channel_45,False
+light,lr,id_47,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2141841,False,channel_46,False
+light,lr,id_48,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_43,False
+light,lr,id_48,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_43,False
+light,lr,id_48,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_43,False
+light,lr,id_48,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_41,False
+light,lr,id_49,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2476027,False,channel_43,False
+light,lr,id_49,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2476027,False,channel_43,False
+light,lr,id_49,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2476027,False,channel_43,False
+light,lr,id_49,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2476027,False,channel_46,False
+light,lr,id_50,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1593929,False,channel_43,False
+light,lr,id_50,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1593929,False,channel_43,False
+light,lr,id_50,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1593929,False,channel_46,False
+light,lr,id_50,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1593929,False,channel_46,False
+light,lr,id_51,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2444428,False,channel_45,False
+light,lr,id_51,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2444428,False,channel_46,False
+light,lr,id_51,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2444428,False,channel_45,False
+light,lr,id_51,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2444428,False,channel_45,False
+light,lr,id_55,Rare Event,class_16,pre_drift,3,6,native,0.7777777777777778,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379077,False,channel_43,False
+light,lr,id_55,Rare Event,class_16,pre_drift,3,6,occlusion,0.7777777777777778,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379077,False,channel_43,False
+light,lr,id_55,Rare Event,class_16,pre_drift,3,6,raw,0.6666666666666666,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379077,False,channel_43,False
+light,lr,id_55,Rare Event,class_16,pre_drift,3,6,feature,0.3333333333333333,0,1,2,0.3333333333333333,0.5,0.95,0.5,2379077,False,channel_44,False
+light,dtree,id_116,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1532354,False,channel_43,False
+light,dtree,id_116,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1532354,False,channel_43,False
+light,dtree,id_116,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1532354,False,channel_41,False
+light,dtree,id_116,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1532354,False,channel_43,False
+light,dtree,id_117,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1547366,False,channel_43,False
+light,dtree,id_117,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1547366,False,channel_43,False
+light,dtree,id_117,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1547366,False,channel_43,False
+light,dtree,id_117,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1547366,False,channel_45,False
+light,dtree,id_122,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1629215,False,channel_41,False
+light,dtree,id_122,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1629215,False,channel_41,False
+light,dtree,id_122,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1629215,False,channel_41,False
+light,dtree,id_122,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1629215,False,channel_41,False
+light,dtree,id_123,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1633715,False,channel_43,False
+light,dtree,id_123,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1633715,False,channel_43,False
+light,dtree,id_123,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1633715,False,channel_43,False
+light,dtree,id_123,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1633715,False,channel_42,False
+light,dtree,id_124,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1644934,False,channel_45,False
+light,dtree,id_124,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1644934,False,channel_45,False
+light,dtree,id_124,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1644934,False,channel_44,False
+light,dtree,id_124,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1644934,False,channel_44,False
+light,dtree,id_125,Rare Event,class_2,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1680422,False,channel_43,False
+light,dtree,id_125,Rare Event,class_2,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1680422,False,channel_43,False
+light,dtree,id_125,Rare Event,class_2,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1680422,False,channel_45,False
+light,dtree,id_125,Rare Event,class_2,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1680422,False,channel_45,False
+light,dtree,id_128,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1767238,False,channel_43,False
+light,dtree,id_128,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1767238,False,channel_43,False
+light,dtree,id_128,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1767238,False,channel_43,False
+light,dtree,id_128,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1767238,False,channel_44,False
+light,dtree,id_129,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_45,False
+light,dtree,id_129,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_45,False
+light,dtree,id_129,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_44,False
+light,dtree,id_129,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_44,False
+light,dtree,id_132,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,dtree,id_132,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,dtree,id_132,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,dtree,id_132,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,dtree,id_133,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1935042,False,channel_43,False
+light,dtree,id_133,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1935042,False,channel_43,False
+light,dtree,id_133,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1935042,False,channel_43,False
+light,dtree,id_133,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1935042,False,channel_46,False
+light,dtree,id_134,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1977147,False,channel_43,False
+light,dtree,id_134,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1977147,False,channel_43,False
+light,dtree,id_134,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1977147,False,channel_41,False
+light,dtree,id_134,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1977147,False,channel_41,False
+light,dtree,id_136,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2007269,False,channel_43,False
+light,dtree,id_136,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2007269,False,channel_43,False
+light,dtree,id_136,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2007269,False,channel_43,False
+light,dtree,id_136,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2007269,False,channel_45,False
+light,dtree,id_138,Anomaly,class_15,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2058211,False,channel_43,False
+light,dtree,id_138,Anomaly,class_15,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2058211,False,channel_43,False
+light,dtree,id_138,Anomaly,class_15,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2058211,False,channel_41,False
+light,dtree,id_138,Anomaly,class_15,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2058211,False,channel_43,False
+light,dtree,id_139,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2091769,False,channel_43,False
+light,dtree,id_139,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2091769,False,channel_43,False
+light,dtree,id_139,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2091769,False,channel_43,False
+light,dtree,id_139,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2091769,False,channel_41,False
+light,dtree,id_14,Rare Event,class_4,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2851414,False,channel_43,False
+light,dtree,id_14,Rare Event,class_4,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2851414,False,channel_43,False
+light,dtree,id_14,Rare Event,class_4,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2851414,False,channel_43,False
+light,dtree,id_14,Rare Event,class_4,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2851414,False,channel_43,False
+light,dtree,id_140,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_45,False
+light,dtree,id_140,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_41,False
+light,dtree,id_140,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_44,False
+light,dtree,id_140,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_44,False
+light,dtree,id_142,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,dtree,id_142,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,dtree,id_142,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,dtree,id_142,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,dtree,id_145,Anomaly,class_22,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_43,False
+light,dtree,id_145,Anomaly,class_22,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_43,False
+light,dtree,id_145,Anomaly,class_22,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_41,False
+light,dtree,id_145,Anomaly,class_22,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_43,False
+light,dtree,id_147,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2236573,False,channel_43,False
+light,dtree,id_147,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2236573,False,channel_43,False
+light,dtree,id_147,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2236573,False,channel_43,False
+light,dtree,id_147,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2236573,False,channel_45,False
+light,dtree,id_149,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_43,False
+light,dtree,id_149,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_43,False
+light,dtree,id_149,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_43,False
+light,dtree,id_149,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_43,False
+light,dtree,id_15,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1539070,False,channel_45,False
+light,dtree,id_15,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1539070,False,channel_45,False
+light,dtree,id_15,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1539070,False,channel_45,False
+light,dtree,id_15,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1539070,False,channel_41,False
+light,dtree,id_150,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2276198,False,channel_43,False
+light,dtree,id_150,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2276198,False,channel_43,False
+light,dtree,id_150,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2276198,False,channel_43,False
+light,dtree,id_150,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2276198,False,channel_43,False
+light,dtree,id_153,Anomaly,class_17,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2330470,False,channel_43,False
+light,dtree,id_153,Anomaly,class_17,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2330470,False,channel_43,False
+light,dtree,id_153,Anomaly,class_17,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2330470,False,channel_43,False
+light,dtree,id_153,Anomaly,class_17,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2330470,False,channel_41,False
+light,dtree,id_154,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2345371,False,channel_43,False
+light,dtree,id_154,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2345371,False,channel_43,False
+light,dtree,id_154,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2345371,False,channel_43,False
+light,dtree,id_154,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2345371,False,channel_45,False
+light,dtree,id_155,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2378273,False,channel_43,False
+light,dtree,id_155,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2378273,False,channel_43,False
+light,dtree,id_155,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2378273,False,channel_43,False
+light,dtree,id_155,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2378273,False,channel_44,False
+light,dtree,id_157,Anomaly,class_17,pre_drift,5,6,native,1.0,1,1,1,1.0,0.8333333333333334,1.0,0.8333333333333334,2376745,False,channel_43,False
+light,dtree,id_157,Anomaly,class_17,pre_drift,5,6,occlusion,0.7,1,1,1,1.0,0.8333333333333334,1.0,0.8333333333333334,2376745,False,channel_43,False
+light,dtree,id_157,Anomaly,class_17,pre_drift,5,6,raw,0.2,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376745,False,channel_43,False
+light,dtree,id_157,Anomaly,class_17,pre_drift,5,6,feature,0.6,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376745,False,channel_43,False
+light,dtree,id_159,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2406027,False,channel_43,False
+light,dtree,id_159,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2406027,False,channel_43,False
+light,dtree,id_159,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2406027,False,channel_43,False
+light,dtree,id_159,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2406027,False,channel_43,False
+light,dtree,id_160,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2443297,False,channel_43,False
+light,dtree,id_160,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2443297,False,channel_43,False
+light,dtree,id_160,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2443297,False,channel_43,False
+light,dtree,id_160,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2443297,False,channel_41,False
+light,dtree,id_164,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2503146,False,channel_43,False
+light,dtree,id_164,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2503146,False,channel_43,False
+light,dtree,id_164,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2503146,False,channel_43,False
+light,dtree,id_164,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2503146,False,channel_41,False
+light,dtree,id_165,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_43,False
+light,dtree,id_165,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_43,False
+light,dtree,id_165,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_43,False
+light,dtree,id_165,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_43,False
+light,dtree,id_166,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2528150,False,channel_43,False
+light,dtree,id_166,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2528150,False,channel_41,False
+light,dtree,id_166,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2528150,False,channel_43,False
+light,dtree,id_166,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2528150,False,channel_43,False
+light,dtree,id_169,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2623658,False,channel_43,False
+light,dtree,id_169,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2623658,False,channel_43,False
+light,dtree,id_169,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2623658,False,channel_43,False
+light,dtree,id_169,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2623658,False,channel_44,False
+light,dtree,id_174,Rare Event,class_15,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2684535,False,channel_43,False
+light,dtree,id_174,Rare Event,class_15,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2684535,False,channel_43,False
+light,dtree,id_174,Rare Event,class_15,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2684535,False,channel_43,False
+light,dtree,id_174,Rare Event,class_15,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2684535,False,channel_44,False
+light,dtree,id_175,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2720741,False,channel_43,False
+light,dtree,id_175,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2720741,False,channel_43,False
+light,dtree,id_175,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2720741,False,channel_43,False
+light,dtree,id_175,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2720741,False,channel_45,False
+light,dtree,id_176,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2758455,False,channel_45,False
+light,dtree,id_176,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2758455,False,channel_45,False
+light,dtree,id_176,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2758455,False,channel_45,False
+light,dtree,id_176,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2758455,False,channel_45,False
+light,dtree,id_18,Anomaly,class_9,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1827988,False,channel_43,False
+light,dtree,id_18,Anomaly,class_9,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1827988,False,channel_43,False
+light,dtree,id_18,Anomaly,class_9,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1827988,False,channel_41,False
+light,dtree,id_18,Anomaly,class_9,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1827988,False,channel_43,False
+light,dtree,id_180,Rare Event,class_2,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2863915,False,channel_43,False
+light,dtree,id_180,Rare Event,class_2,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2863915,False,channel_43,False
+light,dtree,id_180,Rare Event,class_2,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2863915,False,channel_43,False
+light,dtree,id_180,Rare Event,class_2,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2863915,False,channel_41,False
+light,dtree,id_182,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2881881,False,channel_43,False
+light,dtree,id_182,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2881881,False,channel_43,False
+light,dtree,id_182,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2881881,False,channel_43,False
+light,dtree,id_182,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2881881,False,channel_42,False
+light,dtree,id_183,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,dtree,id_183,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,dtree,id_183,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,dtree,id_183,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,dtree,id_184,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,dtree,id_184,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,dtree,id_184,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,dtree,id_184,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,dtree,id_186,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_45,False
+light,dtree,id_186,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_41,False
+light,dtree,id_186,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,dtree,id_186,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,dtree,id_187,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2921254,False,channel_45,False
+light,dtree,id_187,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2921254,False,channel_41,False
+light,dtree,id_187,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2921254,False,channel_44,False
+light,dtree,id_187,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2921254,False,channel_44,False
+light,dtree,id_24,Rare Event,class_10,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2727521,False,channel_43,False
+light,dtree,id_24,Rare Event,class_10,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2727521,False,channel_43,False
+light,dtree,id_24,Rare Event,class_10,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2727521,False,channel_43,False
+light,dtree,id_24,Rare Event,class_10,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2727521,False,channel_43,False
+light,dtree,id_33,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1932171,False,channel_43,False
+light,dtree,id_33,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1932171,False,channel_43,False
+light,dtree,id_33,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1932171,False,channel_43,False
+light,dtree,id_33,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1932171,False,channel_43,False
+light,dtree,id_34,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1986527,False,channel_43,False
+light,dtree,id_34,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1986527,False,channel_43,False
+light,dtree,id_34,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1986527,False,channel_43,False
+light,dtree,id_34,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1986527,False,channel_42,False
+light,dtree,id_40,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2045146,False,channel_43,False
+light,dtree,id_40,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2045146,False,channel_43,False
+light,dtree,id_40,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2045146,False,channel_43,False
+light,dtree,id_40,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2045146,False,channel_43,False
+light,dtree,id_42,Anomaly,class_1,drift,1,6,native,1.0,1,1,1,1.0,0.16666666666666663,0.5,0.16666666666666666,2720891,False,channel_41,False
+light,dtree,id_42,Anomaly,class_1,drift,1,6,occlusion,1.0,1,1,1,1.0,0.16666666666666663,0.5,0.16666666666666666,2720891,False,channel_41,False
+light,dtree,id_42,Anomaly,class_1,drift,1,6,raw,1.0,1,1,1,1.0,0.16666666666666663,0.5,0.16666666666666666,2720891,False,channel_41,False
+light,dtree,id_42,Anomaly,class_1,drift,1,6,feature,0.6,0,1,3,0.0,0.16666666666666663,0.5,0.16666666666666666,2720891,False,channel_42,False
+light,dtree,id_44,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2185777,False,channel_43,False
+light,dtree,id_44,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2185777,False,channel_43,False
+light,dtree,id_44,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2185777,False,channel_41,False
+light,dtree,id_44,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2185777,False,channel_43,False
+light,dtree,id_47,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2141892,False,channel_43,False
+light,dtree,id_47,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2141892,False,channel_43,False
+light,dtree,id_47,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2141892,False,channel_43,False
+light,dtree,id_47,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2141892,False,channel_45,False
+light,dtree,id_48,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2081388,False,channel_43,False
+light,dtree,id_48,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2081388,False,channel_43,False
+light,dtree,id_48,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2081388,False,channel_43,False
+light,dtree,id_48,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2081388,False,channel_44,False
+light,dtree,id_49,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2475864,False,channel_43,False
+light,dtree,id_49,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2475864,False,channel_43,False
+light,dtree,id_49,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2475864,False,channel_43,False
+light,dtree,id_49,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2475864,False,channel_41,False
+light,dtree,id_50,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1593931,False,channel_43,False
+light,dtree,id_50,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1593931,False,channel_43,False
+light,dtree,id_50,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1593931,False,channel_43,False
+light,dtree,id_50,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1593931,False,channel_42,False
+light,dtree,id_51,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2444534,False,channel_43,False
+light,dtree,id_51,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2444534,False,channel_43,False
+light,dtree,id_51,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2444534,False,channel_43,False
+light,dtree,id_51,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2444534,False,channel_43,False
+light,dtree,id_55,Rare Event,class_16,pre_drift,3,6,native,0.7777777777777778,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379078,False,channel_43,False
+light,dtree,id_55,Rare Event,class_16,pre_drift,3,6,occlusion,0.5555555555555556,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379078,False,channel_43,False
+light,dtree,id_55,Rare Event,class_16,pre_drift,3,6,raw,0.5555555555555556,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379078,False,channel_43,False
+light,dtree,id_55,Rare Event,class_16,pre_drift,3,6,feature,0.5555555555555556,1,1,1,0.3333333333333333,0.5,0.95,0.5,2379078,False,channel_41,False
+light,iforest,id_116,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1534098,False,channel_42,False
+light,iforest,id_116,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1534098,False,channel_46,False
+light,iforest,id_116,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1534098,False,channel_45,False
+light,iforest,id_116,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1534098,False,channel_41,False
+light,iforest,id_117,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_44,False
+light,iforest,id_117,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_41,False
+light,iforest,id_117,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_41,False
+light,iforest,id_117,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_43,False
+light,iforest,id_122,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1629213,False,channel_41,False
+light,iforest,id_122,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1629213,False,channel_41,False
+light,iforest,id_122,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1629213,False,channel_41,False
+light,iforest,id_122,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1629213,False,channel_41,False
+light,iforest,id_123,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,iforest,id_123,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,iforest,id_123,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,iforest,id_123,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,iforest,id_124,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_42,False
+light,iforest,id_124,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_42,False
+light,iforest,id_124,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,iforest,id_124,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,iforest,id_125,Rare Event,class_2,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_43,False
+light,iforest,id_125,Rare Event,class_2,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_43,False
+light,iforest,id_125,Rare Event,class_2,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_43,False
+light,iforest,id_125,Rare Event,class_2,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_41,False
+light,iforest,id_128,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1767073,False,channel_41,False
+light,iforest,id_128,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1767073,False,channel_44,False
+light,iforest,id_128,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1767073,False,channel_41,False
+light,iforest,id_128,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1767073,False,channel_43,False
+light,iforest,id_129,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_42,False
+light,iforest,id_129,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_46,False
+light,iforest,id_129,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_44,False
+light,iforest,id_129,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_44,False
+light,iforest,id_130,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_46,False
+light,iforest,id_130,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_46,False
+light,iforest,id_130,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_46,False
+light,iforest,id_130,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_46,False
+light,iforest,id_132,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1907026,False,channel_42,False
+light,iforest,id_132,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1907026,False,channel_42,False
+light,iforest,id_132,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1907026,False,channel_43,False
+light,iforest,id_132,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1907026,False,channel_43,False
+light,iforest,id_133,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_44,False
+light,iforest,id_133,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_44,False
+light,iforest,id_133,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_41,False
+light,iforest,id_133,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_41,False
+light,iforest,id_134,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1991604,False,channel_42,False
+light,iforest,id_134,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1991604,False,channel_46,False
+light,iforest,id_134,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1991604,False,channel_41,False
+light,iforest,id_134,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1991604,False,channel_43,False
+light,iforest,id_136,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2007267,False,channel_42,False
+light,iforest,id_136,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2007267,False,channel_42,False
+light,iforest,id_136,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2007267,False,channel_45,False
+light,iforest,id_136,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2007267,False,channel_45,False
+light,iforest,id_138,Anomaly,class_15,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_41,False
+light,iforest,id_138,Anomaly,class_15,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_41,False
+light,iforest,id_138,Anomaly,class_15,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_45,False
+light,iforest,id_138,Anomaly,class_15,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_41,False
+light,iforest,id_139,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2091783,False,channel_46,False
+light,iforest,id_139,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2091783,False,channel_46,False
+light,iforest,id_139,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2091783,False,channel_41,False
+light,iforest,id_139,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2091783,False,channel_43,False
+light,iforest,id_14,Rare Event,class_4,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2842930,False,channel_46,False
+light,iforest,id_14,Rare Event,class_4,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2842930,False,channel_46,False
+light,iforest,id_14,Rare Event,class_4,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2842930,False,channel_46,False
+light,iforest,id_14,Rare Event,class_4,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2842930,False,channel_46,False
+light,iforest,id_140,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2150231,False,channel_41,False
+light,iforest,id_140,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2150231,False,channel_44,False
+light,iforest,id_140,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2150231,False,channel_44,False
+light,iforest,id_140,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2150231,False,channel_44,False
+light,iforest,id_142,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_42,False
+light,iforest,id_142,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_42,False
+light,iforest,id_142,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,iforest,id_142,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,iforest,id_145,Anomaly,class_22,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2184884,False,channel_42,False
+light,iforest,id_145,Anomaly,class_22,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2184884,False,channel_44,False
+light,iforest,id_145,Anomaly,class_22,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2184884,False,channel_45,False
+light,iforest,id_145,Anomaly,class_22,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2184884,False,channel_43,False
+light,iforest,id_147,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_44,False
+light,iforest,id_147,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_44,False
+light,iforest,id_147,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_41,False
+light,iforest,id_147,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_41,False
+light,iforest,id_149,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_43,False
+light,iforest,id_149,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_46,False
+light,iforest,id_149,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_43,False
+light,iforest,id_149,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2247606,False,channel_43,False
+light,iforest,id_15,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1539069,False,channel_42,False
+light,iforest,id_15,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1539069,False,channel_46,False
+light,iforest,id_15,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1539069,False,channel_45,False
+light,iforest,id_15,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1539069,False,channel_41,False
+light,iforest,id_150,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_46,False
+light,iforest,id_150,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_46,False
+light,iforest,id_150,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_42,False
+light,iforest,id_150,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_42,False
+light,iforest,id_153,Anomaly,class_17,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2330779,False,channel_46,False
+light,iforest,id_153,Anomaly,class_17,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2330779,False,channel_45,False
+light,iforest,id_153,Anomaly,class_17,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2330779,False,channel_41,False
+light,iforest,id_153,Anomaly,class_17,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2330779,False,channel_45,False
+light,iforest,id_154,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2345437,False,channel_43,False
+light,iforest,id_154,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2345437,False,channel_46,False
+light,iforest,id_154,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2345437,False,channel_43,False
+light,iforest,id_154,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2345437,False,channel_43,False
+light,iforest,id_155,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2379549,False,channel_43,False
+light,iforest,id_155,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2379549,False,channel_43,False
+light,iforest,id_155,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2379549,False,channel_43,False
+light,iforest,id_155,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2379549,False,channel_44,False
+light,iforest,id_157,Anomaly,class_17,pre_drift,5,6,native,0.2,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2377022,False,channel_43,False
+light,iforest,id_157,Anomaly,class_17,pre_drift,5,6,occlusion,0.0,0,1,2,0.8,0.8333333333333334,1.0,0.8333333333333334,2377022,False,channel_46,False
+light,iforest,id_157,Anomaly,class_17,pre_drift,5,6,raw,0.6,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2377022,False,channel_45,False
+light,iforest,id_157,Anomaly,class_17,pre_drift,5,6,feature,0.2,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2377022,False,channel_43,False
+light,iforest,id_159,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_42,False
+light,iforest,id_159,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_42,False
+light,iforest,id_159,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_41,False
+light,iforest,id_159,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_45,False
+light,iforest,id_160,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2443292,False,channel_42,False
+light,iforest,id_160,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2443292,False,channel_42,False
+light,iforest,id_160,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2443292,False,channel_45,False
+light,iforest,id_160,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2443292,False,channel_45,False
+light,iforest,id_164,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2503142,False,channel_42,False
+light,iforest,id_164,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2503142,False,channel_42,False
+light,iforest,id_164,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2503142,False,channel_41,False
+light,iforest,id_164,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2503142,False,channel_45,False
+light,iforest,id_165,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_43,False
+light,iforest,id_165,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_41,False
+light,iforest,id_165,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_43,False
+light,iforest,id_165,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2522398,False,channel_43,False
+light,iforest,id_166,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_42,False
+light,iforest,id_166,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_42,False
+light,iforest,id_166,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,iforest,id_166,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,iforest,id_169,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2623652,False,channel_41,False
+light,iforest,id_169,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2623652,False,channel_41,False
+light,iforest,id_169,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2623652,False,channel_41,False
+light,iforest,id_169,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2623652,False,channel_41,False
+light,iforest,id_172,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2675846,False,channel_42,False
+light,iforest,id_172,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2675846,False,channel_42,False
+light,iforest,id_172,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2675846,False,channel_46,False
+light,iforest,id_172,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2675846,False,channel_46,False
+light,iforest,id_174,Rare Event,class_15,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2685358,False,channel_44,False
+light,iforest,id_174,Rare Event,class_15,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2685358,False,channel_46,False
+light,iforest,id_174,Rare Event,class_15,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2685358,False,channel_43,False
+light,iforest,id_174,Rare Event,class_15,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2685358,False,channel_44,False
+light,iforest,id_175,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_42,False
+light,iforest,id_175,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_42,False
+light,iforest,id_175,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_46,False
+light,iforest,id_175,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_45,False
+light,iforest,id_176,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_42,False
+light,iforest,id_176,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_42,False
+light,iforest,id_176,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,iforest,id_176,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,iforest,id_177,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2783060,False,channel_46,False
+light,iforest,id_177,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2783060,False,channel_42,False
+light,iforest,id_177,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2783060,False,channel_46,False
+light,iforest,id_177,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2783060,False,channel_46,False
+light,iforest,id_18,Anomaly,class_9,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1828024,False,channel_42,False
+light,iforest,id_18,Anomaly,class_9,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1828024,False,channel_46,False
+light,iforest,id_18,Anomaly,class_9,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1828024,False,channel_43,False
+light,iforest,id_18,Anomaly,class_9,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1828024,False,channel_43,False
+light,iforest,id_180,Rare Event,class_2,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_42,False
+light,iforest,id_180,Rare Event,class_2,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_42,False
+light,iforest,id_180,Rare Event,class_2,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_43,False
+light,iforest,id_180,Rare Event,class_2,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_45,False
+light,iforest,id_182,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_42,False
+light,iforest,id_182,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_42,False
+light,iforest,id_182,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_44,False
+light,iforest,id_182,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_45,False
+light,iforest,id_183,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2878140,False,channel_42,False
+light,iforest,id_183,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2878140,False,channel_42,False
+light,iforest,id_183,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2878140,False,channel_43,False
+light,iforest,id_183,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2878140,False,channel_43,False
+light,iforest,id_184,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,iforest,id_184,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_46,False
+light,iforest,id_184,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,iforest,id_184,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,iforest,id_186,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_41,False
+light,iforest,id_186,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_41,False
+light,iforest,id_186,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,iforest,id_186,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,iforest,id_187,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_41,False
+light,iforest,id_187,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_41,False
+light,iforest,id_187,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,iforest,id_187,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,iforest,id_26,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,iforest,id_26,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,iforest,id_26,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,iforest,id_26,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,iforest,id_27,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1644817,False,channel_42,False
+light,iforest,id_27,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1644817,False,channel_42,False
+light,iforest,id_27,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1644817,False,channel_42,False
+light,iforest,id_27,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1644817,False,channel_42,False
+light,iforest,id_28,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1678528,False,channel_41,False
+light,iforest,id_28,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1678528,False,channel_41,False
+light,iforest,id_28,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1678528,False,channel_41,False
+light,iforest,id_28,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1678528,False,channel_42,False
+light,iforest,id_29,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_44,False
+light,iforest,id_29,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_44,False
+light,iforest,id_29,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_44,False
+light,iforest,id_29,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_44,False
+light,iforest,id_31,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1776201,False,channel_42,False
+light,iforest,id_31,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1776201,False,channel_42,False
+light,iforest,id_31,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1776201,False,channel_43,False
+light,iforest,id_31,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1776201,False,channel_41,False
+light,iforest,id_32,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1849482,False,channel_42,False
+light,iforest,id_32,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1849482,False,channel_42,False
+light,iforest,id_32,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1849482,False,channel_43,False
+light,iforest,id_32,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1849482,False,channel_42,False
+light,iforest,id_33,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1932232,False,channel_46,False
+light,iforest,id_33,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1932232,False,channel_46,False
+light,iforest,id_33,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1932232,False,channel_43,False
+light,iforest,id_33,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1932232,False,channel_43,False
+light,iforest,id_34,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1986611,False,channel_44,False
+light,iforest,id_34,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1986611,False,channel_43,False
+light,iforest,id_34,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1986611,False,channel_45,False
+light,iforest,id_34,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1986611,False,channel_44,False
+light,iforest,id_40,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2045147,False,channel_43,False
+light,iforest,id_40,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2045147,False,channel_41,False
+light,iforest,id_40,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2045147,False,channel_43,False
+light,iforest,id_40,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2045147,False,channel_43,False
+light,iforest,id_44,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_44,False
+light,iforest,id_44,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_44,False
+light,iforest,id_44,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_41,False
+light,iforest,id_44,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_41,False
+light,iforest,id_47,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2141893,False,channel_42,False
+light,iforest,id_47,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2141893,False,channel_42,False
+light,iforest,id_47,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2141893,False,channel_43,False
+light,iforest,id_47,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2141893,False,channel_42,False
+light,iforest,id_48,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_41,False
+light,iforest,id_48,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_41,False
+light,iforest,id_48,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_43,False
+light,iforest,id_48,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_41,False
+light,iforest,id_49,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2475932,False,channel_44,False
+light,iforest,id_49,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2475932,False,channel_44,False
+light,iforest,id_49,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2475932,False,channel_45,False
+light,iforest,id_49,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2475932,False,channel_44,False
+light,iforest,id_50,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1593929,False,channel_46,False
+light,iforest,id_50,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1593929,False,channel_46,False
+light,iforest,id_50,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1593929,False,channel_46,False
+light,iforest,id_50,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1593929,False,channel_46,False
+light,iforest,id_51,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2444459,False,channel_45,False
+light,iforest,id_51,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2444459,False,channel_45,False
+light,iforest,id_51,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2444459,False,channel_43,False
+light,iforest,id_51,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2444459,False,channel_45,False
+light,iforest,id_55,Rare Event,class_16,pre_drift,3,6,native,0.4444444444444444,1,1,1,0.3333333333333333,0.5,0.95,0.5,2379079,False,channel_41,False
+light,iforest,id_55,Rare Event,class_16,pre_drift,3,6,occlusion,0.3333333333333333,0,1,2,0.3333333333333333,0.5,0.95,0.5,2379079,False,channel_42,False
+light,iforest,id_55,Rare Event,class_16,pre_drift,3,6,raw,0.5555555555555556,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379079,False,channel_43,False
+light,iforest,id_55,Rare Event,class_16,pre_drift,3,6,feature,0.5555555555555556,1,1,1,0.3333333333333333,0.5,0.95,0.5,2379079,False,channel_41,False
+light,hgb,id_116,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1533301,False,channel_43,False
+light,hgb,id_116,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1533301,False,channel_43,False
+light,hgb,id_116,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1533301,False,channel_43,False
+light,hgb,id_116,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1533301,False,channel_43,False
+light,hgb,id_117,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_41,False
+light,hgb,id_117,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_41,False
+light,hgb,id_117,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_41,False
+light,hgb,id_117,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_43,False
+light,hgb,id_122,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_45,False
+light,hgb,id_122,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_45,False
+light,hgb,id_122,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,hgb,id_122,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,hgb,id_123,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1635541,False,channel_43,False
+light,hgb,id_123,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1635541,False,channel_43,False
+light,hgb,id_123,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1635541,False,channel_43,False
+light,hgb,id_123,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1635541,False,channel_41,False
+light,hgb,id_124,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_45,False
+light,hgb,id_124,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_45,False
+light,hgb,id_124,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,hgb,id_124,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,hgb,id_125,Rare Event,class_2,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1680421,False,channel_43,False
+light,hgb,id_125,Rare Event,class_2,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1680421,False,channel_43,False
+light,hgb,id_125,Rare Event,class_2,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1680421,False,channel_43,False
+light,hgb,id_125,Rare Event,class_2,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1680421,False,channel_45,False
+light,hgb,id_128,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1769949,False,channel_43,False
+light,hgb,id_128,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1769949,False,channel_43,False
+light,hgb,id_128,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1769949,False,channel_43,False
+light,hgb,id_128,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1769949,False,channel_41,False
+light,hgb,id_129,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_45,False
+light,hgb,id_129,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_45,False
+light,hgb,id_129,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_44,False
+light,hgb,id_129,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_44,False
+light,hgb,id_130,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_41,False
+light,hgb,id_130,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_41,False
+light,hgb,id_130,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_46,False
+light,hgb,id_130,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_46,False
+light,hgb,id_132,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1907026,False,channel_43,False
+light,hgb,id_132,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1907026,False,channel_45,False
+light,hgb,id_132,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1907026,False,channel_43,False
+light,hgb,id_132,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1907026,False,channel_43,False
+light,hgb,id_133,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1935963,False,channel_43,False
+light,hgb,id_133,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1935963,False,channel_43,False
+light,hgb,id_133,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1935963,False,channel_43,False
+light,hgb,id_133,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1935963,False,channel_43,False
+light,hgb,id_134,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1979928,False,channel_43,False
+light,hgb,id_134,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1979928,False,channel_43,False
+light,hgb,id_134,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1979928,False,channel_43,False
+light,hgb,id_134,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1979928,False,channel_43,False
+light,hgb,id_136,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2010055,False,channel_43,False
+light,hgb,id_136,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2010055,False,channel_43,False
+light,hgb,id_136,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2010055,False,channel_41,False
+light,hgb,id_136,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2010055,False,channel_41,False
+light,hgb,id_138,Anomaly,class_15,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2058272,False,channel_43,False
+light,hgb,id_138,Anomaly,class_15,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2058272,False,channel_43,False
+light,hgb,id_138,Anomaly,class_15,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2058272,False,channel_43,False
+light,hgb,id_138,Anomaly,class_15,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2058272,False,channel_41,False
+light,hgb,id_139,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2095933,False,channel_43,False
+light,hgb,id_139,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2095933,False,channel_43,False
+light,hgb,id_139,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2095933,False,channel_43,False
+light,hgb,id_139,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2095933,False,channel_43,False
+light,hgb,id_14,Rare Event,class_4,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2852729,False,channel_43,False
+light,hgb,id_14,Rare Event,class_4,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2852729,False,channel_43,False
+light,hgb,id_14,Rare Event,class_4,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2852729,False,channel_43,False
+light,hgb,id_14,Rare Event,class_4,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2852729,False,channel_44,False
+light,hgb,id_140,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2150234,False,channel_41,False
+light,hgb,id_140,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2150234,False,channel_41,False
+light,hgb,id_140,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2150234,False,channel_44,False
+light,hgb,id_140,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2150234,False,channel_44,False
+light,hgb,id_142,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,hgb,id_142,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_42,False
+light,hgb,id_142,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,hgb,id_142,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,hgb,id_145,Anomaly,class_22,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_43,False
+light,hgb,id_145,Anomaly,class_22,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_43,False
+light,hgb,id_145,Anomaly,class_22,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_41,False
+light,hgb,id_145,Anomaly,class_22,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_43,False
+light,hgb,id_147,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2240698,False,channel_43,False
+light,hgb,id_147,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2240698,False,channel_43,False
+light,hgb,id_147,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2240698,False,channel_41,False
+light,hgb,id_147,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2240698,False,channel_43,False
+light,hgb,id_149,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,hgb,id_149,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,hgb,id_149,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,hgb,id_149,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,hgb,id_15,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_41,False
+light,hgb,id_15,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_41,False
+light,hgb,id_15,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_41,False
+light,hgb,id_15,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_43,False
+light,hgb,id_150,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2276198,False,channel_43,False
+light,hgb,id_150,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2276198,False,channel_43,False
+light,hgb,id_150,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2276198,False,channel_43,False
+light,hgb,id_150,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2276198,False,channel_43,False
+light,hgb,id_153,Anomaly,class_17,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2330803,False,channel_43,False
+light,hgb,id_153,Anomaly,class_17,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2330803,False,channel_43,False
+light,hgb,id_153,Anomaly,class_17,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2330803,False,channel_43,False
+light,hgb,id_153,Anomaly,class_17,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2330803,False,channel_44,False
+light,hgb,id_154,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_43,False
+light,hgb,id_154,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_43,False
+light,hgb,id_154,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_41,False
+light,hgb,id_154,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_43,False
+light,hgb,id_155,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2379745,False,channel_43,False
+light,hgb,id_155,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2379745,False,channel_43,False
+light,hgb,id_155,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2379745,False,channel_41,False
+light,hgb,id_155,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2379745,False,channel_46,False
+light,hgb,id_157,Anomaly,class_17,pre_drift,5,6,native,0.6,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376785,False,channel_43,False
+light,hgb,id_157,Anomaly,class_17,pre_drift,5,6,occlusion,0.6,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376785,False,channel_43,False
+light,hgb,id_157,Anomaly,class_17,pre_drift,5,6,raw,0.6,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376785,False,channel_45,False
+light,hgb,id_157,Anomaly,class_17,pre_drift,5,6,feature,0.4,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376785,False,channel_43,False
+light,hgb,id_159,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2406674,False,channel_43,False
+light,hgb,id_159,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2406674,False,channel_43,False
+light,hgb,id_159,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2406674,False,channel_41,False
+light,hgb,id_159,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2406674,False,channel_44,False
+light,hgb,id_160,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2443294,False,channel_45,False
+light,hgb,id_160,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2443294,False,channel_45,False
+light,hgb,id_160,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2443294,False,channel_45,False
+light,hgb,id_160,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2443294,False,channel_45,False
+light,hgb,id_164,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2506369,False,channel_43,False
+light,hgb,id_164,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2506369,False,channel_43,False
+light,hgb,id_164,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2506369,False,channel_41,False
+light,hgb,id_164,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2506369,False,channel_43,False
+light,hgb,id_165,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,hgb,id_165,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,hgb,id_165,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,hgb,id_165,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,hgb,id_166,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_41,False
+light,hgb,id_166,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_41,False
+light,hgb,id_166,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,hgb,id_166,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,hgb,id_169,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2629927,False,channel_43,False
+light,hgb,id_169,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2629927,False,channel_41,False
+light,hgb,id_169,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2629927,False,channel_43,False
+light,hgb,id_169,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2629927,False,channel_43,False
+light,hgb,id_172,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2675846,False,channel_45,False
+light,hgb,id_172,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2675846,False,channel_45,False
+light,hgb,id_172,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2675846,False,channel_46,False
+light,hgb,id_172,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2675846,False,channel_46,False
+light,hgb,id_174,Rare Event,class_15,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2685021,False,channel_41,False
+light,hgb,id_174,Rare Event,class_15,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2685021,False,channel_41,False
+light,hgb,id_174,Rare Event,class_15,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2685021,False,channel_41,False
+light,hgb,id_174,Rare Event,class_15,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2685021,False,channel_43,False
+light,hgb,id_175,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2722232,False,channel_43,False
+light,hgb,id_175,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2722232,False,channel_43,False
+light,hgb,id_175,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2722232,False,channel_43,False
+light,hgb,id_175,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2722232,False,channel_46,False
+light,hgb,id_176,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,hgb,id_176,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_42,False
+light,hgb,id_176,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,hgb,id_176,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,hgb,id_177,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2783060,False,channel_43,False
+light,hgb,id_177,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2783060,False,channel_43,False
+light,hgb,id_177,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2783060,False,channel_46,False
+light,hgb,id_177,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2783060,False,channel_46,False
+light,hgb,id_18,Anomaly,class_9,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1827988,False,channel_43,False
+light,hgb,id_18,Anomaly,class_9,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1827988,False,channel_43,False
+light,hgb,id_18,Anomaly,class_9,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1827988,False,channel_41,False
+light,hgb,id_18,Anomaly,class_9,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1827988,False,channel_43,False
+light,hgb,id_180,Rare Event,class_2,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_41,False
+light,hgb,id_180,Rare Event,class_2,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_42,False
+light,hgb,id_180,Rare Event,class_2,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_43,False
+light,hgb,id_180,Rare Event,class_2,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_45,False
+light,hgb,id_182,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2882370,False,channel_43,False
+light,hgb,id_182,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2882370,False,channel_43,False
+light,hgb,id_182,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2882370,False,channel_43,False
+light,hgb,id_182,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2882370,False,channel_43,False
+light,hgb,id_183,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2878140,False,channel_43,False
+light,hgb,id_183,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2878140,False,channel_43,False
+light,hgb,id_183,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2878140,False,channel_43,False
+light,hgb,id_183,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2878140,False,channel_43,False
+light,hgb,id_184,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,hgb,id_184,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,hgb,id_184,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,hgb,id_184,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,hgb,id_186,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_41,False
+light,hgb,id_186,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_41,False
+light,hgb,id_186,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,hgb,id_186,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,hgb,id_187,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_41,False
+light,hgb,id_187,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_41,False
+light,hgb,id_187,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,hgb,id_187,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,hgb,id_24,Rare Event,class_10,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2727521,False,channel_43,False
+light,hgb,id_24,Rare Event,class_10,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2727521,False,channel_43,False
+light,hgb,id_24,Rare Event,class_10,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2727521,False,channel_43,False
+light,hgb,id_24,Rare Event,class_10,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2727521,False,channel_43,False
+light,hgb,id_26,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,hgb,id_26,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,hgb,id_26,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,hgb,id_26,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,hgb,id_27,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1644835,False,channel_45,False
+light,hgb,id_27,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1644835,False,channel_45,False
+light,hgb,id_27,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1644835,False,channel_41,False
+light,hgb,id_27,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1644835,False,channel_44,False
+light,hgb,id_28,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1678528,False,channel_45,False
+light,hgb,id_28,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1678528,False,channel_45,False
+light,hgb,id_28,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1678528,False,channel_41,False
+light,hgb,id_28,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1678528,False,channel_42,False
+light,hgb,id_29,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1774479,False,channel_43,False
+light,hgb,id_29,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1774479,False,channel_43,False
+light,hgb,id_29,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1774479,False,channel_42,False
+light,hgb,id_29,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1774479,False,channel_45,False
+light,hgb,id_31,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1776243,False,channel_43,False
+light,hgb,id_31,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1776243,False,channel_43,False
+light,hgb,id_31,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1776243,False,channel_43,False
+light,hgb,id_31,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1776243,False,channel_43,False
+light,hgb,id_32,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1849456,False,channel_45,False
+light,hgb,id_32,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1849456,False,channel_45,False
+light,hgb,id_32,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1849456,False,channel_41,False
+light,hgb,id_32,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1849456,False,channel_45,False
+light,hgb,id_33,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1932188,False,channel_41,False
+light,hgb,id_33,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1932188,False,channel_41,False
+light,hgb,id_33,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1932188,False,channel_41,False
+light,hgb,id_33,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1932188,False,channel_41,False
+light,hgb,id_34,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1986608,False,channel_43,False
+light,hgb,id_34,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1986608,False,channel_43,False
+light,hgb,id_34,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1986608,False,channel_45,False
+light,hgb,id_34,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1986608,False,channel_44,False
+light,hgb,id_40,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2045146,False,channel_43,False
+light,hgb,id_40,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2045146,False,channel_43,False
+light,hgb,id_40,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2045146,False,channel_43,False
+light,hgb,id_40,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2045146,False,channel_43,False
+light,hgb,id_42,Anomaly,class_1,drift,1,6,native,1.0,1,1,1,1.0,0.16666666666666663,0.5,0.16666666666666666,2720890,False,channel_41,False
+light,hgb,id_42,Anomaly,class_1,drift,1,6,occlusion,1.0,1,1,1,1.0,0.16666666666666663,0.5,0.16666666666666666,2720890,False,channel_41,False
+light,hgb,id_42,Anomaly,class_1,drift,1,6,raw,1.0,1,1,1,1.0,0.16666666666666663,0.5,0.16666666666666666,2720890,False,channel_41,False
+light,hgb,id_42,Anomaly,class_1,drift,1,6,feature,1.0,1,1,1,1.0,0.16666666666666663,0.5,0.16666666666666666,2720890,False,channel_41,False
+light,hgb,id_44,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2185777,False,channel_43,False
+light,hgb,id_44,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2185777,False,channel_43,False
+light,hgb,id_44,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2185777,False,channel_41,False
+light,hgb,id_44,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2185777,False,channel_43,False
+light,hgb,id_47,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2141916,False,channel_43,False
+light,hgb,id_47,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2141916,False,channel_43,False
+light,hgb,id_47,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2141916,False,channel_45,False
+light,hgb,id_47,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2141916,False,channel_46,False
+light,hgb,id_48,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2081505,False,channel_43,False
+light,hgb,id_48,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2081505,False,channel_43,False
+light,hgb,id_48,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2081505,False,channel_43,False
+light,hgb,id_48,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2081505,False,channel_43,False
+light,hgb,id_49,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2476020,False,channel_43,False
+light,hgb,id_49,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2476020,False,channel_43,False
+light,hgb,id_49,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2476020,False,channel_41,False
+light,hgb,id_49,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2476020,False,channel_43,False
+light,hgb,id_50,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1593928,False,channel_45,False
+light,hgb,id_50,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1593928,False,channel_43,False
+light,hgb,id_50,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1593928,False,channel_42,False
+light,hgb,id_50,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1593928,False,channel_42,False
+light,hgb,id_51,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2444539,False,channel_43,False
+light,hgb,id_51,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2444539,False,channel_43,False
+light,hgb,id_51,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2444539,False,channel_43,False
+light,hgb,id_51,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2444539,False,channel_46,False
+light,hgb,id_55,Rare Event,class_16,pre_drift,3,6,native,0.8888888888888888,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379077,False,channel_43,False
+light,hgb,id_55,Rare Event,class_16,pre_drift,3,6,occlusion,0.7222222222222222,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379077,False,channel_43,False
+light,hgb,id_55,Rare Event,class_16,pre_drift,3,6,raw,0.6666666666666666,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379077,False,channel_43,False
+light,hgb,id_55,Rare Event,class_16,pre_drift,3,6,feature,0.3333333333333333,0,1,2,0.3333333333333333,0.5,0.95,0.5,2379077,False,channel_44,False
+light,pca,id_116,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1532356,False,channel_43,False
+light,pca,id_116,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1532356,False,channel_43,False
+light,pca,id_116,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1532356,False,channel_43,False
+light,pca,id_116,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1532356,False,channel_43,False
+light,pca,id_117,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_44,False
+light,pca,id_117,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_43,False
+light,pca,id_117,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_41,False
+light,pca,id_117,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_43,False
+light,pca,id_121,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1627160,False,channel_46,False
+light,pca,id_121,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1627160,False,channel_46,False
+light,pca,id_121,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1627160,False,channel_46,False
+light,pca,id_121,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1627160,False,channel_44,False
+light,pca,id_122,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,pca,id_122,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,pca,id_122,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,pca,id_122,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,pca,id_123,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,pca,id_123,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,pca,id_123,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,pca,id_123,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,pca,id_124,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,pca,id_124,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,pca,id_124,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,pca,id_124,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,pca,id_125,Rare Event,class_2,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_41,False
+light,pca,id_125,Rare Event,class_2,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_41,False
+light,pca,id_125,Rare Event,class_2,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_43,False
+light,pca,id_125,Rare Event,class_2,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_41,False
+light,pca,id_128,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1767070,False,channel_43,False
+light,pca,id_128,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1767070,False,channel_43,False
+light,pca,id_128,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1767070,False,channel_45,False
+light,pca,id_128,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1767070,False,channel_45,False
+light,pca,id_129,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_44,False
+light,pca,id_129,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_44,False
+light,pca,id_129,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_44,False
+light,pca,id_129,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1801670,False,channel_44,False
+light,pca,id_130,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_46,False
+light,pca,id_130,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_46,False
+light,pca,id_130,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_46,False
+light,pca,id_130,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1814615,False,channel_46,False
+light,pca,id_132,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,pca,id_132,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,pca,id_132,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,pca,id_132,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,pca,id_133,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_41,False
+light,pca,id_133,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_44,False
+light,pca,id_133,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_41,False
+light,pca,id_133,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_41,False
+light,pca,id_134,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1977148,False,channel_43,False
+light,pca,id_134,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1977148,False,channel_45,False
+light,pca,id_134,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1977148,False,channel_41,False
+light,pca,id_134,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1977148,False,channel_41,False
+light,pca,id_136,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_41,False
+light,pca,id_136,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_45,False
+light,pca,id_136,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_43,False
+light,pca,id_136,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_45,False
+light,pca,id_138,Anomaly,class_15,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_41,False
+light,pca,id_138,Anomaly,class_15,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_46,False
+light,pca,id_138,Anomaly,class_15,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_45,False
+light,pca,id_138,Anomaly,class_15,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_41,False
+light,pca,id_139,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2091775,False,channel_41,False
+light,pca,id_139,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2091775,False,channel_44,False
+light,pca,id_139,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2091775,False,channel_45,False
+light,pca,id_139,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2091775,False,channel_41,False
+light,pca,id_14,Rare Event,class_4,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2839573,False,channel_43,False
+light,pca,id_14,Rare Event,class_4,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2839573,False,channel_42,False
+light,pca,id_14,Rare Event,class_4,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2839573,False,channel_46,False
+light,pca,id_14,Rare Event,class_4,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2839573,False,channel_42,False
+light,pca,id_140,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2150231,False,channel_44,False
+light,pca,id_140,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2150231,False,channel_44,False
+light,pca,id_140,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2150231,False,channel_44,False
+light,pca,id_140,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2150231,False,channel_44,False
+light,pca,id_142,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,pca,id_142,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,pca,id_142,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,pca,id_142,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,pca,id_145,Anomaly,class_22,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_43,False
+light,pca,id_145,Anomaly,class_22,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_45,False
+light,pca,id_145,Anomaly,class_22,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_41,False
+light,pca,id_145,Anomaly,class_22,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2183633,False,channel_43,False
+light,pca,id_147,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_45,False
+light,pca,id_147,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_45,False
+light,pca,id_147,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_41,False
+light,pca,id_147,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_41,False
+light,pca,id_149,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,pca,id_149,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,pca,id_149,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,pca,id_149,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,pca,id_15,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_43,False
+light,pca,id_15,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_43,False
+light,pca,id_15,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_41,False
+light,pca,id_15,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_43,False
+light,pca,id_150,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_42,False
+light,pca,id_150,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_42,False
+light,pca,id_150,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_42,False
+light,pca,id_150,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2276191,False,channel_42,False
+light,pca,id_153,Anomaly,class_17,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2330458,False,channel_41,False
+light,pca,id_153,Anomaly,class_17,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2330458,False,channel_43,False
+light,pca,id_153,Anomaly,class_17,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2330458,False,channel_45,False
+light,pca,id_153,Anomaly,class_17,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2330458,False,channel_43,False
+light,pca,id_154,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_43,False
+light,pca,id_154,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_45,False
+light,pca,id_154,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_41,False
+light,pca,id_154,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_43,False
+light,pca,id_155,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_43,False
+light,pca,id_155,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_43,False
+light,pca,id_155,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_45,False
+light,pca,id_155,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_43,False
+light,pca,id_157,Anomaly,class_17,pre_drift,5,6,native,0.8,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376752,False,channel_43,False
+light,pca,id_157,Anomaly,class_17,pre_drift,5,6,occlusion,0.8,1,1,1,1.0,0.8333333333333334,1.0,0.8333333333333334,2376752,False,channel_43,False
+light,pca,id_157,Anomaly,class_17,pre_drift,5,6,raw,0.4,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376752,False,channel_44,False
+light,pca,id_157,Anomaly,class_17,pre_drift,5,6,feature,0.4,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376752,False,channel_43,False
+light,pca,id_159,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_43,False
+light,pca,id_159,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_41,False
+light,pca,id_159,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_41,False
+light,pca,id_159,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_45,False
+light,pca,id_160,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2443295,False,channel_45,False
+light,pca,id_160,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2443295,False,channel_45,False
+light,pca,id_160,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2443295,False,channel_45,False
+light,pca,id_160,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2443295,False,channel_45,False
+light,pca,id_164,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2503144,False,channel_44,False
+light,pca,id_164,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2503144,False,channel_43,False
+light,pca,id_164,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2503144,False,channel_41,False
+light,pca,id_164,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2503144,False,channel_43,False
+light,pca,id_165,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,pca,id_165,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,pca,id_165,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,pca,id_165,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,pca,id_166,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,pca,id_166,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,pca,id_166,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,pca,id_166,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,pca,id_169,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2623653,False,channel_43,False
+light,pca,id_169,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2623653,False,channel_43,False
+light,pca,id_169,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2623653,False,channel_41,False
+light,pca,id_169,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2623653,False,channel_43,False
+light,pca,id_172,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2675849,False,channel_46,False
+light,pca,id_172,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2675849,False,channel_46,False
+light,pca,id_172,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2675849,False,channel_46,False
+light,pca,id_172,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2675849,False,channel_46,False
+light,pca,id_174,Rare Event,class_15,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2684526,False,channel_42,False
+light,pca,id_174,Rare Event,class_15,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2684526,False,channel_42,False
+light,pca,id_174,Rare Event,class_15,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2684526,False,channel_41,False
+light,pca,id_174,Rare Event,class_15,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2684526,False,channel_45,False
+light,pca,id_175,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_45,False
+light,pca,id_175,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_45,False
+light,pca,id_175,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_46,False
+light,pca,id_175,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_45,False
+light,pca,id_176,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,pca,id_176,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,pca,id_176,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,pca,id_176,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,pca,id_177,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2783063,False,channel_46,False
+light,pca,id_177,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2783063,False,channel_46,False
+light,pca,id_177,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2783063,False,channel_46,False
+light,pca,id_177,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2783063,False,channel_46,False
+light,pca,id_18,Anomaly,class_9,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1828025,False,channel_43,False
+light,pca,id_18,Anomaly,class_9,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1828025,False,channel_43,False
+light,pca,id_18,Anomaly,class_9,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1828025,False,channel_43,False
+light,pca,id_18,Anomaly,class_9,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1828025,False,channel_43,False
+light,pca,id_180,Rare Event,class_2,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2864235,False,channel_43,False
+light,pca,id_180,Rare Event,class_2,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2864235,False,channel_44,False
+light,pca,id_180,Rare Event,class_2,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2864235,False,channel_41,False
+light,pca,id_180,Rare Event,class_2,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2864235,False,channel_44,False
+light,pca,id_182,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_44,False
+light,pca,id_182,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_44,False
+light,pca,id_182,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_44,False
+light,pca,id_182,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_45,False
+light,pca,id_183,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,pca,id_183,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,pca,id_183,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,pca,id_183,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,pca,id_184,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,pca,id_184,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,pca,id_184,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,pca,id_184,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,pca,id_186,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,pca,id_186,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,pca,id_186,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,pca,id_186,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,pca,id_187,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,pca,id_187,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,pca,id_187,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,pca,id_187,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,pca,id_24,Rare Event,class_10,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2727950,False,channel_44,False
+light,pca,id_24,Rare Event,class_10,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2727950,False,channel_46,False
+light,pca,id_24,Rare Event,class_10,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2727950,False,channel_41,False
+light,pca,id_24,Rare Event,class_10,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2727950,False,channel_42,False
+light,pca,id_26,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,pca,id_26,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,pca,id_26,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,pca,id_26,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,pca,id_27,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_42,False
+light,pca,id_27,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_42,False
+light,pca,id_27,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_42,False
+light,pca,id_27,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_42,False
+light,pca,id_28,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1678564,False,channel_42,False
+light,pca,id_28,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1678564,False,channel_41,False
+light,pca,id_28,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1678564,False,channel_41,False
+light,pca,id_28,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1678564,False,channel_41,False
+light,pca,id_29,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_44,False
+light,pca,id_29,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_45,False
+light,pca,id_29,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_44,False
+light,pca,id_29,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_44,False
+light,pca,id_31,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1776220,False,channel_46,False
+light,pca,id_31,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1776220,False,channel_46,False
+light,pca,id_31,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1776220,False,channel_46,False
+light,pca,id_31,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1776220,False,channel_46,False
+light,pca,id_32,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1849483,False,channel_42,False
+light,pca,id_32,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1849483,False,channel_41,False
+light,pca,id_32,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1849483,False,channel_42,False
+light,pca,id_32,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1849483,False,channel_44,False
+light,pca,id_33,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1932233,False,channel_41,False
+light,pca,id_33,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1932233,False,channel_45,False
+light,pca,id_33,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1932233,False,channel_43,False
+light,pca,id_33,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1932233,False,channel_43,False
+light,pca,id_34,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1986612,False,channel_46,False
+light,pca,id_34,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1986612,False,channel_41,False
+light,pca,id_34,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1986612,False,channel_45,False
+light,pca,id_34,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1986612,False,channel_43,False
+light,pca,id_40,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2045148,False,channel_41,False
+light,pca,id_40,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2045148,False,channel_41,False
+light,pca,id_40,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2045148,False,channel_43,False
+light,pca,id_40,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2045148,False,channel_43,False
+light,pca,id_44,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_43,False
+light,pca,id_44,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_43,False
+light,pca,id_44,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_41,False
+light,pca,id_44,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_41,False
+light,pca,id_47,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2141841,False,channel_44,False
+light,pca,id_47,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2141841,False,channel_46,False
+light,pca,id_47,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2141841,False,channel_45,False
+light,pca,id_47,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2141841,False,channel_46,False
+light,pca,id_48,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2081419,False,channel_44,False
+light,pca,id_48,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2081419,False,channel_43,False
+light,pca,id_48,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2081419,False,channel_45,False
+light,pca,id_48,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2081419,False,channel_44,False
+light,pca,id_49,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2475821,False,channel_45,False
+light,pca,id_49,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2475821,False,channel_41,False
+light,pca,id_49,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2475821,False,channel_41,False
+light,pca,id_49,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2475821,False,channel_45,False
+light,pca,id_50,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1593898,False,channel_45,False
+light,pca,id_50,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1593898,False,channel_45,False
+light,pca,id_50,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1593898,False,channel_45,False
+light,pca,id_50,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1593898,False,channel_45,False
+light,pca,id_51,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2444427,False,channel_41,False
+light,pca,id_51,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2444427,False,channel_43,False
+light,pca,id_51,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2444427,False,channel_45,False
+light,pca,id_51,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2444427,False,channel_45,False
+light,ae,id_116,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1532356,False,channel_43,False
+light,ae,id_116,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1532356,False,channel_46,False
+light,ae,id_116,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1532356,False,channel_43,False
+light,ae,id_116,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1532356,False,channel_43,False
+light,ae,id_117,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_43,False
+light,ae,id_117,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_43,False
+light,ae,id_117,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_41,False
+light,ae,id_117,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1547428,False,channel_43,False
+light,ae,id_122,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,ae,id_122,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,ae,id_122,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,ae,id_122,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1629212,False,channel_41,False
+light,ae,id_123,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,ae,id_123,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,ae,id_123,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,ae,id_123,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,ae,id_124,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,ae,id_124,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,ae,id_124,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,ae,id_124,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1644936,False,channel_44,False
+light,ae,id_125,Rare Event,class_2,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_41,False
+light,ae,id_125,Rare Event,class_2,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_41,False
+light,ae,id_125,Rare Event,class_2,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_43,False
+light,ae,id_125,Rare Event,class_2,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1680438,False,channel_41,False
+light,ae,id_128,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1767070,False,channel_43,False
+light,ae,id_128,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1767070,False,channel_43,False
+light,ae,id_128,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1767070,False,channel_45,False
+light,ae,id_128,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1767070,False,channel_45,False
+light,ae,id_129,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_44,False
+light,ae,id_129,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_44,False
+light,ae,id_129,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_44,False
+light,ae,id_129,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1801673,False,channel_44,False
+light,ae,id_130,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1814618,False,channel_46,False
+light,ae,id_130,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1814618,False,channel_46,False
+light,ae,id_130,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1814618,False,channel_46,False
+light,ae,id_130,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1814618,False,channel_46,False
+light,ae,id_132,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,ae,id_132,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,ae,id_132,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,ae,id_132,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1907023,False,channel_43,False
+light,ae,id_133,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_41,False
+light,ae,id_133,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_44,False
+light,ae,id_133,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_41,False
+light,ae,id_133,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1934869,False,channel_41,False
+light,ae,id_134,Anomaly,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1977149,False,channel_43,False
+light,ae,id_134,Anomaly,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1977149,False,channel_46,False
+light,ae,id_134,Anomaly,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1977149,False,channel_41,False
+light,ae,id_134,Anomaly,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1977149,False,channel_41,False
+light,ae,id_136,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_41,False
+light,ae,id_136,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_44,False
+light,ae,id_136,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_43,False
+light,ae,id_136,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2007268,False,channel_45,False
+light,ae,id_138,Anomaly,class_15,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_41,False
+light,ae,id_138,Anomaly,class_15,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_41,False
+light,ae,id_138,Anomaly,class_15,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_45,False
+light,ae,id_138,Anomaly,class_15,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2058206,False,channel_41,False
+light,ae,id_139,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2091775,False,channel_41,False
+light,ae,id_139,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2091775,False,channel_41,False
+light,ae,id_139,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2091775,False,channel_45,False
+light,ae,id_139,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2091775,False,channel_41,False
+light,ae,id_14,Rare Event,class_4,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2851025,False,channel_45,False
+light,ae,id_14,Rare Event,class_4,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2851025,False,channel_45,False
+light,ae,id_14,Rare Event,class_4,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2851025,False,channel_44,False
+light,ae,id_14,Rare Event,class_4,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2851025,False,channel_45,False
+light,ae,id_140,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_44,False
+light,ae,id_140,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_44,False
+light,ae,id_140,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_44,False
+light,ae,id_140,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2150232,False,channel_44,False
+light,ae,id_142,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,ae,id_142,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,ae,id_142,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,ae,id_142,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2168092,False,channel_43,False
+light,ae,id_145,Anomaly,class_22,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2183634,False,channel_43,False
+light,ae,id_145,Anomaly,class_22,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2183634,False,channel_46,False
+light,ae,id_145,Anomaly,class_22,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2183634,False,channel_41,False
+light,ae,id_145,Anomaly,class_22,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2183634,False,channel_43,False
+light,ae,id_147,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_45,False
+light,ae,id_147,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_45,False
+light,ae,id_147,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_41,False
+light,ae,id_147,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2236570,False,channel_41,False
+light,ae,id_149,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,ae,id_149,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,ae,id_149,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,ae,id_149,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2247609,False,channel_43,False
+light,ae,id_15,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_43,False
+light,ae,id_15,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_42,False
+light,ae,id_15,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_41,False
+light,ae,id_15,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1538997,False,channel_43,False
+light,ae,id_150,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2276194,False,channel_42,False
+light,ae,id_150,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2276194,False,channel_42,False
+light,ae,id_150,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2276194,False,channel_42,False
+light,ae,id_150,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2276194,False,channel_42,False
+light,ae,id_153,Anomaly,class_17,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2330458,False,channel_43,False
+light,ae,id_153,Anomaly,class_17,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2330458,False,channel_41,False
+light,ae,id_153,Anomaly,class_17,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2330458,False,channel_45,False
+light,ae,id_153,Anomaly,class_17,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2330458,False,channel_43,False
+light,ae,id_154,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_43,False
+light,ae,id_154,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_42,False
+light,ae,id_154,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_41,False
+light,ae,id_154,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2345436,False,channel_43,False
+light,ae,id_155,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_43,False
+light,ae,id_155,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_43,False
+light,ae,id_155,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_45,False
+light,ae,id_155,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2379598,False,channel_43,False
+light,ae,id_157,Anomaly,class_17,pre_drift,5,6,native,0.8,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376751,False,channel_45,False
+light,ae,id_157,Anomaly,class_17,pre_drift,5,6,occlusion,0.8,1,1,1,1.0,0.8333333333333334,1.0,0.8333333333333334,2376751,False,channel_45,False
+light,ae,id_157,Anomaly,class_17,pre_drift,5,6,raw,0.8,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376751,False,channel_43,False
+light,ae,id_157,Anomaly,class_17,pre_drift,5,6,feature,0.6,1,1,1,0.8,0.8333333333333334,1.0,0.8333333333333334,2376751,False,channel_43,False
+light,ae,id_159,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_45,False
+light,ae,id_159,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_45,False
+light,ae,id_159,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_41,False
+light,ae,id_159,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2406022,False,channel_45,False
+light,ae,id_160,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2443295,False,channel_45,False
+light,ae,id_160,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2443295,False,channel_45,False
+light,ae,id_160,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2443295,False,channel_45,False
+light,ae,id_160,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2443295,False,channel_45,False
+light,ae,id_164,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2503144,False,channel_43,False
+light,ae,id_164,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2503144,False,channel_43,False
+light,ae,id_164,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2503144,False,channel_41,False
+light,ae,id_164,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2503144,False,channel_43,False
+light,ae,id_165,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,ae,id_165,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,ae,id_165,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,ae,id_165,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2522401,False,channel_43,False
+light,ae,id_166,Anomaly,class_3,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,ae,id_166,Anomaly,class_3,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,ae,id_166,Anomaly,class_3,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,ae,id_166,Anomaly,class_3,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2528153,False,channel_43,False
+light,ae,id_169,Rare Event,class_14,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2623653,False,channel_43,False
+light,ae,id_169,Rare Event,class_14,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2623653,False,channel_41,False
+light,ae,id_169,Rare Event,class_14,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2623653,False,channel_41,False
+light,ae,id_169,Rare Event,class_14,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2623653,False,channel_43,False
+light,ae,id_172,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2675849,False,channel_46,False
+light,ae,id_172,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2675849,False,channel_46,False
+light,ae,id_172,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2675849,False,channel_46,False
+light,ae,id_172,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2675849,False,channel_46,False
+light,ae,id_174,Rare Event,class_15,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2684526,False,channel_42,False
+light,ae,id_174,Rare Event,class_15,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2684526,False,channel_41,False
+light,ae,id_174,Rare Event,class_15,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2684526,False,channel_41,False
+light,ae,id_174,Rare Event,class_15,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2684526,False,channel_45,False
+light,ae,id_175,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_45,False
+light,ae,id_175,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_46,False
+light,ae,id_175,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_46,False
+light,ae,id_175,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2720751,False,channel_45,False
+light,ae,id_176,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,ae,id_176,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,ae,id_176,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,ae,id_176,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2758458,False,channel_45,False
+light,ae,id_177,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2783063,False,channel_46,False
+light,ae,id_177,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2783063,False,channel_46,False
+light,ae,id_177,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2783063,False,channel_46,False
+light,ae,id_177,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2783063,False,channel_46,False
+light,ae,id_18,Anomaly,class_9,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1828025,False,channel_43,False
+light,ae,id_18,Anomaly,class_9,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1828025,False,channel_46,False
+light,ae,id_18,Anomaly,class_9,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1828025,False,channel_43,False
+light,ae,id_18,Anomaly,class_9,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1828025,False,channel_43,False
+light,ae,id_180,Rare Event,class_2,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_43,False
+light,ae,id_180,Rare Event,class_2,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_41,False
+light,ae,id_180,Rare Event,class_2,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_43,False
+light,ae,id_180,Rare Event,class_2,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2865538,False,channel_45,False
+light,ae,id_182,Rare Event,class_14,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_43,False
+light,ae,id_182,Rare Event,class_14,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_44,False
+light,ae,id_182,Rare Event,class_14,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_44,False
+light,ae,id_182,Rare Event,class_14,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2881785,False,channel_45,False
+light,ae,id_183,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,ae,id_183,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,ae,id_183,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,ae,id_183,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2878138,False,channel_43,False
+light,ae,id_184,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,ae,id_184,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,ae,id_184,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,ae,id_184,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2892698,False,channel_43,False
+light,ae,id_186,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,ae,id_186,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,ae,id_186,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,ae,id_186,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2916419,False,channel_44,False
+light,ae,id_187,Anomaly,class_3,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,ae,id_187,Anomaly,class_3,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,ae,id_187,Anomaly,class_3,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,ae,id_187,Anomaly,class_3,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2921255,False,channel_44,False
+light,ae,id_24,Rare Event,class_10,drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2727946,False,channel_45,False
+light,ae,id_24,Rare Event,class_10,drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2727946,False,channel_45,False
+light,ae,id_24,Rare Event,class_10,drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2727946,False,channel_45,False
+light,ae,id_24,Rare Event,class_10,drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2727946,False,channel_45,False
+light,ae,id_26,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,ae,id_26,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,ae,id_26,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_43,False
+light,ae,id_26,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1635208,False,channel_42,False
+light,ae,id_27,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_42,False
+light,ae,id_27,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_43,False
+light,ae,id_27,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_42,False
+light,ae,id_27,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1644819,False,channel_42,False
+light,ae,id_28,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1678563,False,channel_41,False
+light,ae,id_28,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1678563,False,channel_41,False
+light,ae,id_28,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1678563,False,channel_41,False
+light,ae,id_28,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1678563,False,channel_41,False
+light,ae,id_29,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_43,False
+light,ae,id_29,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_43,False
+light,ae,id_29,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_44,False
+light,ae,id_29,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1774477,False,channel_44,False
+light,ae,id_31,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1776263,False,channel_43,False
+light,ae,id_31,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1776263,False,channel_43,False
+light,ae,id_31,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1776263,False,channel_43,False
+light,ae,id_31,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1776263,False,channel_43,False
+light,ae,id_32,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1849523,False,channel_45,False
+light,ae,id_32,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1849523,False,channel_41,False
+light,ae,id_32,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1849523,False,channel_42,False
+light,ae,id_32,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1849523,False,channel_41,False
+light,ae,id_33,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1932235,False,channel_45,False
+light,ae,id_33,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1932235,False,channel_46,False
+light,ae,id_33,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1932235,False,channel_41,False
+light,ae,id_33,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1932235,False,channel_41,False
+light,ae,id_34,Rare Event,class_8,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1986603,False,channel_43,False
+light,ae,id_34,Rare Event,class_8,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1986603,False,channel_43,False
+light,ae,id_34,Rare Event,class_8,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1986603,False,channel_43,False
+light,ae,id_34,Rare Event,class_8,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1986603,False,channel_43,False
+light,ae,id_40,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2045150,False,channel_43,False
+light,ae,id_40,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2045150,False,channel_45,False
+light,ae,id_40,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2045150,False,channel_45,False
+light,ae,id_40,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2045150,False,channel_41,False
+light,ae,id_44,Rare Event,class_4,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_43,False
+light,ae,id_44,Rare Event,class_4,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_46,False
+light,ae,id_44,Rare Event,class_4,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_41,False
+light,ae,id_44,Rare Event,class_4,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2185775,False,channel_41,False
+light,ae,id_47,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2141893,False,channel_43,False
+light,ae,id_47,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2141893,False,channel_43,False
+light,ae,id_47,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2141893,False,channel_43,False
+light,ae,id_47,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2141893,False,channel_42,False
+light,ae,id_48,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_41,False
+light,ae,id_48,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_41,False
+light,ae,id_48,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_43,False
+light,ae,id_48,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2081392,False,channel_41,False
+light,ae,id_49,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2475821,False,channel_45,False
+light,ae,id_49,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2475821,False,channel_45,False
+light,ae,id_49,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2475821,False,channel_41,False
+light,ae,id_49,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2475821,False,channel_45,False
+light,ae,id_50,Rare Event,class_12,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,1593898,False,channel_45,False
+light,ae,id_50,Rare Event,class_12,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,1593898,False,channel_43,False
+light,ae,id_50,Rare Event,class_12,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,1593898,False,channel_45,False
+light,ae,id_50,Rare Event,class_12,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,1593898,False,channel_45,False
+light,ae,id_51,Rare Event,class_16,pre_drift,6,6,native,,1,1,1,1.0,1.0,1.0,1.0,2444459,False,channel_45,False
+light,ae,id_51,Rare Event,class_16,pre_drift,6,6,occlusion,,1,1,1,1.0,1.0,1.0,1.0,2444459,False,channel_45,False
+light,ae,id_51,Rare Event,class_16,pre_drift,6,6,raw,,1,1,1,1.0,1.0,1.0,1.0,2444459,False,channel_43,False
+light,ae,id_51,Rare Event,class_16,pre_drift,6,6,feature,,1,1,1,1.0,1.0,1.0,1.0,2444459,False,channel_45,False
+light,ae,id_55,Rare Event,class_16,pre_drift,3,6,native,0.7777777777777778,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379077,False,channel_45,False
+light,ae,id_55,Rare Event,class_16,pre_drift,3,6,occlusion,0.5,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379077,False,channel_41,False
+light,ae,id_55,Rare Event,class_16,pre_drift,3,6,raw,0.6666666666666666,1,1,1,0.6666666666666666,0.5,0.95,0.5,2379077,False,channel_43,False
+light,ae,id_55,Rare Event,class_16,pre_drift,3,6,feature,0.3333333333333333,0,1,2,0.3333333333333333,0.5,0.95,0.5,2379077,False,channel_44,False

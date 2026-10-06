@@ -72,3 +72,21 @@ an NDCG plot from overwriting current fig_prioritization.
 Fresh MTA runtime pins are also supplied explicitly at
 results/f07-fresh-mta-20260920/MTA_RUNTIME.json, copied byte-for-byte from the
 prospective runtime record. The fresh four result archives are unchanged.
+
+## Round F additions (2026-10-06): mechanism tables, ESA-ADB derived outputs, title alignment
+
+Date/time: 2026-10-06 11:49 +03:00
+Tool: Cowork-Claude
+Model: claude-fable-5-1 (max, user-attested)
+Operation ID: `f07-round-f-eswa-package-20261006`
+
+| Evidence layer | Frozen artifact | Reproduction entry point | Valid interpretation |
+| --- | --- | --- | --- |
+| Model-free channel salience (manuscript Table 5) | `results/table8_modelfree_salience.csv`; `results/table8_modelfree_salience_seed_rows.csv` | `code/make_table8_modelfree_salience.py` | Standardized-feature mass versus native explanations on detected synthetic events; file names keep their historical table number |
+| False-alarm channel concentration and criticality multipliers (manuscript Table 10) | `results/table13_mechanism.csv` | `code/reproduce_mechanism_table.py` | Post hoc mechanism analysis of the payload-first occlusion loss; not a confirmatory endpoint; file name keeps its historical table number |
+| Signature-pair norm sensitivity | `results/signature_pair_audit/norm_sensitivity.json` | `code/plot_round_b_kdd_signature_pairs.py` and the saved `results/signature_pair_audit` tables | Exploratory sensitivity of the zero-norm exclusion rule; the exact-zero rule and the published numbers are unchanged |
+| ESA-ADB Mission1 bounded arm, derived outputs and verification | `results/esa_adb_mission1_arm/` (`README.md`, `SHA256SUMS.txt`) | `preregistrations/f07-esa-adb-20260926/` (frozen protocol and code) | Channel-evidence non-inferiority test on one annotated real mission at detections near or below chance; not an alarm-utility or operational validation |
+
+File names with a table number (`table8_*`, `table13_*`) were frozen under an earlier manuscript numbering; the current manuscript numbers these tables 5 and 10. The names are kept so that published hashes and earlier citations of the files stay valid.
+
+The repository title, `README.md` heading and `CITATION.cff` title now carry the article title "Locating the fault is not ranking the alarm: Evaluating explanations against channel deviation in spacecraft telemetry" (the earlier titles are retired). No release or tag accompanies this change; the version in `CITATION.cff` is unchanged.

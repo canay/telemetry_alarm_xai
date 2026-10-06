@@ -1,0 +1,350 @@
+{
+ "metrics": {
+  "E1_channel_ranking_auroc": {
+   "evidence": [
+    {
+     "file": "results/primary/E1_summary.csv",
+     "column": "auroc",
+     "present": true,
+     "finite_values": 96
+    },
+    {
+     "file": "results/primary/E1_event_rows.csv",
+     "column": "auroc",
+     "present": true,
+     "finite_values": 1572
+    }
+   ],
+   "produced": true
+  },
+  "E1_hit_at_1": {
+   "evidence": [
+    {
+     "file": "results/primary/E1_summary.csv",
+     "column": "hit1",
+     "present": true,
+     "finite_values": 96
+    }
+   ],
+   "produced": true
+  },
+  "E1_hit_at_3": {
+   "evidence": [
+    {
+     "file": "results/primary/E1_summary.csv",
+     "column": "hit3",
+     "present": true,
+     "finite_values": 96
+    }
+   ],
+   "produced": true
+  },
+  "E1_best_affected_rank": {
+   "evidence": [
+    {
+     "file": "results/primary/E1_summary.csv",
+     "column": "best_rank",
+     "present": true,
+     "finite_values": 96
+    }
+   ],
+   "produced": true
+  },
+  "E1_r_precision": {
+   "evidence": [
+    {
+     "file": "results/primary/E1_summary.csv",
+     "column": "r_precision",
+     "present": true,
+     "finite_values": 96
+    }
+   ],
+   "produced": true
+  },
+  "E2_normalized_entropy": {
+   "evidence": [
+    {
+     "file": "results/primary/E2_summary.csv",
+     "column": "mean_entropy",
+     "present": true,
+     "finite_values": 288
+    }
+   ],
+   "produced": true
+  },
+  "E2_dominant_channel_share": {
+   "evidence": [
+    {
+     "file": "results/primary/E2_summary.csv",
+     "column": "dominant_share",
+     "present": true,
+     "finite_values": 288
+    }
+   ],
+   "produced": true
+  },
+  "E2_top3_share": {
+   "evidence": [
+    {
+     "file": "results/primary/E2_summary.csv",
+     "column": "top3_share",
+     "present": true,
+     "finite_values": 288
+    }
+   ],
+   "produced": true
+  },
+  "E3_delta_false_alarm_share_at_f": {
+   "evidence": [
+    {
+     "file": "results/primary/E3_channel_rows.csv",
+     "column": "delta_fa_5",
+     "present": true,
+     "finite_values": 5568
+    },
+    {
+     "file": "results/primary/E3_channel_rows.csv",
+     "column": "delta_fa_10",
+     "present": true,
+     "finite_values": 5568
+    },
+    {
+     "file": "results/primary/E3_channel_rows.csv",
+     "column": "delta_fa_20",
+     "present": true,
+     "finite_values": 5568
+    },
+    {
+     "file": "results/primary/E3_channel_rows.csv",
+     "column": "delta_fa_40",
+     "present": true,
+     "finite_values": 5568
+    }
+   ],
+   "produced": true
+  },
+  "E3_delta_muc_auc_0_40": {
+   "evidence": [
+    {
+     "file": "results/primary/E3_channel_rows.csv",
+     "column": "delta_muc",
+     "present": true,
+     "finite_values": 5568
+    }
+   ],
+   "produced": true
+  },
+  "E3_spearman_false_alarm_frequency": {
+   "evidence": [
+    {
+     "file": "results/primary/E3_summary.csv",
+     "column": "spearman_fa_top_freq_vs_delta_fa_10",
+     "present": true,
+     "finite_values": 80
+    }
+   ],
+   "produced": true
+  },
+  "E4_muc_auc_0_40": {
+   "evidence": [
+    {
+     "file": "results/primary/E4_detection.csv",
+     "column": "muc_equal_score_only",
+     "present": true,
+     "finite_values": 6
+    },
+    {
+     "file": "results/primary/E4_detection.csv",
+     "column": "muc_equal_attainable",
+     "present": true,
+     "finite_values": 6
+    }
+   ],
+   "produced": true
+  },
+  "E4_event_recall": {
+   "evidence": [
+    {
+     "file": "results/primary/E4_detection.csv",
+     "column": "event_recall",
+     "present": true,
+     "finite_values": 6
+    }
+   ],
+   "produced": true
+  },
+  "E4_chance_event_recall": {
+   "evidence": [
+    {
+     "file": "results/primary/E4_detection.csv",
+     "column": "chance_event_recall",
+     "present": true,
+     "finite_values": 6
+    }
+   ],
+   "produced": true
+  },
+  "E4_window_auroc_ap": {
+   "evidence": [
+    {
+     "file": "results/primary/E4_detection.csv",
+     "column": "window_auroc",
+     "present": true,
+     "finite_values": 6
+    },
+    {
+     "file": "results/primary/E4_detection.csv",
+     "column": "window_ap",
+     "present": true,
+     "finite_values": 6
+    }
+   ],
+   "produced": true
+  },
+  "E4_vor_corrected_f0_5": {
+   "evidence": [
+    {
+     "file": "results/primary/E4_detection.csv",
+     "column": "vor_all_F0.5e",
+     "present": true,
+     "finite_values": 6
+    },
+    {
+     "file": "results/primary/E4_detection.csv",
+     "column": "vor_anomalies_F0.5e",
+     "present": true,
+     "finite_values": 6
+    }
+   ],
+   "produced": true
+  },
+  "H_E1_decision": {
+   "evidence": [
+    {
+     "file": "results/DECISION_H_E1.json",
+     "key": "verdict",
+     "value": "SUPPORTED"
+    }
+   ],
+   "produced": true
+  }
+ },
+ "baselines": {
+  "native": {
+   "evidence": [
+    {
+     "file": "results/primary/E1_event_rows.csv",
+     "source": "native",
+     "finite_auroc_rows": 393
+    }
+   ],
+   "produced": true
+  },
+  "occlusion": {
+   "evidence": [
+    {
+     "file": "results/primary/E1_event_rows.csv",
+     "source": "occlusion",
+     "finite_auroc_rows": 393
+    }
+   ],
+   "produced": true
+  },
+  "raw_nominal_deviation": {
+   "evidence": [
+    {
+     "file": "results/primary/E1_event_rows.csv",
+     "source": "raw",
+     "finite_auroc_rows": 393
+    }
+   ],
+   "produced": true
+  },
+  "feature_nominal_deviation": {
+   "evidence": [
+    {
+     "file": "results/primary/E1_event_rows.csv",
+     "source": "feature",
+     "finite_auroc_rows": 393
+    }
+   ],
+   "produced": true
+  },
+  "score_only": {
+   "evidence": [
+    {
+     "file": "results/primary/E3_summary.csv",
+     "column": "muc_score_only",
+     "finite_values": 96
+    },
+    {
+     "file": "results/primary/E4_detection.csv",
+     "column": "muc_equal_score_only",
+     "finite_values": 6
+    }
+   ],
+   "produced": true
+  },
+  "chance_level": {
+   "evidence": [
+    {
+     "file": "results/primary/E1_summary.csv",
+     "column": "chance_hit1",
+     "finite_values": 96
+    },
+    {
+     "file": "results/primary/E1_summary.csv",
+     "column": "chance_hit3",
+     "finite_values": 96
+    },
+    {
+     "file": "results/primary/E1_summary.csv",
+     "column": "chance_rprec",
+     "finite_values": 96
+    },
+    {
+     "file": "results/primary/E4_detection.csv",
+     "column": "chance_event_recall",
+     "finite_values": 6
+    },
+    {
+     "note": "AUROC chance is 0.5 by definition (FINAL E1)"
+    }
+   ],
+   "produced": true
+  }
+ },
+ "schema_version": 1,
+ "run_id": "2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm",
+ "operation_id": "f07-rb4-esa-adb-revision-20260926",
+ "checked_at_utc": "2026-09-28T01:27:36+00:00",
+ "produced_metrics": [
+  "E1_best_affected_rank",
+  "E1_channel_ranking_auroc",
+  "E1_hit_at_1",
+  "E1_hit_at_3",
+  "E1_r_precision",
+  "E2_dominant_channel_share",
+  "E2_normalized_entropy",
+  "E2_top3_share",
+  "E3_delta_false_alarm_share_at_f",
+  "E3_delta_muc_auc_0_40",
+  "E3_spearman_false_alarm_frequency",
+  "E4_chance_event_recall",
+  "E4_event_recall",
+  "E4_muc_auc_0_40",
+  "E4_vor_corrected_f0_5",
+  "E4_window_auroc_ap",
+  "H_E1_decision"
+ ],
+ "produced_baselines": [
+  "chance_level",
+  "feature_nominal_deviation",
+  "native",
+  "occlusion",
+  "raw_nominal_deviation",
+  "score_only"
+ ],
+ "missing_metrics": [],
+ "missing_baselines": []
+}

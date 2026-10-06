@@ -1,0 +1,25 @@
+{
+ "schema_version": 1,
+ "operation_id": "f07-rb4-esa-adb-revision-20260926",
+ "run_id": "2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm",
+ "verified_at_utc": "2026-09-28T01:27:23+00:00",
+ "hash_seconds": 17.8,
+ "algorithm": "sha256",
+ "units": 147,
+ "outputs": 433,
+ "bytes": 9722595346,
+ "missing": [],
+ "mismatched": [],
+ "outputs_digest_sha256": "1bab45190a381b918a1e78656d18db73b2dbc0666decc1a48489c2e343ef0181",
+ "outputs_digest_rule": "sha256 of the sorted lines '<path>\\t<sha256>\\t<bytes>' joined by newline, UTF-8",
+ "code_hash_classes": {
+  "pre_refactor": 60,
+  "frozen": 87
+ },
+ "post_freeze_units_all_frozen_code": true,
+ "roots": {
+  "outside_synced_tree": "C:/ESA_ADB_RAW/work",
+  "in_project": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/results"
+ },
+ "note": "Pre-freeze prep and standardization units ran under the pre-refactor code (FINAL execution.code_snapshot); every post-freeze unit ran under the frozen code."
+}

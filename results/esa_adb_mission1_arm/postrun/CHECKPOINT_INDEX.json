@@ -1,0 +1,5693 @@
+[
+ {
+  "unit_id": "prep:channel_12",
+  "status": "completed",
+  "attempt_id": "4cc949b11a76",
+  "started_at": "2026-09-26T15:34:26.779267+00:00",
+  "ended_at": "2026-09-26T15:34:35.605567+00:00",
+  "elapsed_seconds": 8.83,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_12.json",
+   "sha256": "b0af866f8c3670e52841eecce42866e3699f78a1f1b2c5a4198e58af580d7c1e",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_12.feat.f32",
+    "bytes": 47130576,
+    "sha256": "05aa21794285818e6b611ddc7bd4fd087a91c6a236328c4784869c8f065e61a5",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_12.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_12.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_13",
+  "status": "completed",
+  "attempt_id": "b42066b80fb5",
+  "started_at": "2026-09-26T15:34:35.712863+00:00",
+  "ended_at": "2026-09-26T15:34:45.231071+00:00",
+  "elapsed_seconds": 9.51,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_13.json",
+   "sha256": "bf94b083a744dab785ee2926471f0e4bae20170cbbb627771c9879e06ed1ba5c",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_13.feat.f32",
+    "bytes": 47130576,
+    "sha256": "56858d369a3658b0fde5d94f910638c042904583dfb12e9b1dca9151fcef831f",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_13.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_13.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_14",
+  "status": "completed",
+  "attempt_id": "6b8d46db68ec",
+  "started_at": "2026-09-26T15:34:47.076404+00:00",
+  "ended_at": "2026-09-26T15:34:54.516774+00:00",
+  "elapsed_seconds": 7.44,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_14.json",
+   "sha256": "abea4e6a4db8a2a2e49f20abffdcab2efe2371b0b13d3e017ddc837a63216a62",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_14.feat.f32",
+    "bytes": 47130576,
+    "sha256": "f383e2f4e1fcd36139c3ea2f6354666da44e9396a8e04f0241e483a02f9d2dbc",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_14.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_14.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_15",
+  "status": "completed",
+  "attempt_id": "e820ce5081d6",
+  "started_at": "2026-09-26T15:34:54.615979+00:00",
+  "ended_at": "2026-09-26T15:35:02.225286+00:00",
+  "elapsed_seconds": 7.61,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_15.json",
+   "sha256": "f8bbed3a01c9968b8552203a5de81efa5a3347d5de563eddb74abb777010401c",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_15.feat.f32",
+    "bytes": 47130576,
+    "sha256": "105a69fd22e8359c92095aea3d9454b2cc211fcb695b052a7bf51774fb1dec84",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_15.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_15.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_16",
+  "status": "completed",
+  "attempt_id": "c307b9ac6d63",
+  "started_at": "2026-09-26T15:35:02.347907+00:00",
+  "ended_at": "2026-09-26T15:35:10.560892+00:00",
+  "elapsed_seconds": 8.2,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_16.json",
+   "sha256": "9897fe455bd91d3747c82ce2ac5dfb35b6e2d6e78adcc12520aa220dd3c05ca3",
+   "size_bytes": 1135
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_16.feat.f32",
+    "bytes": 47130576,
+    "sha256": "fef60f1fc3291fc2d52bd1f899148ebe855b0105964a0937f36b3a33b83917b7",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_16.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_16.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_17",
+  "status": "completed",
+  "attempt_id": "d6dee1db1c4c",
+  "started_at": "2026-09-26T15:35:10.663280+00:00",
+  "ended_at": "2026-09-26T15:35:19.576742+00:00",
+  "elapsed_seconds": 8.91,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_17.json",
+   "sha256": "0a7ba2577595c488e7fe36e42ea22ecb2e023070e0ebefbeaefdce0f818d6b30",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_17.feat.f32",
+    "bytes": 47130576,
+    "sha256": "f45a91b83b224e6407bd075fe217e4badb2766370f93dc2de620b3d80da0cca0",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_17.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_17.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_18",
+  "status": "completed",
+  "attempt_id": "6316edc28e3b",
+  "started_at": "2026-09-26T15:35:19.672583+00:00",
+  "ended_at": "2026-09-26T15:35:29.115087+00:00",
+  "elapsed_seconds": 9.45,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_18.json",
+   "sha256": "51423373a0074bc7d86f68e0dd6ee10726f0b17b3450bb1de527eaf39066f317",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_18.feat.f32",
+    "bytes": 47130576,
+    "sha256": "d163d7b2780f77b87ca8ebbe189c62565b0445407cb898161cab65ba56803ef3",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_18.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_18.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_19",
+  "status": "completed",
+  "attempt_id": "12a198da1c09",
+  "started_at": "2026-09-26T15:35:29.215561+00:00",
+  "ended_at": "2026-09-26T15:35:37.678354+00:00",
+  "elapsed_seconds": 8.47,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_19.json",
+   "sha256": "601ae46f8085101c4f171c42bb641d6f51f4926c3fa4d6fc331d2208280875b8",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_19.feat.f32",
+    "bytes": 47130576,
+    "sha256": "19d9db80ad8d3b7e52fe31fb5b7de9c4847bf7b666e6a9480e20db94e38cd684",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_19.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_19.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_20",
+  "status": "completed",
+  "attempt_id": "1e2902db80af",
+  "started_at": "2026-09-26T15:35:37.795118+00:00",
+  "ended_at": "2026-09-26T15:35:46.619693+00:00",
+  "elapsed_seconds": 8.83,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_20.json",
+   "sha256": "756a442fd9c14371ca46141312c3ee19fce6cf0a6f3890a6379fc88ed42102a7",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_20.feat.f32",
+    "bytes": 47130576,
+    "sha256": "a38483d34ad57f3c06f1b3871c770dfce8b91785076da09de29f94c1a6129642",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_20.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_20.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_21",
+  "status": "completed",
+  "attempt_id": "72c3655ce3fb",
+  "started_at": "2026-09-26T15:35:46.710177+00:00",
+  "ended_at": "2026-09-26T15:35:54.284700+00:00",
+  "elapsed_seconds": 7.56,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_21.json",
+   "sha256": "5bb1104cd684a485f5bc421fdacec4e0126eb35c7965688ba2ba4629ffe1e0a4",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_21.feat.f32",
+    "bytes": 47130576,
+    "sha256": "21cacd2e62edd17de34835bd0b224eb8efda2dc6179957200055cb08c5603e00",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_21.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_21.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_22",
+  "status": "completed",
+  "attempt_id": "52704ece0c5c",
+  "started_at": "2026-09-26T15:35:54.406322+00:00",
+  "ended_at": "2026-09-26T15:36:01.826238+00:00",
+  "elapsed_seconds": 7.42,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_22.json",
+   "sha256": "e37b23a2cb20e653a3fa4606b9abd9552186edc1dd24d9a8944180d20a200a0b",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_22.feat.f32",
+    "bytes": 47130576,
+    "sha256": "8e640fcee27789394cf40934bc4b748753c9300184a523771e88c1cd8c17495a",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_22.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_22.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_23",
+  "status": "completed",
+  "attempt_id": "bb3db5b70b45",
+  "started_at": "2026-09-26T15:36:01.925832+00:00",
+  "ended_at": "2026-09-26T15:36:10.736155+00:00",
+  "elapsed_seconds": 8.8,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_23.json",
+   "sha256": "19454d8841b7486cc639d3894c8387f952b2ffe9b2aad80b842b29ccb16145ba",
+   "size_bytes": 1135
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_23.feat.f32",
+    "bytes": 47130576,
+    "sha256": "62286a9e8b91d0b167bfe40392163b026e390a366c5d230717ef5eb86495c3d9",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_23.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_23.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_24",
+  "status": "completed",
+  "attempt_id": "9e1d6cabf581",
+  "started_at": "2026-09-26T15:36:10.859560+00:00",
+  "ended_at": "2026-09-26T15:36:18.739354+00:00",
+  "elapsed_seconds": 7.89,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_24.json",
+   "sha256": "54a746d646a88b8f3fed1aea88883ee60b1c0620f188ee65a5342d96e5cdb129",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_24.feat.f32",
+    "bytes": 47130576,
+    "sha256": "d42fd729483b759daca0f9a009e51e17177b86c6cebae29fd3d48a4cf3a65baf",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_24.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_24.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_25",
+  "status": "completed",
+  "attempt_id": "229d5a282305",
+  "started_at": "2026-09-26T15:36:18.839403+00:00",
+  "ended_at": "2026-09-26T15:36:28.481861+00:00",
+  "elapsed_seconds": 9.64,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_25.json",
+   "sha256": "150c80b5393b0b84571b8db342df5cd7a39e28523e80fb801eac50e0c9c694ae",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_25.feat.f32",
+    "bytes": 47130576,
+    "sha256": "357d049e0963d96163cde29c86897471749cd2d2d14b3e12b283ab1549392324",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_25.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_25.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_26",
+  "status": "completed",
+  "attempt_id": "2632c0ce66fd",
+  "started_at": "2026-09-26T15:36:28.574011+00:00",
+  "ended_at": "2026-09-26T15:36:37.677204+00:00",
+  "elapsed_seconds": 9.11,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_26.json",
+   "sha256": "c1ea4a63bb253fa005ce53c8658b3d7575c21510942493784d9a07ccb3e6fd48",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_26.feat.f32",
+    "bytes": 47130576,
+    "sha256": "ca1c30ed8e84d66557496a15c52ccdc81ad6d88dce24797b3a80ce5164dae0ed",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_26.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_26.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_27",
+  "status": "completed",
+  "attempt_id": "fbbfb67fd09b",
+  "started_at": "2026-09-26T15:36:37.768575+00:00",
+  "ended_at": "2026-09-26T15:36:46.456455+00:00",
+  "elapsed_seconds": 8.69,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_27.json",
+   "sha256": "9f28474cd7f7fee2390b769a1e04bf23420dc43ac9640a44b59ab048b86be39f",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_27.feat.f32",
+    "bytes": 47130576,
+    "sha256": "6bfc751e5365f99525bb286ac7ea58fa2a4f3cf5f0a15d3a4adc462e72a8efa4",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_27.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_27.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_28",
+  "status": "completed",
+  "attempt_id": "128e57ee4a14",
+  "started_at": "2026-09-26T15:36:46.547659+00:00",
+  "ended_at": "2026-09-26T15:36:55.327678+00:00",
+  "elapsed_seconds": 8.78,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_28.json",
+   "sha256": "9626c6fe67934ab7e2de968832ff854f382ff759eb351c349ae1e247d437e7cd",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_28.feat.f32",
+    "bytes": 47130576,
+    "sha256": "c762c999145454b6772b76b7e5e1035baebcb16de09766602c30a5bfa391fb61",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_28.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_28.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_29",
+  "status": "completed",
+  "attempt_id": "24e2cbc98f26",
+  "started_at": "2026-09-26T15:36:55.420830+00:00",
+  "ended_at": "2026-09-26T15:37:02.962106+00:00",
+  "elapsed_seconds": 7.55,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_29.json",
+   "sha256": "427020cc5e0a6ed6254018856bfbdcba3ed7b812ecba7728698c21ec58b564ae",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_29.feat.f32",
+    "bytes": 47130576,
+    "sha256": "42d35f27a3b9a11a9cd8758a7d1a5ef782df383af6eeceaf98effde5da79284f",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_29.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_29.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_30",
+  "status": "completed",
+  "attempt_id": "96060c942c2c",
+  "started_at": "2026-09-26T15:37:03.073809+00:00",
+  "ended_at": "2026-09-26T15:37:10.786333+00:00",
+  "elapsed_seconds": 7.72,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_30.json",
+   "sha256": "a23665d46edf01ccd2e1639a9c504c6dc5d9d1f323dbb4f535a15f54fb0e863c",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_30.feat.f32",
+    "bytes": 47130576,
+    "sha256": "e353c1c8d229b6a20b66b01ee813f88490fd0b7fa21e0b39741ca7da6520225b",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_30.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_30.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_31",
+  "status": "completed",
+  "attempt_id": "aaf0edf97c94",
+  "started_at": "2026-09-26T15:37:10.923675+00:00",
+  "ended_at": "2026-09-26T15:37:18.450510+00:00",
+  "elapsed_seconds": 7.53,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_31.json",
+   "sha256": "695e21010ae29701cce7e07cc97796d76197f5b8de94e6fcc4b301293489a7e7",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_31.feat.f32",
+    "bytes": 47130576,
+    "sha256": "877ebffff745745b4fb435ec9f2630d3f63162c6b66188351b5f0f7c4e479955",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_31.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_31.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_32",
+  "status": "completed",
+  "attempt_id": "8a7653c6ed84",
+  "started_at": "2026-09-26T15:37:18.536787+00:00",
+  "ended_at": "2026-09-26T15:37:26.843792+00:00",
+  "elapsed_seconds": 8.3,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_32.json",
+   "sha256": "ddf32103795f2f803211bcef1f925e7a5afe3e6110c5e4f1c07bdcb6618310e3",
+   "size_bytes": 1135
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_32.feat.f32",
+    "bytes": 47130576,
+    "sha256": "be9498dcd2444bad7449d600fa1733d568fca4df2d304caf89dcbce20e88deb1",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_32.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_32.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_33",
+  "status": "completed",
+  "attempt_id": "e1d5acd7df17",
+  "started_at": "2026-09-26T15:37:26.958464+00:00",
+  "ended_at": "2026-09-26T15:37:34.532269+00:00",
+  "elapsed_seconds": 7.56,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_33.json",
+   "sha256": "2351df47879557bb6ed1dec5aa1b4451ffc6362432ab7c9d6a73b4ab99d93fcd",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_33.feat.f32",
+    "bytes": 47130576,
+    "sha256": "6e4ed2e8e36f675f87f82cd381ed894d71e42ed228a802aad4f8a5f4088687be",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_33.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_33.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_34",
+  "status": "completed",
+  "attempt_id": "d489a9042114",
+  "started_at": "2026-09-26T15:37:34.631488+00:00",
+  "ended_at": "2026-09-26T15:37:43.910387+00:00",
+  "elapsed_seconds": 9.27,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_34.json",
+   "sha256": "bd371e75107682a3c5cc0fdf4a160c954ab7fa01eeac7220304ac9165f893146",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_34.feat.f32",
+    "bytes": 47130576,
+    "sha256": "7dbe6a6337d42f9d8cbd588f651603d12de3093c68fe7e976a8d8bd00595c1df",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_34.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_34.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_35",
+  "status": "completed",
+  "attempt_id": "c8cd97926eef",
+  "started_at": "2026-09-26T15:37:44.021975+00:00",
+  "ended_at": "2026-09-26T15:37:53.610202+00:00",
+  "elapsed_seconds": 9.58,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_35.json",
+   "sha256": "01474d4a9dc419246024fef4d850ecaff37a4480324585f691a77042f695768e",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_35.feat.f32",
+    "bytes": 47130576,
+    "sha256": "2fd33ad01c27cdc887aa2f05101af0f387b67f933081429dd6f697e5a325ecec",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_35.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_35.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_36",
+  "status": "completed",
+  "attempt_id": "dac0c42670b0",
+  "started_at": "2026-09-26T15:37:53.712729+00:00",
+  "ended_at": "2026-09-26T15:38:03.026467+00:00",
+  "elapsed_seconds": 9.31,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_36.json",
+   "sha256": "beeae849d5b1a77acd6c9a244371135a0f18529cd9e7b38a0bc566690fa6da5f",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_36.feat.f32",
+    "bytes": 47130576,
+    "sha256": "fba504ac3e2520fbaaf98e3296e3a5b77fa709918a52deeba1f8b2e1b0144730",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_36.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_36.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_37",
+  "status": "completed",
+  "attempt_id": "0e71296d4801",
+  "started_at": "2026-09-26T15:38:03.123351+00:00",
+  "ended_at": "2026-09-26T15:38:11.839100+00:00",
+  "elapsed_seconds": 8.72,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_37.json",
+   "sha256": "d3fd72f38b35fcfafe9b8c4051f36ec096361e354b2ea278b8847fd8b167450f",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_37.feat.f32",
+    "bytes": 47130576,
+    "sha256": "7f34047762d25e3cb207fc1d3eba66799dfd36f8ab336a3a09811adfec19d693",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_37.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_37.age.f32",
+    "bytes": 11782644,
+    "sha256": "fc5113cce3d1625dc55dcfb0fb1b1cb31cdd64418c2c9deee6748abcfce5e427",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14258506,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_38",
+  "status": "completed",
+  "attempt_id": "687a583b0daa",
+  "started_at": "2026-09-26T15:38:11.929373+00:00",
+  "ended_at": "2026-09-26T15:38:18.770268+00:00",
+  "elapsed_seconds": 6.84,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_38.json",
+   "sha256": "c646420f4830b1a64671032626d8c709be22277f0ac661e85a4213c1f6c0df3d",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_38.feat.f32",
+    "bytes": 47130576,
+    "sha256": "1db68f14870eccfe0fa02974701f968230fa2abb8f37cf951bd07d121b2e091d",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_38.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_38.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_39",
+  "status": "completed",
+  "attempt_id": "d5d30787e468",
+  "started_at": "2026-09-26T15:38:18.872893+00:00",
+  "ended_at": "2026-09-26T15:38:25.933276+00:00",
+  "elapsed_seconds": 7.06,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_39.json",
+   "sha256": "ec4745d696bfa37a700c78537d83299b51a2036adaa84362aed15df07f80566a",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_39.feat.f32",
+    "bytes": 47130576,
+    "sha256": "cbbd9e1e8e423575d68f51b5fb91c5d013ced47fa230efc0f939b19bd8729f41",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_39.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_39.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_40",
+  "status": "completed",
+  "attempt_id": "5b6d9da953f5",
+  "started_at": "2026-09-26T15:38:26.031581+00:00",
+  "ended_at": "2026-09-26T15:38:32.908637+00:00",
+  "elapsed_seconds": 6.88,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_40.json",
+   "sha256": "80d1faa69dfbe3eab7d0a0a83e55f0fb3eb3376b8c6a99fff7709e7919d38d96",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_40.feat.f32",
+    "bytes": 47130576,
+    "sha256": "08ab0e631681ce5a6d8db4ae3e5a6c0c06269c560738272355866f9fdf9bc7e8",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_40.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_40.age.f32",
+    "bytes": 11782644,
+    "sha256": "998df78cc51a26a9c8fb7122000ca6c970bd6d1d2631156fc15eae70fbcbbd6b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 5272893,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_41",
+  "status": "completed",
+  "attempt_id": "db02534254dc",
+  "started_at": "2026-09-26T15:38:33.010163+00:00",
+  "ended_at": "2026-09-26T15:38:39.509424+00:00",
+  "elapsed_seconds": 6.5,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_41.json",
+   "sha256": "207ece0ed580e54d137f40477cbfb9f64a64bb4f0215e2249bb14db5b13dc188",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_41.feat.f32",
+    "bytes": 47130576,
+    "sha256": "a04ff7c4e55993542eadbbde848f2a131e3f94ef47f372a2f7ddbff49e2fb514",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_41.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_41.age.f32",
+    "bytes": 11782644,
+    "sha256": "31e5215eacc5735a67092cb9dd8360757ef32bf762a6a72751d79bc484a68212",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 15381169,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_42",
+  "status": "completed",
+  "attempt_id": "e03ff6580029",
+  "started_at": "2026-09-26T15:38:39.603709+00:00",
+  "ended_at": "2026-09-26T15:38:45.885467+00:00",
+  "elapsed_seconds": 6.28,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_42.json",
+   "sha256": "8d48fda9a132edec567b07b2df581e06495494682caefa25f74ca179535cd3c7",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_42.feat.f32",
+    "bytes": 47130576,
+    "sha256": "359397ac7ddfb5f863969610da94eb3f223c73d9ae8ca7e80a40a501b5452919",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_42.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_42.age.f32",
+    "bytes": 11782644,
+    "sha256": "31e5215eacc5735a67092cb9dd8360757ef32bf762a6a72751d79bc484a68212",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 15381169,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_43",
+  "status": "completed",
+  "attempt_id": "66f448834acc",
+  "started_at": "2026-09-26T15:38:45.955776+00:00",
+  "ended_at": "2026-09-26T15:38:52.169905+00:00",
+  "elapsed_seconds": 6.22,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_43.json",
+   "sha256": "c328f3f0738b963a3d4f74b42e69be02db7adb6c9874065d298af314ab4b63c4",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_43.feat.f32",
+    "bytes": 47130576,
+    "sha256": "1b9d51bc5f9035d7ce4d76ac5f851fbe6fa2ef9ff5fa87ed09017013dc8bc680",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_43.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_43.age.f32",
+    "bytes": 11782644,
+    "sha256": "31e5215eacc5735a67092cb9dd8360757ef32bf762a6a72751d79bc484a68212",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 15381169,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_44",
+  "status": "completed",
+  "attempt_id": "d3812379cebc",
+  "started_at": "2026-09-26T15:38:52.247041+00:00",
+  "ended_at": "2026-09-26T15:38:58.927996+00:00",
+  "elapsed_seconds": 6.69,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_44.json",
+   "sha256": "215d49682321a22f5b3d3f46de17047303ae96b5765876f7271e398c6450ade0",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_44.feat.f32",
+    "bytes": 47130576,
+    "sha256": "0c298beb5b7a63dbc6a987bf8a907dab5b0a17e638ee144dcd3d48f9f08a4703",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_44.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_44.age.f32",
+    "bytes": 11782644,
+    "sha256": "31e5215eacc5735a67092cb9dd8360757ef32bf762a6a72751d79bc484a68212",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 15381169,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_45",
+  "status": "completed",
+  "attempt_id": "9a15b4555a7f",
+  "started_at": "2026-09-26T15:38:59.005521+00:00",
+  "ended_at": "2026-09-26T15:39:07.093617+00:00",
+  "elapsed_seconds": 8.08,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_45.json",
+   "sha256": "6f772a067a5e930dde2d49a839f45ca6d9e62ddf52fba99d57e50635a0e453b4",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_45.feat.f32",
+    "bytes": 47130576,
+    "sha256": "3a9830208a99712cf7e3121390d1618603c74ef9bb80661c5c182e2c03d33ea4",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_45.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_45.age.f32",
+    "bytes": 11782644,
+    "sha256": "31e5215eacc5735a67092cb9dd8360757ef32bf762a6a72751d79bc484a68212",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 15381169,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_46",
+  "status": "completed",
+  "attempt_id": "bb0178b3f654",
+  "started_at": "2026-09-26T15:39:07.173428+00:00",
+  "ended_at": "2026-09-26T15:39:13.275246+00:00",
+  "elapsed_seconds": 6.11,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_46.json",
+   "sha256": "8055e5822c5586a807f4c66b77681b16370495547f2df2b4b25c7a3cd611e58a",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_46.feat.f32",
+    "bytes": 47130576,
+    "sha256": "63a94b4736c52036080b68f7024bbc1c24b71762315b5fe024463cbde7cfcade",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_46.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_46.age.f32",
+    "bytes": 11782644,
+    "sha256": "31e5215eacc5735a67092cb9dd8360757ef32bf762a6a72751d79bc484a68212",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 15381169,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_47",
+  "status": "completed",
+  "attempt_id": "226d4300bb2c",
+  "started_at": "2026-09-26T15:39:13.363622+00:00",
+  "ended_at": "2026-09-26T15:39:20.664949+00:00",
+  "elapsed_seconds": 7.3,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_47.json",
+   "sha256": "d4d5ab53b493ab7b5c984fb88c3df89676bb1133fd87a928779ee72ae710cbec",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_47.feat.f32",
+    "bytes": 47130576,
+    "sha256": "5e66f1577f84fdb63a196331985c065542f5408aed88e50e9c75df45887fa960",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_47.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_47.age.f32",
+    "bytes": 11782644,
+    "sha256": "7e81a022e9e3b9a6aae44185ba0ffa01c04811a27a2c7dbe1a146032a5bc4496",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14644745,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_48",
+  "status": "completed",
+  "attempt_id": "920022c332d5",
+  "started_at": "2026-09-26T15:39:20.744536+00:00",
+  "ended_at": "2026-09-26T15:39:29.324197+00:00",
+  "elapsed_seconds": 8.58,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_48.json",
+   "sha256": "d543a2fd0d7130e0dd8afd2dbb7e212156c38db32b929897d7d08f5970f2a853",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_48.feat.f32",
+    "bytes": 47130576,
+    "sha256": "3cfafff77e545f1a3e1d364be0638db71325a8734eb9b70afc75cbc1d4596804",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_48.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_48.age.f32",
+    "bytes": 11782644,
+    "sha256": "7e81a022e9e3b9a6aae44185ba0ffa01c04811a27a2c7dbe1a146032a5bc4496",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14644745,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_49",
+  "status": "completed",
+  "attempt_id": "b30d6b131645",
+  "started_at": "2026-09-26T15:39:29.436097+00:00",
+  "ended_at": "2026-09-26T15:39:38.086062+00:00",
+  "elapsed_seconds": 8.66,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_49.json",
+   "sha256": "5298efe1a8805fd3447808145ec77aad03eb76b9b5dc6c9db699c12eb97d2ce5",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_49.feat.f32",
+    "bytes": 47130576,
+    "sha256": "279c1d851d9deb1788bd56b9a71ab44f022d3efaeda95c9166e25b1b97530c9d",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_49.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_49.age.f32",
+    "bytes": 11782644,
+    "sha256": "7e81a022e9e3b9a6aae44185ba0ffa01c04811a27a2c7dbe1a146032a5bc4496",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14644745,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_50",
+  "status": "completed",
+  "attempt_id": "985a18cabbdf",
+  "started_at": "2026-09-26T15:39:38.190836+00:00",
+  "ended_at": "2026-09-26T15:39:45.640950+00:00",
+  "elapsed_seconds": 7.45,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_50.json",
+   "sha256": "e46c25111691b2a19f66eaaa0fda6a758e57a576fe2a3747d272c0993bc141f8",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_50.feat.f32",
+    "bytes": 47130576,
+    "sha256": "6cbb000abbe2c6a58fe7e17048ba991c234812ca6ef1a11b911c3ff802222bba",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_50.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_50.age.f32",
+    "bytes": 11782644,
+    "sha256": "d2db0470afeaec901e905f1f84e515de4a1522f7c0ad0304a253fb56c5edc292",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 4974682,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_51",
+  "status": "completed",
+  "attempt_id": "12ed4c1e7b30",
+  "started_at": "2026-09-26T15:39:45.746800+00:00",
+  "ended_at": "2026-09-26T15:39:52.857399+00:00",
+  "elapsed_seconds": 7.11,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_51.json",
+   "sha256": "4898c094c4bea913a11baa44536a7c8fb9c3bf4e375b46c82627942764308a94",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_51.feat.f32",
+    "bytes": 47130576,
+    "sha256": "00c12ffb0247d448c5b357b13826101f85cd3a2719618dc1dd74c8b57ea1b804",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_51.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_51.age.f32",
+    "bytes": 11782644,
+    "sha256": "d2db0470afeaec901e905f1f84e515de4a1522f7c0ad0304a253fb56c5edc292",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 4974682,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_52",
+  "status": "completed",
+  "attempt_id": "c0169097abff",
+  "started_at": "2026-09-26T15:39:52.955407+00:00",
+  "ended_at": "2026-09-26T15:40:00.271917+00:00",
+  "elapsed_seconds": 7.33,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_52.json",
+   "sha256": "7a6ac6f7f28c02b321f6c52a2d147df91aab7768b3ee06272a7d98cb5a5931ae",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_52.feat.f32",
+    "bytes": 47130576,
+    "sha256": "baea42eba5cc70ce072ea05cf3260ba212ca1d308b54944b7101a05e592ab7f7",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_52.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_52.age.f32",
+    "bytes": 11782644,
+    "sha256": "d2db0470afeaec901e905f1f84e515de4a1522f7c0ad0304a253fb56c5edc292",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 4974682,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_57",
+  "status": "completed",
+  "attempt_id": "915c68bb66f4",
+  "started_at": "2026-09-26T15:40:00.368932+00:00",
+  "ended_at": "2026-09-26T15:40:08.873283+00:00",
+  "elapsed_seconds": 8.5,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_57.json",
+   "sha256": "04fd99c2bc0d3ab5a529aa45f48388cc928a130775d1b8b6183204dd8e798e48",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_57.feat.f32",
+    "bytes": 47130576,
+    "sha256": "a09bc5ba7471f14713a0287f43ce83a9bbc8dcd1a7597081f66bb437ffb792b8",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_57.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_57.age.f32",
+    "bytes": 11782644,
+    "sha256": "516259009bf9724a8b88f05e025a755f943a22c24d121b9256b91b00d6157c67",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14639410,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_58",
+  "status": "completed",
+  "attempt_id": "ccaa02cf6684",
+  "started_at": "2026-09-26T15:40:08.973433+00:00",
+  "ended_at": "2026-09-26T15:40:16.778698+00:00",
+  "elapsed_seconds": 7.8,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_58.json",
+   "sha256": "020d7b83a39bff7513193ff873b3ff7ce02949af38dff45b5eb84defa09e4b01",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_58.feat.f32",
+    "bytes": 47130576,
+    "sha256": "0d1f925d06fbd67a9fc2f7bd5ef7fa7c34b61cdb115dfafe0faf918c841cfca3",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_58.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_58.age.f32",
+    "bytes": 11782644,
+    "sha256": "516259009bf9724a8b88f05e025a755f943a22c24d121b9256b91b00d6157c67",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14639410,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_59",
+  "status": "completed",
+  "attempt_id": "61cb5d33ff4b",
+  "started_at": "2026-09-26T15:40:16.856917+00:00",
+  "ended_at": "2026-09-26T15:40:24.518669+00:00",
+  "elapsed_seconds": 7.66,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_59.json",
+   "sha256": "0c61979bea1813f74b115dad5af60295768d43249fd5ce7b8a3977bb345318a8",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_59.feat.f32",
+    "bytes": 47130576,
+    "sha256": "a7f0fe5bd5884d337e79d66e6e6753acb9aa1bc1d6f49139813733fae5563c51",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_59.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_59.age.f32",
+    "bytes": 11782644,
+    "sha256": "516259009bf9724a8b88f05e025a755f943a22c24d121b9256b91b00d6157c67",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14639410,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_60",
+  "status": "completed",
+  "attempt_id": "0c529fd29d50",
+  "started_at": "2026-09-26T15:40:24.616664+00:00",
+  "ended_at": "2026-09-26T15:40:32.079291+00:00",
+  "elapsed_seconds": 7.45,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_60.json",
+   "sha256": "364b3e5db96a9d64ab8e1ae5028ee889b5eeeb2c3e2dd1ff51c806cb1776f7db",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_60.feat.f32",
+    "bytes": 47130576,
+    "sha256": "a06aaaf9031f83ba1347a0faa44d22f0f81193cbd89db1ccd19d9db9854d9eee",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_60.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_60.age.f32",
+    "bytes": 11782644,
+    "sha256": "516259009bf9724a8b88f05e025a755f943a22c24d121b9256b91b00d6157c67",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14639410,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_61",
+  "status": "completed",
+  "attempt_id": "14c015c6c4bb",
+  "started_at": "2026-09-26T15:40:32.159913+00:00",
+  "ended_at": "2026-09-26T15:40:38.284743+00:00",
+  "elapsed_seconds": 6.11,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_61.json",
+   "sha256": "60e664699eec9ae7983330f366f68adb6c6e115b8eb4c9b0c279d9635a7a7553",
+   "size_bytes": 1135
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_61.feat.f32",
+    "bytes": 47130576,
+    "sha256": "b4190bac7316778b4aaa3c3df942cc550bbe60b5ff0e58163c6adfd4ce631a4d",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_61.valid.u1",
+    "bytes": 2945661,
+    "sha256": "547039116b7b6e8b2315d638612f1e693b9f9ae261aa04695f6b739d1ea8ee30",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_61.age.f32",
+    "bytes": 11782644,
+    "sha256": "5395a2977a0b6cdf35cb4f08ef2ad09c150c015534bb4c2edf615002f3177d26",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 487448,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_62",
+  "status": "completed",
+  "attempt_id": "1d0ba98dc65d",
+  "started_at": "2026-09-26T15:40:38.375739+00:00",
+  "ended_at": "2026-09-26T15:40:44.928622+00:00",
+  "elapsed_seconds": 6.56,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_62.json",
+   "sha256": "7aa9976385284c25d55379313e94f31def0bf4c77e63f636927a01e46cabce8d",
+   "size_bytes": 1135
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_62.feat.f32",
+    "bytes": 47130576,
+    "sha256": "147d9ce28d1abdd2f78f5e78a90f7814e5cb9d44b6639b12d9767a4ddc8715ba",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_62.valid.u1",
+    "bytes": 2945661,
+    "sha256": "547039116b7b6e8b2315d638612f1e693b9f9ae261aa04695f6b739d1ea8ee30",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_62.age.f32",
+    "bytes": 11782644,
+    "sha256": "5395a2977a0b6cdf35cb4f08ef2ad09c150c015534bb4c2edf615002f3177d26",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 487448,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_63",
+  "status": "completed",
+  "attempt_id": "cdd4a087e3f9",
+  "started_at": "2026-09-26T15:40:45.007151+00:00",
+  "ended_at": "2026-09-26T15:40:50.936807+00:00",
+  "elapsed_seconds": 5.92,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_63.json",
+   "sha256": "0912fd9286eb6f85466d2bc26e16a53d553084fcafcefd21b2eefee09b940415",
+   "size_bytes": 1135
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_63.feat.f32",
+    "bytes": 47130576,
+    "sha256": "8951f74e50d888e4b3d63c4071aa5060ba9ecb466d715a16a0c4a3fe7cc01524",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_63.valid.u1",
+    "bytes": 2945661,
+    "sha256": "547039116b7b6e8b2315d638612f1e693b9f9ae261aa04695f6b739d1ea8ee30",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_63.age.f32",
+    "bytes": 11782644,
+    "sha256": "5395a2977a0b6cdf35cb4f08ef2ad09c150c015534bb4c2edf615002f3177d26",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 487448,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_64",
+  "status": "completed",
+  "attempt_id": "b5e25f5ae386",
+  "started_at": "2026-09-26T15:40:51.018523+00:00",
+  "ended_at": "2026-09-26T15:40:56.555631+00:00",
+  "elapsed_seconds": 5.55,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_64.json",
+   "sha256": "6e6b9897673514fbbfb5f6b9315dad511708c61ee568275b9457263e1c8bf236",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_64.feat.f32",
+    "bytes": 47130576,
+    "sha256": "8d49af92d29b2be3030339711d10822abb90f645603080c88f5e094e0c830eb6",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_64.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_64.age.f32",
+    "bytes": 11782644,
+    "sha256": "a1bd5fdec9489c548b2ff2b0c4474d590e2bc6a5af993bf08913cff9e6c452cc",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 4810995,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_65",
+  "status": "completed",
+  "attempt_id": "d2cf3c9a8043",
+  "started_at": "2026-09-26T15:40:56.623997+00:00",
+  "ended_at": "2026-09-26T15:41:06.144642+00:00",
+  "elapsed_seconds": 9.52,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_65.json",
+   "sha256": "c1ed86b9410a71945bf82ee0a4089354dec3bb87f5f6ec7a7045e77060712813",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_65.feat.f32",
+    "bytes": 47130576,
+    "sha256": "121ab5961a22456ecbb8ef27007e13d342e23eca675cc083c013c42d851fc348",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_65.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_65.age.f32",
+    "bytes": 11782644,
+    "sha256": "a1bd5fdec9489c548b2ff2b0c4474d590e2bc6a5af993bf08913cff9e6c452cc",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 4810995,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_66",
+  "status": "completed",
+  "attempt_id": "5827f1d6e3b6",
+  "started_at": "2026-09-26T15:41:06.226504+00:00",
+  "ended_at": "2026-09-26T15:41:13.659824+00:00",
+  "elapsed_seconds": 7.42,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_66.json",
+   "sha256": "56ca76417202f38184dce1fd39538042e040422b94bd49ba868fb31d7466d47d",
+   "size_bytes": 1136
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_66.feat.f32",
+    "bytes": 47130576,
+    "sha256": "7aa59d0d5cab14a1e49d11eddc5153afe5deed6944fef5cafa3d820cece50bd1",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_66.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_66.age.f32",
+    "bytes": 11782644,
+    "sha256": "a1bd5fdec9489c548b2ff2b0c4474d590e2bc6a5af993bf08913cff9e6c452cc",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 4810995,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_70",
+  "status": "completed",
+  "attempt_id": "ad3ed62d478d",
+  "started_at": "2026-09-26T15:41:13.729680+00:00",
+  "ended_at": "2026-09-26T15:41:25.970748+00:00",
+  "elapsed_seconds": 12.24,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_70.json",
+   "sha256": "dfdfd2c95dcbbb9bed778bb73ae2b910d818aea3acf366c70fe8630c1df9edbe",
+   "size_bytes": 1138
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_70.feat.f32",
+    "bytes": 47130576,
+    "sha256": "73091140b5eaad2db8399154ce0510966b519d4fd58011a553b2d181f4fd6648",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_70.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_70.age.f32",
+    "bytes": 11782644,
+    "sha256": "e7e4999ae7eebad800cdeea56b68f88f8a45456b2e1b7dccd03a4c2f877ee924",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14670328,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_71",
+  "status": "completed",
+  "attempt_id": "8c50c38e7a05",
+  "started_at": "2026-09-26T15:41:26.043639+00:00",
+  "ended_at": "2026-09-26T15:41:33.996947+00:00",
+  "elapsed_seconds": 7.95,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_71.json",
+   "sha256": "d33001324c2a56a46e11243889897c4ee1383813c27f9815ca4cf11b9dd3e1f1",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_71.feat.f32",
+    "bytes": 47130576,
+    "sha256": "86f0849f38928a851d6d0fd3506e8b2ab016a219bf34e334c5f716f18624e195",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_71.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_71.age.f32",
+    "bytes": 11782644,
+    "sha256": "6418bffad3268cd466938c3460c72eaa2fb0447835dc261304fc0fdbb6bf5bba",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14666814,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_72",
+  "status": "completed",
+  "attempt_id": "43bd2317fad0",
+  "started_at": "2026-09-26T15:41:34.094863+00:00",
+  "ended_at": "2026-09-26T15:41:43.077202+00:00",
+  "elapsed_seconds": 8.98,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_72.json",
+   "sha256": "bba6c7402ff717c6acc1d582a9fe1b14e10564c53fd6658cd1e5d049be07d61e",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_72.feat.f32",
+    "bytes": 47130576,
+    "sha256": "56e59d12db91636c34914f214b6b29db6818c2c2a78f17905d3a759a1c5cb70b",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_72.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_72.age.f32",
+    "bytes": 11782644,
+    "sha256": "40339b6b14cf135877b0a8dd96eb2fe15538a5c467a8753289d1234708c2963e",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14668450,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_73",
+  "status": "completed",
+  "attempt_id": "b274f0ebfa6e",
+  "started_at": "2026-09-26T15:41:43.162767+00:00",
+  "ended_at": "2026-09-26T15:41:50.941268+00:00",
+  "elapsed_seconds": 7.77,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_73.json",
+   "sha256": "6b146bce401c0c31774196c351a0b2943a935795ad1f1757de5214f9e6c2caa5",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_73.feat.f32",
+    "bytes": 47130576,
+    "sha256": "2731d06d7a4fc2a41801270ddc8d2fb3ca0fcd160c186bf47ef88fe6eb0bab9a",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_73.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_73.age.f32",
+    "bytes": 11782644,
+    "sha256": "bdf5cd0ca6d76e04a7bf4e9318d80c1184fb2760f916645ffcbaddc4eaaf7d42",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14669336,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_74",
+  "status": "completed",
+  "attempt_id": "85c8e9c48129",
+  "started_at": "2026-09-26T15:41:51.036315+00:00",
+  "ended_at": "2026-09-26T15:42:01.727520+00:00",
+  "elapsed_seconds": 10.69,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_74.json",
+   "sha256": "9961a3e408a423f7afa6cee5705cbdb08c3027494ad5ad716c2520fa4ef5cd31",
+   "size_bytes": 1138
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_74.feat.f32",
+    "bytes": 47130576,
+    "sha256": "f9b9df24849796a153157050f22fbb27849b0b3b3ea22a3e60f731e7f3bd8a04",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_74.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_74.age.f32",
+    "bytes": 11782644,
+    "sha256": "a438b6ef3ab290477698fc0a6a96dbd2d8ba212463473d8053b4467089911c05",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 19286353,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_75",
+  "status": "completed",
+  "attempt_id": "79afd6886a34",
+  "started_at": "2026-09-26T15:42:01.812723+00:00",
+  "ended_at": "2026-09-26T15:42:10.585224+00:00",
+  "elapsed_seconds": 8.78,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_75.json",
+   "sha256": "e2344c90a8da6519ea8145a1ab974fa355d3587cdcc5e89b06b553e577e11e77",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_75.feat.f32",
+    "bytes": 47130576,
+    "sha256": "a9e0726873ade8e952048f6ab80aa330ca884ed4babc4288f657eae7ccf0a906",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_75.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_75.age.f32",
+    "bytes": 11782644,
+    "sha256": "f7f35984b965e26f9e083d9cdc11693b4a78ff1753f250dd0616ee0f0e8c1f70",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14667583,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "prep:channel_76",
+  "status": "completed",
+  "attempt_id": "07ef05e9c761",
+  "started_at": "2026-09-26T15:42:10.666304+00:00",
+  "ended_at": "2026-09-26T15:42:19.616877+00:00",
+  "elapsed_seconds": 8.95,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/prep__channel_76.json",
+   "sha256": "ac02321bef11cacc55918a7a32eeb2d5b54ab007c37e94aca12f8a4282bee2f7",
+   "size_bytes": 1137
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_76.feat.f32",
+    "bytes": 47130576,
+    "sha256": "704ebaf6601616cf0c2debe4bb703f80e2702428cb70533e2fd8c9ac9b80974e",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_76.valid.u1",
+    "bytes": 2945661,
+    "sha256": "6fb41dbfdf3a8810be5f642c8c6f56bcb9dd1e5f5d32b47384551d52c4265562",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/prep/channel_76.age.f32",
+    "bytes": 11782644,
+    "sha256": "975ccb507d7eff3ce47631466b896b699fc8c14679011afbe53c1fc155d48563",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "n_samples": 14671647,
+   "n_windows": 2945661
+  }
+ },
+ {
+  "unit_id": "stdz:primary",
+  "status": "completed",
+  "attempt_id": "7df3dbdd1d9f",
+  "started_at": "2026-09-26T15:42:19.716273+00:00",
+  "ended_at": "2026-09-26T15:49:40.535510+00:00",
+  "elapsed_seconds": 440.83,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/stdz__primary.json",
+   "sha256": "289d7bd2a4b5c7e7d04a19191867eb2cfa17b7d84d536b1e64b108e83c418929",
+   "size_bytes": 12063
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/Z.f32",
+    "bytes": 2733573408,
+    "sha256": "c2a741062f11bcb2adf1c747d0041ef12d6b56b653f2cb3899cacab095fb7338",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/stale.f32",
+    "bytes": 11782644,
+    "sha256": "2a292cd0fa0091fbd5d87003add5b8b3705c8b601742c3c28c482761b80f1186",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/meta.npz",
+    "bytes": 36179294,
+    "sha256": "38132d148fbe5902950de6a950145f8f22650e5c88861e5084cf9612ecef651d",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/stats.json",
+    "bytes": 13202,
+    "sha256": "afc27d3ff93404983c3315dbf9ee442566f2302986157b511cc7945cb6df2262",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_12.f32",
+    "bytes": 11782644,
+    "sha256": "b771d58c95416d6043017a27d3cf2a159799c3005b04cd5713bc69c3c97e6a61",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_13.f32",
+    "bytes": 11782644,
+    "sha256": "af7f5676d5ce173a5bdd8600b45e3b3eab658ba84f56252c97c3f2b09efb2e46",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_14.f32",
+    "bytes": 11782644,
+    "sha256": "f69fe50e6d4ca565e7f4db3776892ab6be1fa9c233827d4d9592a4eca03ca616",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_15.f32",
+    "bytes": 11782644,
+    "sha256": "ed93be18f34147365d96ed07f37a3bd6e7226a9cf73cb4bc8a2e8ecac16be7e9",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_16.f32",
+    "bytes": 11782644,
+    "sha256": "d917f9fcf602ceac949530457606da60ea5cb7904c17d19152db4e37a0cb41a9",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_17.f32",
+    "bytes": 11782644,
+    "sha256": "f57bba6dafdeb476a9b0ae8e4b990a6792eb5ea0c0d71ce138c4e3b8a0950149",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_18.f32",
+    "bytes": 11782644,
+    "sha256": "6c6888f87ae61485f7cec6ab11788070a579bf1b149b1c5f32c3bf64cc8ba6e7",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_19.f32",
+    "bytes": 11782644,
+    "sha256": "e9af4caec165b79c17b6bf19aa46504dc0485b51f7730d08d7949a76eb25ec57",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_20.f32",
+    "bytes": 11782644,
+    "sha256": "97e6ff7a8118100f9bb983c635ed8e6b6958ca65a5ae81afc51391842b5b2ce8",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_21.f32",
+    "bytes": 11782644,
+    "sha256": "974b226ece9a63243d09d85721f463b3e638f808a17a6dd79e45191f88fd0a67",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_22.f32",
+    "bytes": 11782644,
+    "sha256": "2ebd71e0eee5cfcadf6bcffe8ca936f4751650d811c49a219ba3b48ea686f254",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_23.f32",
+    "bytes": 11782644,
+    "sha256": "2bd0ef1c6469a98babc33623ccbd6ef36fc6cc0f35af7f34efddae3409b01a74",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_24.f32",
+    "bytes": 11782644,
+    "sha256": "50616ee29be8b16e33b2c3c5bc332284be99a202eec04a1ecffddd55a7d9d486",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_25.f32",
+    "bytes": 11782644,
+    "sha256": "e7cd05e167baa1d765b0f4096c7c895292665c1e16043dbf8ee6fb079011cbf6",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_26.f32",
+    "bytes": 11782644,
+    "sha256": "358a89b383ecb327a002e7f298159e45f543d1096d037a60c199d2ec59b585fd",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_27.f32",
+    "bytes": 11782644,
+    "sha256": "9966314145dadcc5666fe78c3865ae38cfcf2b56e1d09d149c41da201544dfc9",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_28.f32",
+    "bytes": 11782644,
+    "sha256": "55d05addcabf3d9072543c745e7e448ff6ed02c099f49e1a2cd349ed8a49885b",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_29.f32",
+    "bytes": 11782644,
+    "sha256": "7f10d5baa1f51d3d06bc467895b12eaf80b1c96d7ef6f3ded852d9fb69e8caed",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_30.f32",
+    "bytes": 11782644,
+    "sha256": "6872c1b5bdd24e0e1d976422395431ef646ed56c47b90c62b96d51cb723ee41b",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_31.f32",
+    "bytes": 11782644,
+    "sha256": "a29824800f5f222666ca97ee6bce0d9fa3f5044302b6151fe4c8d6a489159f5a",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_32.f32",
+    "bytes": 11782644,
+    "sha256": "063fd82879244c56c51b897db84bb05218b0d8882b7baba0a5260ea57e57701a",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_33.f32",
+    "bytes": 11782644,
+    "sha256": "16509d51b496fedf76e0cf2f209531118d069e2ce376c2b17269de7ea1d400f6",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_34.f32",
+    "bytes": 11782644,
+    "sha256": "d7f279d43badb5bb9537ee75c2f74ba98c4ca69fbb776b1f004669d35062b1b4",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_35.f32",
+    "bytes": 11782644,
+    "sha256": "e396f8e06d440536f1ac925f93ac56b52c58755f6a1e9cb4b5224d2b562e3b29",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_36.f32",
+    "bytes": 11782644,
+    "sha256": "c5eef2528e027277d958714a15e461bc8719b26e7ad296348776e5a528ec2bf6",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_37.f32",
+    "bytes": 11782644,
+    "sha256": "aaed3e469f27b6a13533aff1cd63fbaeab6b392cc21891b02fae6cbe9d2a80e2",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_38.f32",
+    "bytes": 11782644,
+    "sha256": "e21c2c3beaee9e365a8cc136bd56a1c013da060a2b5bf4d424afc44d34c047ed",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_39.f32",
+    "bytes": 11782644,
+    "sha256": "47f0a73a7d41491a8883c240d15302ae784b27aee571bce4cad9e8b8b2b3db98",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_40.f32",
+    "bytes": 11782644,
+    "sha256": "06f13a4f024a9c74f35f8ebc78944ae7ad3b2a8ff626d73224425300a8303b45",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_41.f32",
+    "bytes": 11782644,
+    "sha256": "e1ea857fe75fc01605997d063099ab6fc6d5fe0053bf748112e38dc9d5011dfc",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_42.f32",
+    "bytes": 11782644,
+    "sha256": "b44b29fa182278e7fda2be92d1e74f1a9a8da4d53203ea1e1a1f3a015bdaa9c0",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_43.f32",
+    "bytes": 11782644,
+    "sha256": "00530d00d1fe4d2bfc98e957c4b5d7a8205ba9553836ca40cea5358bc4875f6b",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_44.f32",
+    "bytes": 11782644,
+    "sha256": "daee97d7a78e86776453030a9a23b48afd7eb2f3d06c4d188c6f56ca7e518ddd",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_45.f32",
+    "bytes": 11782644,
+    "sha256": "68de793b1ab65705c5990a8d486c1355ca73cac6d5ec57abd54a83db9b6d5c76",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_46.f32",
+    "bytes": 11782644,
+    "sha256": "ed02091a6b679792f8af37ae61af86c8bbaae24171731562f3d0f78bcf3a8399",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_47.f32",
+    "bytes": 11782644,
+    "sha256": "4ecb98be00f1a4668bd636d0482f6a9c35f03916459a974ce0fe0bf6b5d5e114",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_48.f32",
+    "bytes": 11782644,
+    "sha256": "8249234e7ec84544dc9c360d295eecc0c89e1b8d73669165ee28822657e07e71",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_49.f32",
+    "bytes": 11782644,
+    "sha256": "469f2620a72bb13cdfb145982b9c9a6b461d780081af1e2bb23b5ac44015f125",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_50.f32",
+    "bytes": 11782644,
+    "sha256": "a89ea3cf582e70fd386aa146c0ec770f61854c5d2c5cd8bdc67ef833be258ff1",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_51.f32",
+    "bytes": 11782644,
+    "sha256": "3aec59da002d0491405e7d09a19cdd557e3917a25157bc8cc0069ca22af47d3a",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_52.f32",
+    "bytes": 11782644,
+    "sha256": "410150d800f2edae3c8c48e7b176a027919cc71110375873b5d48560b5c12fa5",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_57.f32",
+    "bytes": 11782644,
+    "sha256": "fc667d830aa99af4b88796cac54f89da972ad56ef60f3f0da59fba3845df9bd7",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_58.f32",
+    "bytes": 11782644,
+    "sha256": "54955edaf71b6ea24833fc95679935c6787b7c823ebc2a78c3ef36bce873f1d9",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_59.f32",
+    "bytes": 11782644,
+    "sha256": "c7f937c7847226a34e8cf433cb9e07fa828cd3079533b02e257c1e784cd8e74e",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_60.f32",
+    "bytes": 11782644,
+    "sha256": "48e0e9abe7fdbcfd821bee39e0a0ca02b3b871f35c74f679163b502b4f9d52c6",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_61.f32",
+    "bytes": 11782644,
+    "sha256": "561b930c34ea60c076cd577d3a19847bfbc1c6dbec4f90fd29d85a233ea8fa2b",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_62.f32",
+    "bytes": 11782644,
+    "sha256": "0ccee15b69987665e10599699c996e6219716b8b11c77cf734f45cf1d62d2910",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_63.f32",
+    "bytes": 11782644,
+    "sha256": "fad7446b833ffa35e27040ee52b28b8c14d5dcc72a1f592b28bdf7ecd783548a",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_64.f32",
+    "bytes": 11782644,
+    "sha256": "4a0caed15bd3bbebd62ffeec29d265c3f84f499b4cc0b425d396b09a05cedea1",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_65.f32",
+    "bytes": 11782644,
+    "sha256": "43520b9de6159dcf90f58f5fda279fe104d59979ff6bdd6e2a5bf64fb7ffb688",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_66.f32",
+    "bytes": 11782644,
+    "sha256": "f775aaa40fbbeadc3de75b6b71166b92a896c65aa70ef41ac57e20e95870aca7",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_70.f32",
+    "bytes": 11782644,
+    "sha256": "42556f1326e9be10dfbbd6d08846ed2373933448b6ac15117fe1046965b82cb9",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_71.f32",
+    "bytes": 11782644,
+    "sha256": "8b2ac286168572db7ef115c535986037ffeb861f0e87d8a7709493c0e2c6f8dc",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_72.f32",
+    "bytes": 11782644,
+    "sha256": "72b63e997bb04f13905e769b92f7a4432fdb2bc2ef7aeaae717ed4b90d85b344",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_73.f32",
+    "bytes": 11782644,
+    "sha256": "7213894d641ea80f886ace1ce49ee7475c0fae2ae3137f7d2093c33153a8f06a",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_74.f32",
+    "bytes": 11782644,
+    "sha256": "25a84c91f55c0150eae762f7170ad15aa81c3c86073ea28188ed7a8616165470",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_75.f32",
+    "bytes": 11782644,
+    "sha256": "2961d2d8fb3d2b7b650a76d7fd9eaa5eda7b2d70e2be26c2d49ea2d0c6babaa6",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/braw/channel_76.f32",
+    "bytes": 11782644,
+    "sha256": "232d50f2a48ceeeb1d2b3a59bade7ec56b5bb0e13440728a0d1c0e2acb28579c",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "guarded_feature_channels": [],
+   "guarded_raw_channels": [],
+   "n_nominal_fit": 1277339,
+   "n_nominal_val": 48818,
+   "n_sup_neg": 1277339,
+   "n_sup_pos": 141528,
+   "n_test_valid": 1472829,
+   "n_valid": 2945658
+  }
+ },
+ {
+  "unit_id": "stdz:light",
+  "status": "completed",
+  "attempt_id": "2851081253ff",
+  "started_at": "2026-09-26T15:49:46.522307+00:00",
+  "ended_at": "2026-09-26T15:50:16.871315+00:00",
+  "elapsed_seconds": 30.34,
+  "code_class": "pre_refactor",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/stdz__light.json",
+   "sha256": "5ebcd078f23030a2d09bff3e6688977a7e8187200ec3311453b77c8355d7615f",
+   "size_bytes": 2522
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/Z.f32",
+    "bytes": 282783456,
+    "sha256": "8bd6b539a12b7d3efd290673994122cce2d6921200ef561bca91d9baae19dbca",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/stale.f32",
+    "bytes": 11782644,
+    "sha256": "31e5215eacc5735a67092cb9dd8360757ef32bf762a6a72751d79bc484a68212",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/meta.npz",
+    "bytes": 36175758,
+    "sha256": "175dfd956dcbc72c36ccf776ded0da20ce489055acfa4ed73dfe8f7488d3d748",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/stats.json",
+    "bytes": 1762,
+    "sha256": "3ac9b6b2a74eb84ae9dabf715cc29959d76472d04775114eba9bb89994b69f1e",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/braw/channel_41.f32",
+    "bytes": 11782644,
+    "sha256": "e1ea857fe75fc01605997d063099ab6fc6d5fe0053bf748112e38dc9d5011dfc",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/braw/channel_42.f32",
+    "bytes": 11782644,
+    "sha256": "b44b29fa182278e7fda2be92d1e74f1a9a8da4d53203ea1e1a1f3a015bdaa9c0",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/braw/channel_43.f32",
+    "bytes": 11782644,
+    "sha256": "00530d00d1fe4d2bfc98e957c4b5d7a8205ba9553836ca40cea5358bc4875f6b",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/braw/channel_44.f32",
+    "bytes": 11782644,
+    "sha256": "daee97d7a78e86776453030a9a23b48afd7eb2f3d06c4d188c6f56ca7e518ddd",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/braw/channel_45.f32",
+    "bytes": 11782644,
+    "sha256": "68de793b1ab65705c5990a8d486c1355ca73cac6d5ec57abd54a83db9b6d5c76",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/braw/channel_46.f32",
+    "bytes": 11782644,
+    "sha256": "ed02091a6b679792f8af37ae61af86c8bbaae24171731562f3d0f78bcf3a8399",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "guarded_feature_channels": [],
+   "guarded_raw_channels": [],
+   "n_nominal_fit": 1277341,
+   "n_nominal_val": 48818,
+   "n_sup_neg": 1277341,
+   "n_sup_pos": 141528,
+   "n_test_valid": 1472829,
+   "n_valid": 2945660
+  }
+ },
+ {
+  "unit_id": "fit:primary:lr:0",
+  "status": "completed",
+  "attempt_id": "d971125ed828",
+  "started_at": "2026-09-26T19:23:02.757711+00:00",
+  "ended_at": "2026-09-26T19:24:33.635614+00:00",
+  "elapsed_seconds": 90.88,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__lr__0.json",
+   "sha256": "c763fff2062a4cf007017c1c7e1c968dcce0d9cd9b019d0f39cbba1780fe4798",
+   "size_bytes": 1190
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r0.joblib",
+    "bytes": 2719,
+    "sha256": "2c97c738e51572293adf1a9ae7bd2dd5f1eef9717aef82069ea00ca25ebce0e8",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "1046dc76672681af263a6dea33c0ac0a20bdce60025c80b384766be1948f9b2a",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "659accf7c229ab67675aefe1a6112768ce6b0e67efbc5f14d3384ae9c448ce31",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 77.95,
+   "n_fit": 100000,
+   "positives": 10009,
+   "score_test_seconds": 6.89
+  }
+ },
+ {
+  "unit_id": "fit:primary:lr:1",
+  "status": "completed",
+  "attempt_id": "f9026fdbb8f4",
+  "started_at": "2026-09-26T19:24:33.676281+00:00",
+  "ended_at": "2026-09-26T19:25:22.766396+00:00",
+  "elapsed_seconds": 49.08,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__lr__1.json",
+   "sha256": "a50f35a6ee90394fff38127b1d183a9830c936e80b0fa9593410835310ed88ab",
+   "size_bytes": 1189
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r1.joblib",
+    "bytes": 2719,
+    "sha256": "d9a6a75488dbca33d74079485257ffde36c0e09df22f0a1eab1fea4d24e49218",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "6c6227c892620689bfc70fff4766ca1643cdd2fc4e708d8ee7dac382dfbf800d",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "414f36cce15b787091d99295493d80c1485008b3dc6562549de8d6319d2299ac",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 29.22,
+   "n_fit": 100000,
+   "positives": 10040,
+   "score_test_seconds": 9.3
+  }
+ },
+ {
+  "unit_id": "fit:primary:lr:2",
+  "status": "completed",
+  "attempt_id": "08d59ef2141d",
+  "started_at": "2026-09-26T19:25:22.814948+00:00",
+  "ended_at": "2026-09-26T19:26:42.488501+00:00",
+  "elapsed_seconds": 79.67,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__lr__2.json",
+   "sha256": "e3f4b880e6ee4f9f649e9efee3c9d8d3568cc582880018809be83099811c23f8",
+   "size_bytes": 1190
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r2.joblib",
+    "bytes": 2719,
+    "sha256": "6b197a526a0ff17623c4305db08f0d146dace0c3c9d99d199a9f403f44f5c70e",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "d93eace9043d52dce01519f3b729274842ba04a0ae7476cd750289ebaee3bcaf",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/lr_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "439a7b572a580bc8225cbaeac060c4c7a5dad824652117eee746b4675f86561f",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 48.59,
+   "n_fit": 100000,
+   "positives": 9996,
+   "score_test_seconds": 19.77
+  }
+ },
+ {
+  "unit_id": "fit:primary:dtree:0",
+  "status": "completed",
+  "attempt_id": "241dea262930",
+  "started_at": "2026-09-28T00:28:52.515396+00:00",
+  "ended_at": "2026-09-28T00:29:14.705685+00:00",
+  "elapsed_seconds": 22.19,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__dtree__0.json",
+   "sha256": "b64808745ede9c23a17bfd9d00478921e6f1013e31bfeb923aaef0e8788b152e",
+   "size_bytes": 1202
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r0.joblib",
+    "bytes": 2793,
+    "sha256": "c31d61625020086d44c942c0ceb03d17f23499ba8739478d9eef254541bb7bf6",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "08fe40dd83b2061eab9c2a63f71bc2645aa4b60a615d353610cb58e508a8be6d",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "f1558090aaa5fc599b9dc6ab6675535426068c744092209f17bdfbc2c7494b0e",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 10.06,
+   "n_fit": 100000,
+   "positives": 10009,
+   "score_test_seconds": 6.08
+  }
+ },
+ {
+  "unit_id": "fit:primary:dtree:1",
+  "status": "completed",
+  "attempt_id": "c14dcd4aa6c5",
+  "started_at": "2026-09-28T00:29:14.744103+00:00",
+  "ended_at": "2026-09-28T00:29:31.666114+00:00",
+  "elapsed_seconds": 16.92,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__dtree__1.json",
+   "sha256": "76156f005ad23524a85a9393af1d136de80629548377c416f03a96f1aede6405",
+   "size_bytes": 1201
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r1.joblib",
+    "bytes": 2793,
+    "sha256": "98afd2d7ced6406c1360372192c6b2927fbf9a2ad8d1d370dd934f2616677aca",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "cb3bd09e25ffdbf71950f2d5ba86891e3cd052105577b8f17c840bb021c10902",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "30deb5905456e9c5e96a98ec4cc2a7eb215c14c78b986dbedef0f8e25c5e496c",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 7.28,
+   "n_fit": 100000,
+   "positives": 10040,
+   "score_test_seconds": 3.75
+  }
+ },
+ {
+  "unit_id": "fit:primary:dtree:2",
+  "status": "completed",
+  "attempt_id": "76a3f5f2db5e",
+  "started_at": "2026-09-28T00:29:31.689047+00:00",
+  "ended_at": "2026-09-28T00:29:48.891642+00:00",
+  "elapsed_seconds": 17.2,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__dtree__2.json",
+   "sha256": "9a95b316b6e24be5750b1a19ace055cdceb3fd1de332bd521f936143a1b11d4e",
+   "size_bytes": 1199
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r2.joblib",
+    "bytes": 2953,
+    "sha256": "9ffe05b347a0f73b66ef2fc0291bfc54e55bf6c5350210659759c3e55c028878",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "66074d5e13c948e527569c6243c8eef140868b3fd60413062eccbc11b80fcb93",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/dtree_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "1b368ca5641dea20cd95f32e5cbcb72a00248a4724b7621c655a5a8db99c322e",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 8.64,
+   "n_fit": 100000,
+   "positives": 9996,
+   "score_test_seconds": 3.62
+  }
+ },
+ {
+  "unit_id": "fit:primary:iforest:0",
+  "status": "completed",
+  "attempt_id": "d3c0c2777c8e",
+  "started_at": "2026-09-28T00:29:48.924097+00:00",
+  "ended_at": "2026-09-28T00:30:12.156567+00:00",
+  "elapsed_seconds": 23.24,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__iforest__0.json",
+   "sha256": "7ce3898c496c31481a2275b24e22f395389b5ef2f2a97012245a6fbb93e70d2f",
+   "size_bytes": 1212
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r0.joblib",
+    "bytes": 1680989,
+    "sha256": "acb70e12501b1df0f79c4df292bed832459ed589f4da735ae6623cdaf85adc08",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "7a88462d2b59a49356b2aa7e08a70f6591aa70dda7fc732c31efdc6025887952",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "dde38e1354cc49739c422ecbd39890cfa29bb7dd1f9b05abab630883643e293c",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.36,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 17.55
+  }
+ },
+ {
+  "unit_id": "fit:primary:iforest:1",
+  "status": "completed",
+  "attempt_id": "9b48b7de16e2",
+  "started_at": "2026-09-28T00:30:12.180134+00:00",
+  "ended_at": "2026-09-28T00:30:35.709252+00:00",
+  "elapsed_seconds": 23.53,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__iforest__1.json",
+   "sha256": "ff8dfb4fb32df41500247d8c69241b72b552633ff1af1937212867b043b1ce82",
+   "size_bytes": 1212
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r1.joblib",
+    "bytes": 1726925,
+    "sha256": "9bc82308a550f6daa25393f05dda658f9137a164975dc3f0d1033f2e0130a7ce",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "8f02c95d640803eeb7ab823c4c55f9468fbb4665bdcb03fefa1b499a0c2416ab",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "5b39849c264ade95b45292cae54bd6a9c7082678d4bf1433c103318f30e2208c",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.36,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 18.69
+  }
+ },
+ {
+  "unit_id": "fit:primary:iforest:2",
+  "status": "completed",
+  "attempt_id": "349205c63af1",
+  "started_at": "2026-09-28T00:30:35.733187+00:00",
+  "ended_at": "2026-09-28T00:31:03.510858+00:00",
+  "elapsed_seconds": 27.78,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__iforest__2.json",
+   "sha256": "9fbc3899d628824689c5700b47e39d5eec04b46e6145e6b90b863a31eae7f46e",
+   "size_bytes": 1212
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r2.joblib",
+    "bytes": 1708445,
+    "sha256": "2bbfe2cce7363a11a1dee0f499feae4c68813390b899dec87c44732eba29c277",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "5015b74b42fdf7cabfd7135d08582f2644913944ef8ff79f615acb869d27fc33",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/iforest_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "2e55a2b650cffc57deeec591bb5518926c870f5965c7895f0e8f4d85761e7fb5",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.34,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 21.59
+  }
+ },
+ {
+  "unit_id": "fit:primary:hgb:0",
+  "status": "completed",
+  "attempt_id": "2eff9c8c337f",
+  "started_at": "2026-09-28T00:31:03.536015+00:00",
+  "ended_at": "2026-09-28T00:31:44.587846+00:00",
+  "elapsed_seconds": 41.05,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__hgb__0.json",
+   "sha256": "3218ac27887c578b4925118561ee805280bbf3a428c03ca4d822b5cc6db32058",
+   "size_bytes": 1196
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r0.joblib",
+    "bytes": 641552,
+    "sha256": "da7c3568d14a600534f8d5056a08ebc5a40c71a02edf32f421e56a9249d80cc0",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "fa3c22390661b3d07a8eb3d464681174a7ffcf8d7e99ad20a3eefe683d1f1b0b",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "46bd47c67601a67945ef60eaa725b3e269b6780eed50459bc51485268ef4a591",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 9.28,
+   "n_fit": 100000,
+   "positives": 10009,
+   "score_test_seconds": 25.41
+  }
+ },
+ {
+  "unit_id": "fit:primary:hgb:1",
+  "status": "completed",
+  "attempt_id": "128f93eb73d1",
+  "started_at": "2026-09-28T00:31:44.611206+00:00",
+  "ended_at": "2026-09-28T00:32:29.406537+00:00",
+  "elapsed_seconds": 44.8,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__hgb__1.json",
+   "sha256": "6cac6ad5b087c335f8e1893e0f81ca2ab3cb2a627555f7bf71fdaf2f138e8407",
+   "size_bytes": 1196
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r1.joblib",
+    "bytes": 640976,
+    "sha256": "bf263ad9417cbb71af7e2ba2fd0894add7c77d3b219433745c6d85ee37d873e3",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "9ffcb988692533a6d65944e114263f623165de36766857e6db1ae0975cc46ff1",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "f16a05ad5545e9a28019e180990f9cf3d9df0f088631e7c36d11d4ce9db6e682",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 10.09,
+   "n_fit": 100000,
+   "positives": 10040,
+   "score_test_seconds": 28.72
+  }
+ },
+ {
+  "unit_id": "fit:primary:hgb:2",
+  "status": "completed",
+  "attempt_id": "37f928a0f1c1",
+  "started_at": "2026-09-28T00:32:29.431451+00:00",
+  "ended_at": "2026-09-28T00:33:16.049375+00:00",
+  "elapsed_seconds": 46.62,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__hgb__2.json",
+   "sha256": "8807b9c6dd7f6a2bb12b30b544b62357d379eb90ff4e6286005a62f7729622e0",
+   "size_bytes": 1195
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r2.joblib",
+    "bytes": 637680,
+    "sha256": "2b67aad0395b7b88009bceec941d725550dcea6bb85e5868b4e163fcf5d9dff8",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "f61c45366be3b0b6ada020c5478efe9c4d93ca3f247e03a5c8ac2ad5028592f0",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/hgb_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "1520826c3dd3a30f039ea8783815a3a20d3abc6ce23867cd4f3b136aa97ec374",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 8.92,
+   "n_fit": 100000,
+   "positives": 9996,
+   "score_test_seconds": 28.73
+  }
+ },
+ {
+  "unit_id": "fit:primary:pca:0",
+  "status": "completed",
+  "attempt_id": "4830da199072",
+  "started_at": "2026-09-28T00:33:16.077846+00:00",
+  "ended_at": "2026-09-28T00:33:28.895500+00:00",
+  "elapsed_seconds": 12.83,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__pca__0.json",
+   "sha256": "07658b8b10fe3e36a2be5c729e70734a0df2854ae5f7ee7b7252a8320457d31e",
+   "size_bytes": 1236
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r0.joblib",
+    "bytes": 21607,
+    "sha256": "dc7bc4eb24f5decdb742370f14d48915e16099def16e52de6d64115bff2cba05",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "a155de172bc1f9b633a19365f53417897f3726d5616ca66d00fd3fc375cd024c",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "1cb03ee9e09cb32f2ce92904ff55194c46cbd1e873d7311ef0a3cc3300262c7f",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.16,
+   "n_fit": 100000,
+   "pca_fit_svd_solver": "covariance_eigh",
+   "positives": null,
+   "score_test_seconds": 7.26
+  }
+ },
+ {
+  "unit_id": "fit:primary:pca:1",
+  "status": "completed",
+  "attempt_id": "2db5b2d2e77d",
+  "started_at": "2026-09-28T00:33:28.958397+00:00",
+  "ended_at": "2026-09-28T00:33:45.042981+00:00",
+  "elapsed_seconds": 16.08,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__pca__1.json",
+   "sha256": "3e1183d49985d8add364f49f727e42925bcc4f4f6b55ada30d73b589152d2713",
+   "size_bytes": 1237
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r1.joblib",
+    "bytes": 21607,
+    "sha256": "c48f3650e520e928b2470aebeea3e2419c392996d2cae8ddbe422cfe8dbeb895",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "c0075141498ff193a973d55245e82e025c2351ec8fdd21269010fc27774c212f",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "9e03f438f42d27ec7f366614d4d377b901642b9a33de144ab1ff2762ff4f3ab0",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.22,
+   "n_fit": 100000,
+   "pca_fit_svd_solver": "covariance_eigh",
+   "positives": null,
+   "score_test_seconds": 10.27
+  }
+ },
+ {
+  "unit_id": "fit:primary:pca:2",
+  "status": "completed",
+  "attempt_id": "b4ff1dc93d31",
+  "started_at": "2026-09-28T00:33:45.072560+00:00",
+  "ended_at": "2026-09-28T00:33:59.486158+00:00",
+  "elapsed_seconds": 14.42,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__pca__2.json",
+   "sha256": "b5c0678ee509061e241c6f0d116cb2d281b531e99fb44450be84f19e741835b9",
+   "size_bytes": 1236
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r2.joblib",
+    "bytes": 21607,
+    "sha256": "ba2340afb12d4b396761dcbabc6efff0a63ed2b6803d4acbec480c5ed01975fa",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "da3123696e0d74c517df9adcf54ce5257325bb4184037654dccfdc2cae212f2c",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/pca_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "386d409ce6ab59b2731081ac1661f802f3c290cf920e83b00e59ab72ba1274c5",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.17,
+   "n_fit": 100000,
+   "pca_fit_svd_solver": "covariance_eigh",
+   "positives": null,
+   "score_test_seconds": 6.91
+  }
+ },
+ {
+  "unit_id": "fit:primary:ae:0",
+  "status": "completed",
+  "attempt_id": "b03dd68fc9c4",
+  "started_at": "2026-09-28T00:33:59.516900+00:00",
+  "ended_at": "2026-09-28T00:34:59.082344+00:00",
+  "elapsed_seconds": 59.56,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__ae__0.json",
+   "sha256": "424420b0c7e7c7872ed5cae9be57a26cc1a45cd01bf5056af6a09d29a2484f24",
+   "size_bytes": 1186
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r0.pt",
+    "bytes": 50651,
+    "sha256": "1ec40b3a4ebb6fafff9b67d2f8ed66db62a4562fefaca877d69d507b132005e9",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "896f14645f55cc0d88cab4d75aad5aee6186f449c5a3f383611aac1379a7b0b1",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "c8fbdf812f929982e7727a67897d0c058e0bfef8f08d835af88bcd18522fee92",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 45.24,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 9.38
+  }
+ },
+ {
+  "unit_id": "fit:primary:ae:1",
+  "status": "completed",
+  "attempt_id": "f0833eb594e6",
+  "started_at": "2026-09-28T00:34:59.117856+00:00",
+  "ended_at": "2026-09-28T00:35:43.806423+00:00",
+  "elapsed_seconds": 44.69,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__ae__1.json",
+   "sha256": "a575060343eb2ec157c6d8563e04df847f8b998086bfeb94e730b38d2f19ec1e",
+   "size_bytes": 1186
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r1.pt",
+    "bytes": 50651,
+    "sha256": "e297a345faccbf96274a627aeb73e448e06e1818f7d35142724c8f5b24e7073d",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "9cb47bc53e0dbaf30cf1fc554afe64a1cbf8da2024ed4780e94a0ebdca8e9d61",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "dbfe6e6dfe770b5e37301d0dfcff17f032639a4311ad5413f789939160d1d639",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 32.42,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 7.03
+  }
+ },
+ {
+  "unit_id": "fit:primary:ae:2",
+  "status": "completed",
+  "attempt_id": "cadac7968bdf",
+  "started_at": "2026-09-28T00:35:43.829501+00:00",
+  "ended_at": "2026-09-28T00:36:43.143237+00:00",
+  "elapsed_seconds": 59.31,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__primary__ae__2.json",
+   "sha256": "273d286213aea0bc021cc880e14fefc03740df7f968ccf98d8c60af24ffe7142",
+   "size_bytes": 1187
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r2.pt",
+    "bytes": 50651,
+    "sha256": "f1c768fe1cca66ceb95c8da29a58971d7a05284c50d4243564b4237f77643b7a",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "0913b4267fa4289ed4d31790831fc17f23c02c8cf79000905b3ee9fee18c7d88",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/fits/ae_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "1d34bdbd2e5b1f069cdc89ad21b28230fdb74377aea6b6ae6223050305212c56",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 43.19,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 10.66
+  }
+ },
+ {
+  "unit_id": "fit:light:lr:0",
+  "status": "completed",
+  "attempt_id": "061469429086",
+  "started_at": "2026-09-28T00:36:43.179926+00:00",
+  "ended_at": "2026-09-28T00:36:44.736919+00:00",
+  "elapsed_seconds": 1.56,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__lr__0.json",
+   "sha256": "c1e2bfae92c89ab537a1e3433a6135dc932620694d9363e67526e7e95797e595",
+   "size_bytes": 1180
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r0.joblib",
+    "bytes": 1055,
+    "sha256": "6ebd998e00d1227acf2cc000c9ad73fcb09e96fd4b9a61747ef930bbdf5c7c74",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "8259947b786d59966671b23243db9a3c76fdf2468ffdd09c0d9dbd07c282232f",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "c47d161e13cd2d2b8831f05118c87fc06a4754e26321544606db218f7f3879a1",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.34,
+   "n_fit": 100000,
+   "positives": 10008,
+   "score_test_seconds": 0.42
+  }
+ },
+ {
+  "unit_id": "fit:light:lr:1",
+  "status": "completed",
+  "attempt_id": "e7c9930f3883",
+  "started_at": "2026-09-28T00:36:44.763146+00:00",
+  "ended_at": "2026-09-28T00:36:45.577129+00:00",
+  "elapsed_seconds": 0.81,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__lr__1.json",
+   "sha256": "833061c827e088251bfed6c446e9ab7b6bfb36ee5ba2ee068e83ea88aed09ddd",
+   "size_bytes": 1179
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r1.joblib",
+    "bytes": 1055,
+    "sha256": "320a419e7854646f24ffb0bc94bc0c8860a113f7e0bc1b1809da76f7bedf7746",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "f26fdfba70f3a2515437a0a93099db0a3dcfd46f6a5455d67feec7624dabf177",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "94699377b2c85f98bb61da18ae15b19e93f61a0ea0977d08cd9453b64340a11b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.3,
+   "n_fit": 100000,
+   "positives": 10039,
+   "score_test_seconds": 0.22
+  }
+ },
+ {
+  "unit_id": "fit:light:lr:2",
+  "status": "completed",
+  "attempt_id": "745c560ae04e",
+  "started_at": "2026-09-28T00:36:45.600742+00:00",
+  "ended_at": "2026-09-28T00:36:46.402624+00:00",
+  "elapsed_seconds": 0.8,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__lr__2.json",
+   "sha256": "6abde81d3b7977ec3623bac2071d4da484f3ee01803d614f7198a84da7b877e4",
+   "size_bytes": 1178
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r2.joblib",
+    "bytes": 1055,
+    "sha256": "544a517237ff96ad93d6da9f5a5b8fc33a3f1f94b1ef20eda78b6aadb2c64994",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "15de3d307d42d5a95e1f273a6aa28776ad33ad5ded642d12697d8ba66680013b",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/lr_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "e6c81906dbc9f9b5b5e76f7771766bee761abb4d0f5fdab5564f4d25c95ee288",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.38,
+   "n_fit": 100000,
+   "positives": 9995,
+   "score_test_seconds": 0.28
+  }
+ },
+ {
+  "unit_id": "fit:light:dtree:0",
+  "status": "completed",
+  "attempt_id": "c11ee2be4516",
+  "started_at": "2026-09-28T00:36:46.434890+00:00",
+  "ended_at": "2026-09-28T00:36:48.082492+00:00",
+  "elapsed_seconds": 1.66,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__dtree__0.json",
+   "sha256": "ee91425ad1f0bb130afb4c7430d2997a484c9e2163a5a384ab75499a8c108d48",
+   "size_bytes": 1192
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r0.joblib",
+    "bytes": 2153,
+    "sha256": "06272ec9b0144c888a83dc1e6f2dd252919a36f4de329ce75d2bddd585128500",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "655239f6aa78e6431aefeb3819ce0eb745efc0361cdd67812efbe2c261455bb2",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "7e36aa61d355d7a335c5858b68010b3348d3b339b765d79763fce2548e256e6d",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 1.05,
+   "n_fit": 100000,
+   "positives": 10008,
+   "score_test_seconds": 0.42
+  }
+ },
+ {
+  "unit_id": "fit:light:dtree:1",
+  "status": "completed",
+  "attempt_id": "720dc58417a9",
+  "started_at": "2026-09-28T00:36:48.114490+00:00",
+  "ended_at": "2026-09-28T00:36:49.814036+00:00",
+  "elapsed_seconds": 1.7,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__dtree__1.json",
+   "sha256": "48b230c4642c6d207e60b4f10e10958148db0f161a76a494c389d0ba35271f41",
+   "size_bytes": 1191
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r1.joblib",
+    "bytes": 2633,
+    "sha256": "3cd3c49da330e5adc29bcf325177a1d33d1f64348a73ca69268c4660c362f541",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "d16f52a689a4f11d6ac56813ce0f4ee776a8668fffc70e66509ab15c2ed6da98",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "8b06c5a7ce10e71a97cb1214bb3d6db3ebb5ef0ca4a6493b1ee670660877b230",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 1.19,
+   "n_fit": 100000,
+   "positives": 10039,
+   "score_test_seconds": 0.33
+  }
+ },
+ {
+  "unit_id": "fit:light:dtree:2",
+  "status": "completed",
+  "attempt_id": "dbe023f29858",
+  "started_at": "2026-09-28T00:36:49.840260+00:00",
+  "ended_at": "2026-09-28T00:36:51.314676+00:00",
+  "elapsed_seconds": 1.48,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__dtree__2.json",
+   "sha256": "3630b3e469830b578a20221afa25878cb64158a0c995a0fd980badee9d62c5d5",
+   "size_bytes": 1191
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r2.joblib",
+    "bytes": 2633,
+    "sha256": "ba3961cddfcea553dca9bee25e545c06f21a88270e4e1703b60bff79d5f304a7",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "0b73a0b7d15c3cc83740a289b2917d91c70dfd1713fb5433e71a3e5bd81245a4",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/dtree_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "fce36f9d4ae63f58a9d51fb924b088e52493d10dd59237e255d7e5b8ed6453ba",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 1.03,
+   "n_fit": 100000,
+   "positives": 9995,
+   "score_test_seconds": 0.28
+  }
+ },
+ {
+  "unit_id": "fit:light:iforest:0",
+  "status": "completed",
+  "attempt_id": "40583e015d8b",
+  "started_at": "2026-09-28T00:36:51.338194+00:00",
+  "ended_at": "2026-09-28T00:37:02.782555+00:00",
+  "elapsed_seconds": 11.45,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__iforest__0.json",
+   "sha256": "65deaafd672b9c54be400cc1defcb9b0b89bc81b93012814fccfdca5308cf038",
+   "size_bytes": 1204
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r0.joblib",
+    "bytes": 2041229,
+    "sha256": "a9f585490c26291a735d8617c1f0cb3b7767b47b4726e0c3f072e37da244dff8",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "e0973a62212a23e5e5b7b74c16f6ad600713acf581b778e20d6d5c5165762c04",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "c847b1eef8efff292f104391451a82e64812e1cd5fed81cb67157285b311beee",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.33,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 10.61
+  }
+ },
+ {
+  "unit_id": "fit:light:iforest:1",
+  "status": "completed",
+  "attempt_id": "2c841a20167f",
+  "started_at": "2026-09-28T00:37:02.812543+00:00",
+  "ended_at": "2026-09-28T00:37:13.353020+00:00",
+  "elapsed_seconds": 10.53,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__iforest__1.json",
+   "sha256": "d430e0815db2633d311de170a0f90e61bb273c7345dd0f67ad0ff0a229cbf0b3",
+   "size_bytes": 1203
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r1.joblib",
+    "bytes": 2086109,
+    "sha256": "e7c4cf33faa184639c9885f901cdf3960b1d7771fe963bc8a07061842c9aacde",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "90fa221287a642aa347d9ae445915633039bafeaf7e150991ae257e868ac8823",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "87202d4c19699133468ef7be5dec037337024988c3b1253aa85003a851cec074",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.42,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 9.48
+  }
+ },
+ {
+  "unit_id": "fit:light:iforest:2",
+  "status": "completed",
+  "attempt_id": "9575b913863a",
+  "started_at": "2026-09-28T00:37:13.380697+00:00",
+  "ended_at": "2026-09-28T00:37:24.587690+00:00",
+  "elapsed_seconds": 11.2,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__iforest__2.json",
+   "sha256": "cc68702ac30e4b4ef4380a4b1db299f8e4d225ad7341112a8454497565493ada",
+   "size_bytes": 1203
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r2.joblib",
+    "bytes": 2141549,
+    "sha256": "86ba13d657df5ad3f71baba731b0839ea1f74b23601c76143fdc24c67f9bd2d9",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "abe51b9292d7b15a61fc6a4cf983c9629609cef0682eade2f30235850318f5e3",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/iforest_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "fc4ba65161f58ccc38686a302f5920f0ce1f1a02b9a8f9aa42e656dca258f4ce",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.28,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 10.44
+  }
+ },
+ {
+  "unit_id": "fit:light:hgb:0",
+  "status": "completed",
+  "attempt_id": "e3896e6eb3b1",
+  "started_at": "2026-09-28T00:37:24.615660+00:00",
+  "ended_at": "2026-09-28T00:37:44.469753+00:00",
+  "elapsed_seconds": 19.86,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__hgb__0.json",
+   "sha256": "860043b1911585aa87fd56faf08835489951d5f4103dde988f2bb31fc2d0f8c7",
+   "size_bytes": 1188
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r0.joblib",
+    "bytes": 307888,
+    "sha256": "565d83a6613de2249a557800f721699d8b2180ae7655f2f1bb6603460a115fc7",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "d70db6199d787e15293439543d12021a99482d51531a40067973e6d4ae2f1952",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "03d24b120f74bd264b1402d6b0debcf6f93d5c721abd7b4e545aca73241edb4a",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 1.33,
+   "n_fit": 100000,
+   "positives": 10008,
+   "score_test_seconds": 17.78
+  }
+ },
+ {
+  "unit_id": "fit:light:hgb:1",
+  "status": "completed",
+  "attempt_id": "f1f7201eb29d",
+  "started_at": "2026-09-28T00:37:44.498299+00:00",
+  "ended_at": "2026-09-28T00:38:00.488168+00:00",
+  "elapsed_seconds": 16.0,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__hgb__1.json",
+   "sha256": "7ac3d7c6c900a3bb0f6818e61b89ff76de61ea57decbd793c2d3f1b9ce37dd69",
+   "size_bytes": 1187
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r1.joblib",
+    "bytes": 311984,
+    "sha256": "2f26b895c1bdaaf1d5a14c6fc0b262170ba315a892d283355925dc720c4501a5",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "47f04caa4ff427ef42f64cb4772a823a1592132c4fd37ee7fc57f5938e258b13",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "5fcf6018884dc3f05ddca734165a5f686ce7525104bbe00bb82fe639a2fad156",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 1.14,
+   "n_fit": 100000,
+   "positives": 10039,
+   "score_test_seconds": 14.22
+  }
+ },
+ {
+  "unit_id": "fit:light:hgb:2",
+  "status": "completed",
+  "attempt_id": "77f6005d3f9a",
+  "started_at": "2026-09-28T00:38:00.527000+00:00",
+  "ended_at": "2026-09-28T00:38:15.614941+00:00",
+  "elapsed_seconds": 15.09,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__hgb__2.json",
+   "sha256": "5469a7a36cac858000038df4f8dea5092126f103b06d8d604ef9f25b9412fd8e",
+   "size_bytes": 1187
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r2.joblib",
+    "bytes": 310944,
+    "sha256": "ca7f04d260b8908309d368b65b7fa38f79b2ac14639c2bd8b259763630b2d075",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "13b49c87f765c0149cfef2219db4642da49a7f5718c48432d762d204b87b3c42",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/hgb_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "029a02f46aed9a70bbc18ff271a1c1f1d0211bb20da808400f0e6b413a312ff0",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 1.74,
+   "n_fit": 100000,
+   "positives": 9995,
+   "score_test_seconds": 12.64
+  }
+ },
+ {
+  "unit_id": "fit:light:pca:0",
+  "status": "completed",
+  "attempt_id": "6853d9352c33",
+  "started_at": "2026-09-28T00:38:15.649530+00:00",
+  "ended_at": "2026-09-28T00:38:16.946076+00:00",
+  "elapsed_seconds": 1.3,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__pca__0.json",
+   "sha256": "b305a0e7a8e6da648723855e3614aeb6a8501fcd552e1201e4f98f751d25a1a3",
+   "size_bytes": 1225
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r0.joblib",
+    "bytes": 3303,
+    "sha256": "1f522eb30fe2381bae7b8bc8fad5a5a88945cecaa8a6b825ce8af85d23b2aad8",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "d18df38b4da818a5baf8ccac3d41221d75cd17a56f928387a33bc400ae26a537",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "d992d2184efa8cafb1c3962ed93e04fe3905d86338c55191149e04251c15c9fa",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.02,
+   "n_fit": 100000,
+   "pca_fit_svd_solver": "covariance_eigh",
+   "positives": null,
+   "score_test_seconds": 1.05
+  }
+ },
+ {
+  "unit_id": "fit:light:pca:1",
+  "status": "completed",
+  "attempt_id": "a9d8531f44fc",
+  "started_at": "2026-09-28T00:38:16.986224+00:00",
+  "ended_at": "2026-09-28T00:38:18.493156+00:00",
+  "elapsed_seconds": 1.5,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__pca__1.json",
+   "sha256": "f936ca95588d098bddb06b60d6dea5f63418aee91f1e3b771f0f6dc84e7fd7f0",
+   "size_bytes": 1225
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r1.joblib",
+    "bytes": 3303,
+    "sha256": "651914bb42d632043de99ef41ea5cae83946d12e6036d16422495ff019af2865",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "2bcf3450932d586f01f394101d0784c07d882919c98e4fe722544018b3f9d334",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "8bb6f2ec20a61475495c5d8a91d59ba25f44c4ba56bdba7ee12c9584c1ce4c70",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.02,
+   "n_fit": 100000,
+   "pca_fit_svd_solver": "covariance_eigh",
+   "positives": null,
+   "score_test_seconds": 1.16
+  }
+ },
+ {
+  "unit_id": "fit:light:pca:2",
+  "status": "completed",
+  "attempt_id": "1eec97955929",
+  "started_at": "2026-09-28T00:38:18.526539+00:00",
+  "ended_at": "2026-09-28T00:38:19.502264+00:00",
+  "elapsed_seconds": 0.99,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__pca__2.json",
+   "sha256": "03df79a3e12cca96ec8f7c1d31f46544b3e79dc0d9eff9c6746038df9dfa4033",
+   "size_bytes": 1226
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r2.joblib",
+    "bytes": 3303,
+    "sha256": "5964172951ec3c7504edeab64c69a816bbbaa72d0d344035b4ed7c23116743e7",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "129660161c42a4878f3cc76e109dbca227bc7ecbe76ebbc22b0e61f7f566f1f2",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/pca_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "a040c18f2f3e040a430c6ca3108c6d3c2a3db4edde138edc9b4498d86cd6b34b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 0.02,
+   "n_fit": 100000,
+   "pca_fit_svd_solver": "covariance_eigh",
+   "positives": null,
+   "score_test_seconds": 0.75
+  }
+ },
+ {
+  "unit_id": "fit:light:ae:0",
+  "status": "completed",
+  "attempt_id": "4cc949b0d6be",
+  "started_at": "2026-09-28T00:38:19.527458+00:00",
+  "ended_at": "2026-09-28T00:38:44.791642+00:00",
+  "elapsed_seconds": 25.27,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__ae__0.json",
+   "sha256": "198ecf59d923de11317db75ea62c5940f2cd3d81aa19822144f7fc219e3ac27f",
+   "size_bytes": 1177
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r0.pt",
+    "bytes": 9883,
+    "sha256": "ca66ae56808737b2ad07275ef076db29ae3705a9efa075b43f1a36a8e9645dc2",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r0.val.npy",
+    "bytes": 424040,
+    "sha256": "08e4e10ca3a20044ed23781239f298a7f5eb79c83efd78db3b5bb061e1773281",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r0.test.npy",
+    "bytes": 11782760,
+    "sha256": "e046d0d933938c3d92e746d64e2f7f1ecb04a3462ef8fbffb65a7b3d4bfb4d33",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 24.53,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 0.56
+  }
+ },
+ {
+  "unit_id": "fit:light:ae:1",
+  "status": "completed",
+  "attempt_id": "7cdab31e3708",
+  "started_at": "2026-09-28T00:38:44.816577+00:00",
+  "ended_at": "2026-09-28T00:39:08.019550+00:00",
+  "elapsed_seconds": 23.2,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__ae__1.json",
+   "sha256": "921b06e76ad8cfcb56e008f294730e0f15c86e1dde65b55a348ac7e5e0edbc79",
+   "size_bytes": 1176
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r1.pt",
+    "bytes": 9883,
+    "sha256": "1f32e32eef5c3b119f3da9f6a2cc0e3693a7f72e6701cfe882648163ce1f5d86",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r1.val.npy",
+    "bytes": 424040,
+    "sha256": "5d6c86a511f90d1aed965a35595336ab46344634505714a74c01ba5fa6013667",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r1.test.npy",
+    "bytes": 11782760,
+    "sha256": "546dc049958d4b153a7e2bc5e8d40a86e1c419e0194c4be6d7be2a7072f177c1",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 22.33,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 0.67
+  }
+ },
+ {
+  "unit_id": "fit:light:ae:2",
+  "status": "completed",
+  "attempt_id": "ca29980116da",
+  "started_at": "2026-09-28T00:39:08.046797+00:00",
+  "ended_at": "2026-09-28T00:39:31.996577+00:00",
+  "elapsed_seconds": 23.94,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/fit__light__ae__2.json",
+   "sha256": "51b617b4b19d7fe0174ebb2095ba8ba0b05b9967a24e8c6743ec179905c9fdac",
+   "size_bytes": 1177
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r2.pt",
+    "bytes": 9883,
+    "sha256": "13cb3a8d6e7a6315a90a13bd501f3061a81c18eea2d3c72ee392d518b3a56651",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r2.val.npy",
+    "bytes": 424040,
+    "sha256": "ab80ff97b9907e293148e8c1ade923a74f6457a6e4d2f5350fc77bc7d3726030",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/fits/ae_r2.test.npy",
+    "bytes": 11782760,
+    "sha256": "aac760dc3a854f96a107994024eacdf35b4f3b09cd372a128629bfb19c4abd8b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "fit_seconds": 23.22,
+   "n_fit": 100000,
+   "positives": null,
+   "score_test_seconds": 0.56
+  }
+ },
+ {
+  "unit_id": "episodes:primary:lr",
+  "status": "completed",
+  "attempt_id": "c20c7adc1c28",
+  "started_at": "2026-09-28T00:39:32.020487+00:00",
+  "ended_at": "2026-09-28T00:39:42.660850+00:00",
+  "elapsed_seconds": 10.64,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__primary__lr.json",
+   "sha256": "ef943d56e216d8108f928d2bc6b7de8d3812ab982b96b2cd0f53d4a72fcc8e3b",
+   "size_bytes": 844
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/lr.npz",
+    "bytes": 99672973,
+    "sha256": "2d58f40c61927f214c4bf631e548b32bca76de0545714f5b6f7d6239c46f5dde",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.404391,
+   "n_episodes": 39868,
+   "n_flagged": 595599,
+   "threshold": 0.43872007811098596
+  }
+ },
+ {
+  "unit_id": "episodes:primary:dtree",
+  "status": "completed",
+  "attempt_id": "84b1ae4375e0",
+  "started_at": "2026-09-28T00:39:42.763448+00:00",
+  "ended_at": "2026-09-28T00:39:44.802546+00:00",
+  "elapsed_seconds": 2.05,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__primary__dtree.json",
+   "sha256": "1711d68ab4348b68e92eb5a8561eb67173d159a0cb4fe7b3da5ad7c4385df760",
+   "size_bytes": 845
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/dtree.npz",
+    "bytes": 14694309,
+    "sha256": "bce1c2da6339cd667953454da4549ef6b1e8deddc94462067704b376dadfd9d6",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.019307,
+   "n_episodes": 86,
+   "n_flagged": 28436,
+   "threshold": 0.08046385154586447
+  }
+ },
+ {
+  "unit_id": "episodes:primary:iforest",
+  "status": "completed",
+  "attempt_id": "cf2516278e22",
+  "started_at": "2026-09-28T00:39:44.820126+00:00",
+  "ended_at": "2026-09-28T00:39:52.423378+00:00",
+  "elapsed_seconds": 7.61,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__primary__iforest.json",
+   "sha256": "4a0d3e1ab9b0ac4f993df80f087aebca92027045bf79ca824982c61406c4e74f",
+   "size_bytes": 854
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/iforest.npz",
+    "bytes": 199489557,
+    "sha256": "104ba23429ef7f9a1ef3ed9cbd042ca2f2cd72860bd9eb0253fc53cb8c02ecd7",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.170946,
+   "n_episodes": 95066,
+   "n_flagged": 251774,
+   "threshold": 0.44023864756846603
+  }
+ },
+ {
+  "unit_id": "episodes:primary:hgb",
+  "status": "completed",
+  "attempt_id": "d824036c9280",
+  "started_at": "2026-09-28T00:39:52.644621+00:00",
+  "ended_at": "2026-09-28T00:39:55.641368+00:00",
+  "elapsed_seconds": 3.0,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__primary__hgb.json",
+   "sha256": "aab5ebee4de5d6bb9d49d6ae897b5ad782620fb56085eae0a657f5e886f5b3f1",
+   "size_bytes": 844
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/hgb.npz",
+    "bytes": 62946933,
+    "sha256": "e9a2753a397e92325e16611da37b152a290233b690e1c67644297a02a6c6c5b6",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.164532,
+   "n_episodes": 23582,
+   "n_flagged": 242327,
+   "threshold": 0.20945221458374358
+  }
+ },
+ {
+  "unit_id": "episodes:primary:pca",
+  "status": "completed",
+  "attempt_id": "9ea259d02cf2",
+  "started_at": "2026-09-28T00:39:55.705151+00:00",
+  "ended_at": "2026-09-28T00:39:58.338865+00:00",
+  "elapsed_seconds": 2.62,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__primary__pca.json",
+   "sha256": "39928d33f4b722e8878e93106f7158b60a1639f0b610eff6436bee46eb653919",
+   "size_bytes": 843
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/pca.npz",
+    "bytes": 74362225,
+    "sha256": "04485f8201a824bef1f271ea7370ab683bd903a0f8e91112e908f6161ea2ce06",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.115616,
+   "n_episodes": 30169,
+   "n_flagged": 170283,
+   "threshold": 1.873438087370466
+  }
+ },
+ {
+  "unit_id": "episodes:primary:ae",
+  "status": "completed",
+  "attempt_id": "4713819ed91e",
+  "started_at": "2026-09-28T00:39:58.410477+00:00",
+  "ended_at": "2026-09-28T00:40:01.563934+00:00",
+  "elapsed_seconds": 3.16,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__primary__ae.json",
+   "sha256": "2b078521f3265009d317bd672e6cc34332ce599bff41c374c56312a1c428ed8f",
+   "size_bytes": 842
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/episodes/ae.npz",
+    "bytes": 89932561,
+    "sha256": "df13651daa74843e3caa6ed8778c5c799e5267896804f7c7a31ae2c8e1da6ccb",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.124405,
+   "n_episodes": 38221,
+   "n_flagged": 183228,
+   "threshold": 1.7699085542285364
+  }
+ },
+ {
+  "unit_id": "episodes:light:lr",
+  "status": "completed",
+  "attempt_id": "4fbdeb9d10c2",
+  "started_at": "2026-09-28T00:40:01.658580+00:00",
+  "ended_at": "2026-09-28T00:40:04.506482+00:00",
+  "elapsed_seconds": 2.84,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__light__lr.json",
+   "sha256": "9d0c676b66385309b5fbd804ca6b2845e18b4e5f48bc894a9a8c8fb6fd9b6eec",
+   "size_bytes": 840
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/lr.npz",
+    "bytes": 46462709,
+    "sha256": "588acee8f2d95ab3af066961c9a14306e1f32d787baf12e70da8752970c7fe74",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.205609,
+   "n_episodes": 112878,
+   "n_flagged": 302827,
+   "threshold": 0.15507545621911537
+  }
+ },
+ {
+  "unit_id": "episodes:light:dtree",
+  "status": "completed",
+  "attempt_id": "0e6ee1e334e4",
+  "started_at": "2026-09-28T00:40:04.552495+00:00",
+  "ended_at": "2026-09-28T00:40:05.995052+00:00",
+  "elapsed_seconds": 1.44,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__light__dtree.json",
+   "sha256": "ecb3238025b6441943d855448f7928b3f05b0f4b295db89af569abe019941ac4",
+   "size_bytes": 845
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/dtree.npz",
+    "bytes": 42272377,
+    "sha256": "76f408cf43e612c52e3d6b7aa52c4d874ad2b6894dd7f71e93c407aa2aefdb07",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.380777,
+   "n_episodes": 78787,
+   "n_flagged": 560819,
+   "threshold": 0.09042837421083318
+  }
+ },
+ {
+  "unit_id": "episodes:light:iforest",
+  "status": "completed",
+  "attempt_id": "ec6ae271aff7",
+  "started_at": "2026-09-28T00:40:06.061567+00:00",
+  "ended_at": "2026-09-28T00:40:07.188541+00:00",
+  "elapsed_seconds": 1.14,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__light__iforest.json",
+   "sha256": "b71576180267ee061a154b12df005ba178e4e2bffe91f9a9abba35161c367475",
+   "size_bytes": 846
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/iforest.npz",
+    "bytes": 29727685,
+    "sha256": "d367a137e76287b7829c826cb65499a7ad4b37ee45bf08fa228d6f55bcf53499",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.065722,
+   "n_episodes": 57802,
+   "n_flagged": 96797,
+   "threshold": 0.522986611195847
+  }
+ },
+ {
+  "unit_id": "episodes:light:hgb",
+  "status": "completed",
+  "attempt_id": "aa83f6f69dc4",
+  "started_at": "2026-09-28T00:40:07.220260+00:00",
+  "ended_at": "2026-09-28T00:40:09.645184+00:00",
+  "elapsed_seconds": 2.42,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__light__hgb.json",
+   "sha256": "bd212da60553d57691d3cd3cd4d5831494beddb1687e886120e997f252f9f6e9",
+   "size_bytes": 841
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/hgb.npz",
+    "bytes": 38667057,
+    "sha256": "414cf6c93a4388b9aa72163515d875cbed872fdda343dcc70ef1ad103be66758",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.554252,
+   "n_episodes": 47257,
+   "n_flagged": 816319,
+   "threshold": 0.16179062694875918
+  }
+ },
+ {
+  "unit_id": "episodes:light:pca",
+  "status": "completed",
+  "attempt_id": "e18cf09fb7a2",
+  "started_at": "2026-09-28T00:40:09.683677+00:00",
+  "ended_at": "2026-09-28T00:40:10.200373+00:00",
+  "elapsed_seconds": 0.52,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__light__pca.json",
+   "sha256": "3eecb4a78892dc43b73525e00d61a6e9a65f6917b85ceb5ee73baa0d277c2d00",
+   "size_bytes": 839
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/pca.npz",
+    "bytes": 16701993,
+    "sha256": "9028eb337a1b603f826415c057bb977353cb38899f10ffde5654290194d08f27",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.018206,
+   "n_episodes": 9007,
+   "n_flagged": 26815,
+   "threshold": 0.13204793126669204
+  }
+ },
+ {
+  "unit_id": "episodes:light:ae",
+  "status": "completed",
+  "attempt_id": "d1cf44fcee65",
+  "started_at": "2026-09-28T00:40:10.222671+00:00",
+  "ended_at": "2026-09-28T00:40:11.209220+00:00",
+  "elapsed_seconds": 0.99,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/episodes__light__ae.json",
+   "sha256": "3a1fb641746217167977b0c8eff14d16df9a991bb3efcdb276b2a46a3cb299c1",
+   "size_bytes": 839
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/episodes/ae.npz",
+    "bytes": 33176657,
+    "sha256": "2280ca6a3a3798c2d0f0e01cf1690ca1eeaed720abed8a7b3c23f29de94f8828",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "flag_rate": 0.103661,
+   "n_episodes": 68273,
+   "n_flagged": 152675,
+   "threshold": 0.15953229727749102
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:lr:0",
+  "status": "completed",
+  "attempt_id": "9b8dcc767349",
+  "started_at": "2026-09-28T00:40:11.247988+00:00",
+  "ended_at": "2026-09-28T00:40:33.674604+00:00",
+  "elapsed_seconds": 22.44,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__lr__0.json",
+   "sha256": "d776dd9fee6a34a2d07c825160026a4e04c26fe6f4f08b94daa2aa87f0eb9807",
+   "size_bytes": 821
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_lr_r0.npz",
+    "bytes": 56376191,
+    "sha256": "3287499754b45b1f7025273aef2a50d4ef00967b3ae244b2173ea47bdfc9aab4",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 39868,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:lr:1",
+  "status": "completed",
+  "attempt_id": "95bc57e51a90",
+  "started_at": "2026-09-28T00:40:33.748127+00:00",
+  "ended_at": "2026-09-28T00:40:46.872650+00:00",
+  "elapsed_seconds": 13.12,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__lr__1.json",
+   "sha256": "833325219e74aaa19cb975f6e145f73f8eca2683b2296cc1085fb3c2188f57e9",
+   "size_bytes": 821
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_lr_r1.npz",
+    "bytes": 56376191,
+    "sha256": "e4c82e95229ef8b888312165cb4e3e43f99516becc0a45f9299ad544dadfa84c",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 39868,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:lr:2",
+  "status": "completed",
+  "attempt_id": "6133693ecfd4",
+  "started_at": "2026-09-28T00:40:46.940890+00:00",
+  "ended_at": "2026-09-28T00:41:01.232299+00:00",
+  "elapsed_seconds": 14.28,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__lr__2.json",
+   "sha256": "43d6f4c13b7e39b1737e815eee8cd6726786246b43597508293dbb5001b99142",
+   "size_bytes": 821
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_lr_r2.npz",
+    "bytes": 56376191,
+    "sha256": "59c964803aa6b8e29236fe3a3c928903dd65013d041d6c8ad04fe40b5e0fac50",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 39868,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:dtree:0",
+  "status": "completed",
+  "attempt_id": "6540db4f9f8e",
+  "started_at": "2026-09-28T00:41:01.317092+00:00",
+  "ended_at": "2026-09-28T00:41:04.952399+00:00",
+  "elapsed_seconds": 3.62,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__dtree__0.json",
+   "sha256": "0db989cc29ff6c1dda875ff41d8da7d4e47066ffe466d428db29cc84ef7e6673",
+   "size_bytes": 818
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_dtree_r0.npz",
+    "bytes": 84183,
+    "sha256": "ce3047a711112647e9aa4d3fa4900a9e8b6685ee71fdfcbd4986613128312644",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": false,
+   "n_episodes": 86,
+   "n_model_call_rows": 86
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:dtree:1",
+  "status": "completed",
+  "attempt_id": "4de35e53c675",
+  "started_at": "2026-09-28T00:41:04.960459+00:00",
+  "ended_at": "2026-09-28T00:41:05.247559+00:00",
+  "elapsed_seconds": 0.28,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__dtree__1.json",
+   "sha256": "7a1dead50446350679b3569b7847fab466493069091cf408d32959644e339c9a",
+   "size_bytes": 818
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_dtree_r1.npz",
+    "bytes": 84183,
+    "sha256": "becfc03ee79114df0b643b96000e80eaaaeedb2dd6e1c1959d7c3740cca07b35",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": false,
+   "n_episodes": 86,
+   "n_model_call_rows": 86
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:dtree:2",
+  "status": "completed",
+  "attempt_id": "e0d199e4c64c",
+  "started_at": "2026-09-28T00:41:05.257596+00:00",
+  "ended_at": "2026-09-28T00:41:05.534701+00:00",
+  "elapsed_seconds": 0.28,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__dtree__2.json",
+   "sha256": "151650099d079128f2b8f414b96211571fcd97d00fe0edceb9979df71f20056b",
+   "size_bytes": 818
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_dtree_r2.npz",
+    "bytes": 84183,
+    "sha256": "44a4bdba9ea292eba7937a8a000b6b1de71e123f116b39daa7af9e2df6a3bad0",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": false,
+   "n_episodes": 86,
+   "n_model_call_rows": 86
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:iforest:0",
+  "status": "completed",
+  "attempt_id": "e22217d0f315",
+  "started_at": "2026-09-28T00:41:05.540904+00:00",
+  "ended_at": "2026-09-28T00:43:03.002187+00:00",
+  "elapsed_seconds": 117.47,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__iforest__0.json",
+   "sha256": "a74db3e4a1080450332f10043f60ba615656afc56ed9a9b40a92b13b6d306ee1",
+   "size_bytes": 832
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_iforest_r0.npz",
+    "bytes": 89304087,
+    "sha256": "bcedd30307d54de4e0d12adb88623f26909d4cdbd37a6e97fb055f62c31d7a0b",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 95066,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:iforest:1",
+  "status": "completed",
+  "attempt_id": "dee5a88364da",
+  "started_at": "2026-09-28T00:43:03.096228+00:00",
+  "ended_at": "2026-09-28T00:45:08.915008+00:00",
+  "elapsed_seconds": 125.81,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__iforest__1.json",
+   "sha256": "9faddb56d8837787c169ef85340515e711c3761f30638708262366cbe313643b",
+   "size_bytes": 832
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_iforest_r1.npz",
+    "bytes": 89304087,
+    "sha256": "eeab586fd5f3b1dddfeafbfd30b081e07843822aa0bb4615fce52a42ead535ac",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 95066,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:iforest:2",
+  "status": "completed",
+  "attempt_id": "ec5ab736f135",
+  "started_at": "2026-09-28T00:45:09.020778+00:00",
+  "ended_at": "2026-09-28T00:47:06.951827+00:00",
+  "elapsed_seconds": 117.92,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__iforest__2.json",
+   "sha256": "bc9cb0330d45bf0960adde82115af6670a352f7f1e592752c09a900967e2e12a",
+   "size_bytes": 832
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_iforest_r2.npz",
+    "bytes": 89304087,
+    "sha256": "d6dbc382eadde2f5a81ea87bce98097aa087544ce83f7db352d031e0fa9ea3bb",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 95066,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:hgb:0",
+  "status": "completed",
+  "attempt_id": "911102fd8993",
+  "started_at": "2026-09-28T00:47:07.041915+00:00",
+  "ended_at": "2026-09-28T00:48:43.107921+00:00",
+  "elapsed_seconds": 96.06,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__hgb__0.json",
+   "sha256": "c8ee27bb8865b1ff3235c00ab9ecce1f97e1ae00954825eb057d767f13d98937",
+   "size_bytes": 823
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_hgb_r0.npz",
+    "bytes": 22395063,
+    "sha256": "017c0e14c2d176562f66912aad145eb87bfcc24c769f88d47c1c4917ab43b56d",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 23582,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:hgb:1",
+  "status": "completed",
+  "attempt_id": "2a8c57552e79",
+  "started_at": "2026-09-28T00:48:43.139531+00:00",
+  "ended_at": "2026-09-28T00:50:09.316980+00:00",
+  "elapsed_seconds": 86.19,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__hgb__1.json",
+   "sha256": "9ec5e5bc4deccdd83a357b217e039185b6e5c37b3e7cd8d7432f312af9f89cd4",
+   "size_bytes": 823
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_hgb_r1.npz",
+    "bytes": 22395063,
+    "sha256": "0d53cd78b992fa5209562f0f833805f3292fbbc2917eae7d2558fb5dc340afba",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 23582,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:hgb:2",
+  "status": "completed",
+  "attempt_id": "dbee1127e4ab",
+  "started_at": "2026-09-28T00:50:09.343853+00:00",
+  "ended_at": "2026-09-28T00:51:50.808814+00:00",
+  "elapsed_seconds": 101.45,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__hgb__2.json",
+   "sha256": "133b371fde3b67ec09e1582c1145763e6afaaf31eb1ece7c35aa65f07722418f",
+   "size_bytes": 824
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_hgb_r2.npz",
+    "bytes": 22395063,
+    "sha256": "650dc9be0ee7b85604130c050bd1614c9f1206d4e91ea968b51d9b57e78ac900",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 23582,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:pca:0",
+  "status": "completed",
+  "attempt_id": "42d9ba58d79e",
+  "started_at": "2026-09-28T00:51:50.841930+00:00",
+  "ended_at": "2026-09-28T00:52:36.897856+00:00",
+  "elapsed_seconds": 46.06,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__pca__0.json",
+   "sha256": "f01b0da1cecc2bcc430ad2bdf87921f7a77fdb4d99ff85e794430cfc858339da",
+   "size_bytes": 823
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_pca_r0.npz",
+    "bytes": 42700601,
+    "sha256": "21987e2254a05d672480aa6ae1e721d18c0478c17a54f6becaba030361d4ea95",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 30169,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:pca:1",
+  "status": "completed",
+  "attempt_id": "a912fd403e93",
+  "started_at": "2026-09-28T00:52:36.951207+00:00",
+  "ended_at": "2026-09-28T00:53:23.283660+00:00",
+  "elapsed_seconds": 46.34,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__pca__1.json",
+   "sha256": "98be28d0f81e5c9cbaecaeb17b4e89a63ed5294d9183285540149881d082fcd1",
+   "size_bytes": 823
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_pca_r1.npz",
+    "bytes": 42700601,
+    "sha256": "25740074d2efbfea8ac70cd8299c9e3f04d2804f195e27e64ad825cbc4a490cc",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 30169,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:pca:2",
+  "status": "completed",
+  "attempt_id": "b8d3a507e885",
+  "started_at": "2026-09-28T00:53:23.334764+00:00",
+  "ended_at": "2026-09-28T00:54:18.025917+00:00",
+  "elapsed_seconds": 54.69,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__pca__2.json",
+   "sha256": "9ee03496c12d292872457a59b1269274435149756f8658b48489f0702270e708",
+   "size_bytes": 823
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_pca_r2.npz",
+    "bytes": 42700601,
+    "sha256": "5809d1f26356b956857168529eee1163ca68086bbabc29ffd4a6d5a1617579d3",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 30169,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:ae:0",
+  "status": "completed",
+  "attempt_id": "d62b6d2784ff",
+  "started_at": "2026-09-28T00:54:18.095907+00:00",
+  "ended_at": "2026-09-28T00:54:55.327008+00:00",
+  "elapsed_seconds": 37.22,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__ae__0.json",
+   "sha256": "310a2d353f120ee61e4b1ff4c535c6af8190c1b6201950e44586e2ec8e1d33d7",
+   "size_bytes": 821
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_ae_r0.npz",
+    "bytes": 54053921,
+    "sha256": "8acdce78614dffb64d5fe1ccb7f59d2cdc8028298d3d0f834575949cabec8b69",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 38221,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:ae:1",
+  "status": "completed",
+  "attempt_id": "addfe517758a",
+  "started_at": "2026-09-28T00:54:55.409556+00:00",
+  "ended_at": "2026-09-28T00:55:27.994861+00:00",
+  "elapsed_seconds": 32.58,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__ae__1.json",
+   "sha256": "d79fcb8b36d0b3acb6137c5ff715b0ed303e3ed07eda2ed8e9e331f3b4fb9958",
+   "size_bytes": 821
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_ae_r1.npz",
+    "bytes": 54053921,
+    "sha256": "7e65d6215f5888a62bea5d2c84891c1b50da5afa601972a2faf0acb0ecc95d71",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 38221,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:primary:ae:2",
+  "status": "completed",
+  "attempt_id": "22699868cee9",
+  "started_at": "2026-09-28T00:55:28.071967+00:00",
+  "ended_at": "2026-09-28T00:56:02.536044+00:00",
+  "elapsed_seconds": 34.47,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__primary__ae__2.json",
+   "sha256": "dbe2fd74f98de62152309f336375d603854d9ecef8ccfd7868391b50649e6775",
+   "size_bytes": 821
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/attr/episode_ae_r2.npz",
+    "bytes": 54053921,
+    "sha256": "e09afd311cbb8feb4561f671bc98c0ac602368bd10c7ca8af240da5751c24d26",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 38221,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:lr:0",
+  "status": "completed",
+  "attempt_id": "5f07ac646345",
+  "started_at": "2026-09-28T00:56:02.652402+00:00",
+  "ended_at": "2026-09-28T00:56:04.559796+00:00",
+  "elapsed_seconds": 1.91,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__lr__0.json",
+   "sha256": "309d077f43c8f5fd0796077c3fc557b16d3c789da894881a83d4659cb6a0376f",
+   "size_bytes": 817
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_lr_r0.npz",
+    "bytes": 18448547,
+    "sha256": "b6900faf422acf20437f2d235c6acf1da957db9f2989383e6e9e64923fe5a345",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 112878,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:lr:1",
+  "status": "completed",
+  "attempt_id": "289a32c9abe7",
+  "started_at": "2026-09-28T00:56:04.591694+00:00",
+  "ended_at": "2026-09-28T00:56:05.399421+00:00",
+  "elapsed_seconds": 0.81,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__lr__1.json",
+   "sha256": "b9d4561c28a39afdb06c4ea8e925273bf2972b10984ad27f1fb7b8a07ac11f01",
+   "size_bytes": 817
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_lr_r1.npz",
+    "bytes": 18448547,
+    "sha256": "f56f4f908531d1af53951c492a19e3afc4eb185a660578bf3078a021200f2a11",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 112878,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:lr:2",
+  "status": "completed",
+  "attempt_id": "706c9ee0e6b5",
+  "started_at": "2026-09-28T00:56:05.429356+00:00",
+  "ended_at": "2026-09-28T00:56:06.286599+00:00",
+  "elapsed_seconds": 0.86,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__lr__2.json",
+   "sha256": "78a26717a104c993f1b5aa23e15ccb52aa19645695ca2830d63ab3def75c677e",
+   "size_bytes": 817
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_lr_r2.npz",
+    "bytes": 18448547,
+    "sha256": "28b27403fd423b94d3a4d5b6d9c2cbfba81e37ebf45636de48fa06a4320f6c50",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 112878,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:dtree:0",
+  "status": "completed",
+  "attempt_id": "8398e2b70b7f",
+  "started_at": "2026-09-28T00:56:06.316491+00:00",
+  "ended_at": "2026-09-28T00:56:06.896872+00:00",
+  "elapsed_seconds": 0.58,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__dtree__0.json",
+   "sha256": "68909ffc3408581a4c0bc7d022fcc355ddaa315800b5312344473d2c77737f70",
+   "size_bytes": 821
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_dtree_r0.npz",
+    "bytes": 8516159,
+    "sha256": "37fa62096fac1eaf59aa8921466c63ac25e5fd0029b192f611d6be8b238c6336",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 78787,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:dtree:1",
+  "status": "completed",
+  "attempt_id": "f16bb88de4fb",
+  "started_at": "2026-09-28T00:56:06.915191+00:00",
+  "ended_at": "2026-09-28T00:56:07.255486+00:00",
+  "elapsed_seconds": 0.34,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__dtree__1.json",
+   "sha256": "d6d121d4ccff40e3d93ddd91adea86d25bb7e741862f48df7472109acea8023b",
+   "size_bytes": 821
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_dtree_r1.npz",
+    "bytes": 8516159,
+    "sha256": "46dafe51186ec71eb70de98bec81853cf818bb78d572608ba4036e65a3a3c651",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 78787,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:dtree:2",
+  "status": "completed",
+  "attempt_id": "9f8325de7817",
+  "started_at": "2026-09-28T00:56:07.276401+00:00",
+  "ended_at": "2026-09-28T00:56:07.671542+00:00",
+  "elapsed_seconds": 0.41,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__dtree__2.json",
+   "sha256": "604bd0722765877ae826e049bee00891b673688a8ba3ff53e5562cacc1b19329",
+   "size_bytes": 821
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_dtree_r2.npz",
+    "bytes": 8516159,
+    "sha256": "e40657294b7371fcb19cdadd9f048e7993c1ca4fbfc8acd318c1ddc7d5e914b4",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 78787,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:iforest:0",
+  "status": "completed",
+  "attempt_id": "16cbbf265e24",
+  "started_at": "2026-09-28T00:56:07.691448+00:00",
+  "ended_at": "2026-09-28T00:57:05.686233+00:00",
+  "elapsed_seconds": 57.98,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__iforest__0.json",
+   "sha256": "b0cd09d1ddd48875c67cf7128db44250a87f3676433b9d4c869aaa9db0ebf570",
+   "size_bytes": 826
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_iforest_r0.npz",
+    "bytes": 6333719,
+    "sha256": "45b7d39c0012ee197e39c7d3aa31944199fee392869ad711caadf2ea12fea134",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 57802,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:iforest:1",
+  "status": "completed",
+  "attempt_id": "e99fa42c6913",
+  "started_at": "2026-09-28T00:57:05.699078+00:00",
+  "ended_at": "2026-09-28T00:57:58.184912+00:00",
+  "elapsed_seconds": 52.48,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__iforest__1.json",
+   "sha256": "a3a8f82c97a9ea15f5f5c466a193f31d578c7d6154e9cda7899b8f608eafdf0d",
+   "size_bytes": 826
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_iforest_r1.npz",
+    "bytes": 6333719,
+    "sha256": "4575f3e2bbb458f00fc14fc478bd9a0331cb0e12b76a487fc54e13e8decbb4b7",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 57802,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:iforest:2",
+  "status": "completed",
+  "attempt_id": "6a9e2003160f",
+  "started_at": "2026-09-28T00:57:58.196734+00:00",
+  "ended_at": "2026-09-28T00:58:55.001584+00:00",
+  "elapsed_seconds": 56.81,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__iforest__2.json",
+   "sha256": "c8e74844363d16bc01b6971557736e41a97b4e74bf68e4601f1606961d02e58d",
+   "size_bytes": 826
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_iforest_r2.npz",
+    "bytes": 6333719,
+    "sha256": "9da6926023c6641beea698267456c8b9a475281f31491b2de091a1d79b21f16c",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 57802,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:hgb:0",
+  "status": "completed",
+  "attempt_id": "e3778787e6dd",
+  "started_at": "2026-09-28T00:58:55.012692+00:00",
+  "ended_at": "2026-09-28T00:59:09.268535+00:00",
+  "elapsed_seconds": 14.26,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__hgb__0.json",
+   "sha256": "8ea7845fbe015706bc454490c98f69843465374378730ab28011eedfeaf971e1",
+   "size_bytes": 818
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_hgb_r0.npz",
+    "bytes": 5237039,
+    "sha256": "42464fbfd5438fb0fafafbe50ee953ba4f26bcd18732adef4fb0865f83bf64ab",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 47257,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:hgb:1",
+  "status": "completed",
+  "attempt_id": "ae9e681d630e",
+  "started_at": "2026-09-28T00:59:09.294684+00:00",
+  "ended_at": "2026-09-28T00:59:22.002897+00:00",
+  "elapsed_seconds": 12.7,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__hgb__1.json",
+   "sha256": "5ea87f866ba3c15f0b614018415d501c4575dc535765641d3d1d34cd55e22c67",
+   "size_bytes": 817
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_hgb_r1.npz",
+    "bytes": 5237039,
+    "sha256": "fa17ec0b820815f10ca1c7ba3fb67a949c016ce970ba4e38195415731a4720cf",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 47257,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:hgb:2",
+  "status": "completed",
+  "attempt_id": "b2da22a1ea5a",
+  "started_at": "2026-09-28T00:59:22.017115+00:00",
+  "ended_at": "2026-09-28T00:59:33.209306+00:00",
+  "elapsed_seconds": 11.19,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__hgb__2.json",
+   "sha256": "4c8fcfcdf77c954f1d483f31cc4fb02afc7c4c8f4965c068ca6c1ec0f0185965",
+   "size_bytes": 818
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_hgb_r2.npz",
+    "bytes": 5237039,
+    "sha256": "d1c650abc9b9a7927b19d2429eb98c93d879884fa2c98b45a512d86b616d49f9",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 47257,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:pca:0",
+  "status": "completed",
+  "attempt_id": "aaeda2e22663",
+  "started_at": "2026-09-28T00:59:33.221483+00:00",
+  "ended_at": "2026-09-28T00:59:33.858610+00:00",
+  "elapsed_seconds": 0.64,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__pca__0.json",
+   "sha256": "c0bb2c911bf8604924d96bc161aeb9fa7a48f11d23dcbe1ebf84c5d8d2dec3ca",
+   "size_bytes": 816
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_pca_r0.npz",
+    "bytes": 1533501,
+    "sha256": "527e81bf639a87c332a621af5083996b702b687412f37b02a097376b8752dad2",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": false,
+   "n_episodes": 9007,
+   "n_model_call_rows": 9007
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:pca:1",
+  "status": "completed",
+  "attempt_id": "edefedaa9c51",
+  "started_at": "2026-09-28T00:59:33.867850+00:00",
+  "ended_at": "2026-09-28T00:59:34.189714+00:00",
+  "elapsed_seconds": 0.33,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__pca__1.json",
+   "sha256": "fb2ef38ccd30beefcb708a4df09e058bbf694c4d4f2df672266f66843ec632b0",
+   "size_bytes": 816
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_pca_r1.npz",
+    "bytes": 1533501,
+    "sha256": "16992d60e5b7d6e8ede77d4f96d702aaa1449b83c699bc203dd8a62225ef6ff9",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": false,
+   "n_episodes": 9007,
+   "n_model_call_rows": 9007
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:pca:2",
+  "status": "completed",
+  "attempt_id": "712731c1d27b",
+  "started_at": "2026-09-28T00:59:34.199109+00:00",
+  "ended_at": "2026-09-28T00:59:34.519552+00:00",
+  "elapsed_seconds": 0.33,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__pca__2.json",
+   "sha256": "6fcc6ecaa572105f04b4511a1a3c00f3a22acb4cf96f887193ef8f985549fafa",
+   "size_bytes": 816
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_pca_r2.npz",
+    "bytes": 1533501,
+    "sha256": "5b45bb232a6389c6b791247cdd067077f25b20856c3cbb36be42ad21c8aff615",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": false,
+   "n_episodes": 9007,
+   "n_model_call_rows": 9007
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:ae:0",
+  "status": "completed",
+  "attempt_id": "cd3983a48990",
+  "started_at": "2026-09-28T00:59:34.527310+00:00",
+  "ended_at": "2026-09-28T00:59:35.705616+00:00",
+  "elapsed_seconds": 1.19,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__ae__0.json",
+   "sha256": "85f3c450b67eb6963b66a873398569e7b5b108e2396bcfbc2ad61615a45f4149",
+   "size_bytes": 816
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_ae_r0.npz",
+    "bytes": 11222537,
+    "sha256": "78518271ad37728a96585065316a2b17135d8b5da65dbe71620c8d8d373ecf49",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 68273,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:ae:1",
+  "status": "completed",
+  "attempt_id": "3efed6ccb1ac",
+  "started_at": "2026-09-28T00:59:35.731218+00:00",
+  "ended_at": "2026-09-28T00:59:36.809195+00:00",
+  "elapsed_seconds": 1.08,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__ae__1.json",
+   "sha256": "5c54e9176892eccb606ed9bea7a78a453a52069cd711e043d1666a9299f9a3ba",
+   "size_bytes": 816
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_ae_r1.npz",
+    "bytes": 11222537,
+    "sha256": "cb53e07940f7da38e7a56b0b018503f802772e8c788b6960dc3d83398ea0ff7a",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 68273,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "attr_episode:light:ae:2",
+  "status": "completed",
+  "attempt_id": "86fb75b2679a",
+  "started_at": "2026-09-28T00:59:36.831072+00:00",
+  "ended_at": "2026-09-28T00:59:37.619219+00:00",
+  "elapsed_seconds": 0.78,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/attr_episode__light__ae__2.json",
+   "sha256": "c5726341f3874e38dcc519ee5db053a1dafac39afe3ab013efee0097db9e524d",
+   "size_bytes": 816
+  },
+  "outputs": [
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/attr/episode_ae_r2.npz",
+    "bytes": 11222537,
+    "sha256": "0684cbfaefe74217f50d5cc24e759c3d45569aed7d567204b8261f98e54c4558",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "capped": true,
+   "n_episodes": 68273,
+   "n_model_call_rows": 20000
+  }
+ },
+ {
+  "unit_id": "eval:primary",
+  "status": "completed",
+  "attempt_id": "ac83e1b5d1c1",
+  "started_at": "2026-09-28T00:59:37.640776+00:00",
+  "ended_at": "2026-09-28T01:17:03.533517+00:00",
+  "elapsed_seconds": 1045.89,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/eval__primary.json",
+   "sha256": "ea03741b5272d06ca4cc75032e63801dbc72cd854c84b84e270124474a328231",
+   "size_bytes": 4867
+  },
+  "outputs": [
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 293934,
+    "sha256": "417bb2c94210b286c3b427945e7b6d0d9b37782ec2a1e83bd781f805eabdd2d0",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 17027,
+    "sha256": "b18f9ebc2e9fc4e230296f54f17028f50261179218e5e2b5f675ea73a9dcf088",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 3809,
+    "sha256": "bb02667cffdd2d61a55932480e8ef1d11bed956b1b0cd50451138af2375d83b3",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 3445,
+    "sha256": "3f1af8ea55d728b11b698e3812932a0fb0ccaa9e1e563bda5b1a32094561fcd4",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 1298,
+    "sha256": "5f4102954f631015813e7c43675b28996e0a5abf82b7b4f5644eb78c790626e6",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 36427,
+    "sha256": "831a08db6df18be541b7ba010b2f3409c3e1eb5c5c7f32bb0ddf9d7d582ffcbb",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 43705344,
+    "sha256": "baedafd2deb7c20146382e6d145c78714634947100b3461932bf29a85aee91ef",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 625,
+    "sha256": "6082a47fc1f39d3139b03a6a5566048ef014f47448f8e8ec9556ce2bb1f537a2",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 768406,
+    "sha256": "63963e54b5e7a6307046131d11aa6dc65fb48c24c5a7772a23fade40315a1b20",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 17530,
+    "sha256": "8dbc3c2079a9cbec0e9a52dcf2dceb37e9435fcdfd1987224de180fa63da164c",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_lr.npz",
+    "bytes": 357156,
+    "sha256": "48f52e809411743e4202401963e32121d6215738679d1e7c85c27e70b9644ca8",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_dtree.npz",
+    "bytes": 95524,
+    "sha256": "e025febb583172ba933422083bd2c3d318cb8abda4753845147c76e437731705",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_iforest.npz",
+    "bytes": 408548,
+    "sha256": "f14b1d527f01b9ab5f02e85238be0d895e98dec95eb9899bc259e41a32cb4408",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_hgb.npz",
+    "bytes": 263716,
+    "sha256": "b459f01e3d188aa395451bcc25c0c213bf970c117a664024a85c96fd0ee2ba60",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_pca.npz",
+    "bytes": 385188,
+    "sha256": "f0f2c23647e5a04bcf32fee32b85679616a84f7cec5857b8c4c562c8f42a57e2",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/primary/eval/event_masses_ae.npz",
+    "bytes": 394532,
+    "sha256": "792d9655cb562208b445db07b0ac10245a111522ad89bf468cd76d0fb9993f59",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "events_with_0_lt_m_lt_C": 89,
+   "overlapping_test_event_pairs": 10,
+   "scoreable_events": 91
+  }
+ },
+ {
+  "unit_id": "eval:light",
+  "status": "completed",
+  "attempt_id": "fed06c1127f8",
+  "started_at": "2026-09-28T01:17:03.678452+00:00",
+  "ended_at": "2026-09-28T01:25:38.061725+00:00",
+  "elapsed_seconds": 514.39,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/eval__light.json",
+   "sha256": "a519479995ab0ac4c82a3ac7b967cb6da4827b96c1c843ee409b37d725e20e23",
+   "size_bytes": 4210
+  },
+  "outputs": [
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 164807,
+    "sha256": "e3fe404136e07aba2c405584a477cdb56da0c52dd4d5ad656e273adf0101059f",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 11829,
+    "sha256": "0a9e392ec24ca48a5a9fba91b2e39cfdb3fdfc3e2998c054d2048343e52ee3d7",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 3569,
+    "sha256": "266782b6a0bfe0d59ad710c49c4b98258962c42ffa67eaa2d063f692e8cd33f3",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 2985,
+    "sha256": "a15af8664e18c5b02da8ea84eabb067d2693468463e44ed37518850742ab39c7",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 1179,
+    "sha256": "b0068498fb37c276f7d6ee1c71336a98492e4d94d03e5518301990b65cbbba57",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 38922,
+    "sha256": "4dc090de3c8a04ff32f437fe306533265a75becaad6854a3e28e8d4d9b22fd08",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 70529126,
+    "sha256": "44c2be55e80f0c0dc1ea783b6def6f683828c404757aa6ff72acdfea4cd8056d",
+    "verified": true
+   },
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 605,
+    "sha256": "420cf2a79bda58509647111838e4091d832f81cf5d816cec581373bbe3acea91",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_lr.npz",
+    "bytes": 35364,
+    "sha256": "6595b14ed6e5427858923dc23df9beac7751249add7d8743851a02bd34a9faad",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_dtree.npz",
+    "bytes": 29732,
+    "sha256": "4582a169e646fd118812a3409c47510378674c54fed8a17e97d8ccd1f170dbb7",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_iforest.npz",
+    "bytes": 33316,
+    "sha256": "8e6457244d0da0900dad74fc8fe739bd11bc8e20277b128a62e79982ccf94b54",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_hgb.npz",
+    "bytes": 34340,
+    "sha256": "412ad81890356360e033e398c48669b8b7cc3bafe54c6347ca7fe958b851e444",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_pca.npz",
+    "bytes": 33828,
+    "sha256": "72ed60c20e007a1148ed51b0434df214cec2be5d013ceb8155e8eb0d88410e25",
+    "verified": true
+   },
+   {
+    "path": "C:/ESA_ADB_RAW/work/arm/light/eval/event_masses_ae.npz",
+    "bytes": 33828,
+    "sha256": "1ffe3e8e693bcb22416655813f0d860532071334e665c5da23231b8585789542",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "events_with_0_lt_m_lt_C": 3,
+   "overlapping_test_event_pairs": 10,
+   "scoreable_events": 65
+  }
+ },
+ {
+  "unit_id": "decision",
+  "status": "completed",
+  "attempt_id": "fe06aa603f8f",
+  "started_at": "2026-09-28T01:25:38.189451+00:00",
+  "ended_at": "2026-09-28T01:25:38.257808+00:00",
+  "elapsed_seconds": 0.06,
+  "code_class": "frozen",
+  "checkpoint": {
+   "path": "experiments/2026-09-26_claude_isyeri_notebook_esa_adb_mission1_arm/units/decision.json",
+   "sha256": "5f3f8985f1e96ca8983adb204f6c8e5f6fe24c76e320f9be06eadc4de81b9afc",
+   "size_bytes": 898
+  },
+  "outputs": [
+   {
+    "path": "<controlled-workspace>",
+    "bytes": 4563,
+    "sha256": "fe04fa7c95eda0487729881cd91ff497ea707b191c4bad0db145627f812e54f3",
+    "verified": true
+   }
+  ],
+  "extra": {
+   "k": 5,
+   "passes": 5,
+   "verdict": "SUPPORTED"
+  }
+ }
+]

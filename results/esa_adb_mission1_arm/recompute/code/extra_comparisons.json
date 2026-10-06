@@ -1,0 +1,8618 @@
+[
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "primary/lr",
+  "pipeline": 39868,
+  "recomputed": 39868,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "primary/lr",
+  "pipeline": 39868,
+  "recomputed": 39868,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "primary/lr",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "primary/lr",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "primary/lr",
+  "pipeline": 39868,
+  "recomputed": 39868,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "primary/lr",
+  "pipeline": 39868,
+  "recomputed": 39868,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "primary/lr",
+  "pipeline": "39868 rows",
+  "recomputed": "39868 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 39868,
+  "n_matched": 39868,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/lr/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/lr/2007",
+  "pipeline": 0.156949200913242,
+  "recomputed": 0.15694920091324202,
+  "abs_diff": 2.7755575615628914e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/lr/2007",
+  "pipeline": 2613,
+  "recomputed": 2613,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/lr/2007",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/lr/2007",
+  "pipeline": 8.0,
+  "recomputed": 8.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/lr/2007",
+  "pipeline": 8066,
+  "recomputed": 8066,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/lr/2007",
+  "pipeline": 2,
+  "recomputed": 2,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/lr/2007",
+  "pipeline": 0.0081335616438356,
+  "recomputed": 0.008133561643835616,
+  "abs_diff": 1.5612511283791264e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/lr/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/lr/2008",
+  "pipeline": 0.0604176153612629,
+  "recomputed": 0.0604176153612629,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/lr/2008",
+  "pipeline": 2601,
+  "recomputed": 2601,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/lr/2008",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/lr/2008",
+  "pipeline": 5.0,
+  "recomputed": 5.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/lr/2008",
+  "pipeline": 3565,
+  "recomputed": 3565,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/lr/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/lr/2008",
+  "pipeline": 0.0007115209471766,
+  "recomputed": 0.0007115209471766848,
+  "abs_diff": 8.4893030105615e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/lr/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/lr/2009",
+  "pipeline": 0.5758466514459665,
+  "recomputed": 0.5758466514459665,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/lr/2009",
+  "pipeline": 6470,
+  "recomputed": 6470,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/lr/2009",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/lr/2009",
+  "pipeline": 19.0,
+  "recomputed": 19.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/lr/2009",
+  "pipeline": 19495,
+  "recomputed": 19495,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/lr/2009",
+  "pipeline": 2,
+  "recomputed": 2,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/lr/2009",
+  "pipeline": 0.0768074581430745,
+  "recomputed": 0.07680745814307458,
+  "abs_diff": 6.938893903907228e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/lr/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/lr/2010",
+  "pipeline": 0.6006754185692542,
+  "recomputed": 0.6006754185692542,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/lr/2010",
+  "pipeline": 14081,
+  "recomputed": 14081,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/lr/2010",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/lr/2010",
+  "pipeline": 16.0,
+  "recomputed": 16.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/lr/2010",
+  "pipeline": 6442,
+  "recomputed": 6442,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/lr/2010",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/lr/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/lr/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/lr/2011",
+  "pipeline": 0.8762176560121766,
+  "recomputed": 0.8762176560121766,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/lr/2011",
+  "pipeline": 4276,
+  "recomputed": 4276,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/lr/2011",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/lr/2011",
+  "pipeline": 19.0,
+  "recomputed": 19.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/lr/2011",
+  "pipeline": 64885,
+  "recomputed": 64885,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/lr/2011",
+  "pipeline": 3,
+  "recomputed": 3,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/lr/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/lr/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/lr/2012",
+  "pipeline": 0.5589708561020036,
+  "recomputed": 0.5589708561020036,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/lr/2012",
+  "pipeline": 9813,
+  "recomputed": 9813,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/lr/2012",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/lr/2012",
+  "pipeline": 23.0,
+  "recomputed": 23.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/lr/2012",
+  "pipeline": 6169,
+  "recomputed": 6169,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/lr/2012",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/lr/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/lr/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/lr/2013",
+  "pipeline": 0.0021737372584273,
+  "recomputed": 0.002173737258427394,
+  "abs_diff": 9.367506770274758e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/lr/2013",
+  "pipeline": 14,
+  "recomputed": 14,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/lr/2013",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/lr/2013",
+  "pipeline": 26.200000000000028,
+  "recomputed": 26.200000000000028,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/lr/2013",
+  "pipeline": 381,
+  "recomputed": 381,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/lr/2013",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/lr/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "primary/dtree",
+  "pipeline": 86,
+  "recomputed": 86,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "primary/dtree",
+  "pipeline": 86,
+  "recomputed": 86,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "primary/dtree",
+  "pipeline": 86,
+  "recomputed": 86,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "primary/dtree",
+  "pipeline": 86,
+  "recomputed": 86,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "primary/dtree",
+  "pipeline": 86,
+  "recomputed": 86,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "primary/dtree",
+  "pipeline": "86 rows",
+  "recomputed": "86 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 86,
+  "n_matched": 86,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/dtree/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/dtree/2007",
+  "pipeline": 0.0525922754946727,
+  "recomputed": 0.052592275494672755,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/dtree/2007",
+  "pipeline": 47,
+  "recomputed": 47,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/dtree/2007",
+  "pipeline": 13.0,
+  "recomputed": 13.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/dtree/2007",
+  "pipeline": 55.799999999999976,
+  "recomputed": 55.799999999999976,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/dtree/2007",
+  "pipeline": 7338,
+  "recomputed": 7338,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/dtree/2007",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/dtree/2007",
+  "pipeline": 0.0081335616438356,
+  "recomputed": 0.008133561643835616,
+  "abs_diff": 1.5612511283791264e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/dtree/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/dtree/2008",
+  "pipeline": 5.2178202792956894e-05,
+  "recomputed": 5.2178202792956894e-05,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/dtree/2008",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/dtree/2008",
+  "pipeline": 11.0,
+  "recomputed": 11.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/dtree/2008",
+  "pipeline": 11.0,
+  "recomputed": 11.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/dtree/2008",
+  "pipeline": 11,
+  "recomputed": 11,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/dtree/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/dtree/2008",
+  "pipeline": 0.0007115209471766,
+  "recomputed": 0.0007115209471766848,
+  "abs_diff": 8.4893030105615e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/dtree/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/dtree/2009",
+  "pipeline": 0.0715943683409436,
+  "recomputed": 0.07159436834094368,
+  "abs_diff": 8.326672684688674e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/dtree/2009",
+  "pipeline": 3,
+  "recomputed": 3,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/dtree/2009",
+  "pipeline": 551.0,
+  "recomputed": 551.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/dtree/2009",
+  "pipeline": 11709.4,
+  "recomputed": 11709.400000000001,
+  "abs_diff": 1.8189894035458565e-12,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/dtree/2009",
+  "pipeline": 14499,
+  "recomputed": 14499,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/dtree/2009",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/dtree/2009",
+  "pipeline": 0.0768074581430745,
+  "recomputed": 0.07680745814307458,
+  "abs_diff": 6.938893903907228e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/dtree/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/dtree/2010",
+  "pipeline": 0.0100551750380517,
+  "recomputed": 0.01005517503805175,
+  "abs_diff": 5.0306980803327406e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/dtree/2010",
+  "pipeline": 6,
+  "recomputed": 6,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/dtree/2010",
+  "pipeline": 6.0,
+  "recomputed": 6.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/dtree/2010",
+  "pipeline": 1048.5,
+  "recomputed": 1048.5,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/dtree/2010",
+  "pipeline": 2087,
+  "recomputed": 2087,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/dtree/2010",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/dtree/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/dtree/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/dtree/2011",
+  "pipeline": 0.0002853881278538,
+  "recomputed": 0.00028538812785388126,
+  "abs_diff": 8.126095282778856e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/dtree/2011",
+  "pipeline": 5,
+  "recomputed": 5,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/dtree/2011",
+  "pipeline": 12.0,
+  "recomputed": 12.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/dtree/2011",
+  "pipeline": 17.2,
+  "recomputed": 17.2,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/dtree/2011",
+  "pipeline": 18,
+  "recomputed": 18,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/dtree/2011",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/dtree/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/dtree/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/dtree/2012",
+  "pipeline": 1.4230418943533698e-05,
+  "recomputed": 1.4230418943533698e-05,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/dtree/2012",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/dtree/2012",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/dtree/2012",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/dtree/2012",
+  "pipeline": 3,
+  "recomputed": 3,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/dtree/2012",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/dtree/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/dtree/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/dtree/2013",
+  "pipeline": 0.0006611585972022,
+  "recomputed": 0.0006611585972022051,
+  "abs_diff": 5.095750210681871e-18,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/dtree/2013",
+  "pipeline": 23,
+  "recomputed": 23,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/dtree/2013",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/dtree/2013",
+  "pipeline": 16.6,
+  "recomputed": 16.6,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/dtree/2013",
+  "pipeline": 21,
+  "recomputed": 21,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/dtree/2013",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/dtree/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "primary/iforest",
+  "pipeline": 95066,
+  "recomputed": 95066,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "primary/iforest",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "primary/iforest",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "primary/iforest",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "primary/iforest",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "primary/iforest",
+  "pipeline": 95066,
+  "recomputed": 95066,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "primary/iforest",
+  "pipeline": 95066,
+  "recomputed": 95066,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "primary/iforest",
+  "pipeline": "95066 rows",
+  "recomputed": "95066 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 95066,
+  "n_matched": 95066,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/iforest/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/iforest/2007",
+  "pipeline": 0.082757800608828,
+  "recomputed": 0.08275780060882801,
+  "abs_diff": 1.3877787807814457e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/iforest/2007",
+  "pipeline": 8366,
+  "recomputed": 8366,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/iforest/2007",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/iforest/2007",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/iforest/2007",
+  "pipeline": 2926,
+  "recomputed": 2926,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/iforest/2007",
+  "pipeline": 19,
+  "recomputed": 19,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/iforest/2007",
+  "pipeline": 0.0081335616438356,
+  "recomputed": 0.008133561643835616,
+  "abs_diff": 1.5612511283791264e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/iforest/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/iforest/2008",
+  "pipeline": 0.0332090543412264,
+  "recomputed": 0.03320905434122647,
+  "abs_diff": 6.938893903907228e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/iforest/2008",
+  "pipeline": 4765,
+  "recomputed": 4765,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/iforest/2008",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/iforest/2008",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/iforest/2008",
+  "pipeline": 17,
+  "recomputed": 17,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/iforest/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/iforest/2008",
+  "pipeline": 0.0007115209471766,
+  "recomputed": 0.0007115209471766848,
+  "abs_diff": 8.4893030105615e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/iforest/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/iforest/2009",
+  "pipeline": 0.166181506849315,
+  "recomputed": 0.16618150684931507,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/iforest/2009",
+  "pipeline": 10651,
+  "recomputed": 10651,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/iforest/2009",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/iforest/2009",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/iforest/2009",
+  "pipeline": 10476,
+  "recomputed": 10476,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/iforest/2009",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/iforest/2009",
+  "pipeline": 0.0768074581430745,
+  "recomputed": 0.07680745814307458,
+  "abs_diff": 6.938893903907228e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/iforest/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/iforest/2010",
+  "pipeline": 0.1794710806697108,
+  "recomputed": 0.17947108066971082,
+  "abs_diff": 2.7755575615628914e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/iforest/2010",
+  "pipeline": 18593,
+  "recomputed": 18593,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/iforest/2010",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/iforest/2010",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/iforest/2010",
+  "pipeline": 1012,
+  "recomputed": 1012,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/iforest/2010",
+  "pipeline": 78,
+  "recomputed": 78,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/iforest/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/iforest/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/iforest/2011",
+  "pipeline": 0.0930127473363774,
+  "recomputed": 0.09301274733637747,
+  "abs_diff": 6.938893903907228e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/iforest/2011",
+  "pipeline": 11498,
+  "recomputed": 11498,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/iforest/2011",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/iforest/2011",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/iforest/2011",
+  "pipeline": 44,
+  "recomputed": 44,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/iforest/2011",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/iforest/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/iforest/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/iforest/2012",
+  "pipeline": 0.1751622267759562,
+  "recomputed": 0.17516222677595628,
+  "abs_diff": 8.326672684688674e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/iforest/2012",
+  "pipeline": 17314,
+  "recomputed": 17314,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/iforest/2012",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/iforest/2012",
+  "pipeline": 5.0,
+  "recomputed": 5.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/iforest/2012",
+  "pipeline": 27,
+  "recomputed": 27,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/iforest/2012",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/iforest/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/iforest/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/iforest/2013",
+  "pipeline": 0.4671965448517625,
+  "recomputed": 0.46719654485176254,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/iforest/2013",
+  "pipeline": 23879,
+  "recomputed": 23879,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/iforest/2013",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/iforest/2013",
+  "pipeline": 10.0,
+  "recomputed": 10.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/iforest/2013",
+  "pipeline": 665,
+  "recomputed": 665,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/iforest/2013",
+  "pipeline": 84,
+  "recomputed": 84,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/iforest/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "primary/hgb",
+  "pipeline": 23582,
+  "recomputed": 23582,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "primary/hgb",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "primary/hgb",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "primary/hgb",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "primary/hgb",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "primary/hgb",
+  "pipeline": 23582,
+  "recomputed": 23582,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "primary/hgb",
+  "pipeline": 23582,
+  "recomputed": 23582,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "primary/hgb",
+  "pipeline": "23582 rows",
+  "recomputed": "23582 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 23582,
+  "n_matched": 23582,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/hgb/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/hgb/2007",
+  "pipeline": 0.1170614535768645,
+  "recomputed": 0.11706145357686454,
+  "abs_diff": 4.163336342344337e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/hgb/2007",
+  "pipeline": 948,
+  "recomputed": 948,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/hgb/2007",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/hgb/2007",
+  "pipeline": 19.300000000000068,
+  "recomputed": 19.300000000000068,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/hgb/2007",
+  "pipeline": 7360,
+  "recomputed": 7360,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/hgb/2007",
+  "pipeline": 10,
+  "recomputed": 10,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/hgb/2007",
+  "pipeline": 0.0081335616438356,
+  "recomputed": 0.008133561643835616,
+  "abs_diff": 1.5612511283791264e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/hgb/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/hgb/2008",
+  "pipeline": 0.0078362173649058,
+  "recomputed": 0.00783621736490589,
+  "abs_diff": 9.020562075079397e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/hgb/2008",
+  "pipeline": 529,
+  "recomputed": 529,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/hgb/2008",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/hgb/2008",
+  "pipeline": 5.0,
+  "recomputed": 5.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/hgb/2008",
+  "pipeline": 59,
+  "recomputed": 59,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/hgb/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/hgb/2008",
+  "pipeline": 0.0007115209471766,
+  "recomputed": 0.0007115209471766848,
+  "abs_diff": 8.4893030105615e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/hgb/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/hgb/2009",
+  "pipeline": 0.2826864535768645,
+  "recomputed": 0.28268645357686456,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/hgb/2009",
+  "pipeline": 4259,
+  "recomputed": 4259,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/hgb/2009",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/hgb/2009",
+  "pipeline": 7.0,
+  "recomputed": 7.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/hgb/2009",
+  "pipeline": 34452,
+  "recomputed": 34452,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/hgb/2009",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/hgb/2009",
+  "pipeline": 0.0768074581430745,
+  "recomputed": 0.07680745814307458,
+  "abs_diff": 6.938893903907228e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/hgb/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/hgb/2010",
+  "pipeline": 0.1166761796042618,
+  "recomputed": 0.1166761796042618,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/hgb/2010",
+  "pipeline": 2703,
+  "recomputed": 2703,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/hgb/2010",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/hgb/2010",
+  "pipeline": 8.800000000000182,
+  "recomputed": 8.800000000000182,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/hgb/2010",
+  "pipeline": 3408,
+  "recomputed": 3408,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/hgb/2010",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/hgb/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/hgb/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/hgb/2011",
+  "pipeline": 0.4085045662100456,
+  "recomputed": 0.40850456621004566,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/hgb/2011",
+  "pipeline": 5369,
+  "recomputed": 5369,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/hgb/2011",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/hgb/2011",
+  "pipeline": 11.0,
+  "recomputed": 11.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/hgb/2011",
+  "pipeline": 34564,
+  "recomputed": 34564,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/hgb/2011",
+  "pipeline": 3,
+  "recomputed": 3,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/hgb/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/hgb/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/hgb/2012",
+  "pipeline": 0.1633130312689739,
+  "recomputed": 0.1633130312689739,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/hgb/2012",
+  "pipeline": 3848,
+  "recomputed": 3848,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/hgb/2012",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/hgb/2012",
+  "pipeline": 14.0,
+  "recomputed": 14.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/hgb/2012",
+  "pipeline": 2868,
+  "recomputed": 2868,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/hgb/2012",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/hgb/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/hgb/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/hgb/2013",
+  "pipeline": 0.0560748108087539,
+  "recomputed": 0.05607481080875393,
+  "abs_diff": 2.7755575615628914e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/hgb/2013",
+  "pipeline": 5926,
+  "recomputed": 5926,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/hgb/2013",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/hgb/2013",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/hgb/2013",
+  "pipeline": 111,
+  "recomputed": 111,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/hgb/2013",
+  "pipeline": 17,
+  "recomputed": 17,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/hgb/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "primary/pca",
+  "pipeline": 30169,
+  "recomputed": 30169,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "primary/pca",
+  "pipeline": 30169,
+  "recomputed": 30169,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "primary/pca",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "primary/pca",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "primary/pca",
+  "pipeline": 30169,
+  "recomputed": 30169,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "primary/pca",
+  "pipeline": 30169,
+  "recomputed": 30169,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "primary/pca",
+  "pipeline": "30169 rows",
+  "recomputed": "30169 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 30169,
+  "n_matched": 30169,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/pca/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/pca/2007",
+  "pipeline": 0.0217513318112633,
+  "recomputed": 0.02175133181126332,
+  "abs_diff": 2.0816681711721685e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/pca/2007",
+  "pipeline": 1327,
+  "recomputed": 1327,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/pca/2007",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/pca/2007",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/pca/2007",
+  "pipeline": 2221,
+  "recomputed": 2221,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/pca/2007",
+  "pipeline": 3,
+  "recomputed": 3,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/pca/2007",
+  "pipeline": 0.0081335616438356,
+  "recomputed": 0.008133561643835616,
+  "abs_diff": 1.5612511283791264e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/pca/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/pca/2008",
+  "pipeline": 0.0106917880995749,
+  "recomputed": 0.010691788099574984,
+  "abs_diff": 8.500145032286355e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/pca/2008",
+  "pipeline": 1451,
+  "recomputed": 1451,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/pca/2008",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/pca/2008",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/pca/2008",
+  "pipeline": 77,
+  "recomputed": 77,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/pca/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/pca/2008",
+  "pipeline": 0.0007115209471766,
+  "recomputed": 0.0007115209471766848,
+  "abs_diff": 8.4893030105615e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/pca/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/pca/2009",
+  "pipeline": 0.0815734398782344,
+  "recomputed": 0.0815734398782344,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/pca/2009",
+  "pipeline": 1621,
+  "recomputed": 1621,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/pca/2009",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/pca/2009",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/pca/2009",
+  "pipeline": 14514,
+  "recomputed": 14514,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/pca/2009",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/pca/2009",
+  "pipeline": 0.0768074581430745,
+  "recomputed": 0.07680745814307458,
+  "abs_diff": 6.938893903907228e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/pca/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/pca/2010",
+  "pipeline": 0.0327007229832572,
+  "recomputed": 0.03270072298325723,
+  "abs_diff": 2.7755575615628914e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/pca/2010",
+  "pipeline": 3695,
+  "recomputed": 3695,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/pca/2010",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/pca/2010",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/pca/2010",
+  "pipeline": 1265,
+  "recomputed": 1265,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/pca/2010",
+  "pipeline": 16,
+  "recomputed": 16,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/pca/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/pca/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/pca/2011",
+  "pipeline": 0.0402682648401826,
+  "recomputed": 0.04026826484018265,
+  "abs_diff": 4.85722573273506e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/pca/2011",
+  "pipeline": 5444,
+  "recomputed": 5444,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/pca/2011",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/pca/2011",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/pca/2011",
+  "pipeline": 44,
+  "recomputed": 44,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/pca/2011",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/pca/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/pca/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/pca/2012",
+  "pipeline": 0.0609346539162112,
+  "recomputed": 0.06093465391621129,
+  "abs_diff": 9.020562075079397e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/pca/2012",
+  "pipeline": 8324,
+  "recomputed": 8324,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/pca/2012",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/pca/2012",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/pca/2012",
+  "pipeline": 19,
+  "recomputed": 19,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/pca/2012",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/pca/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/pca/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/pca/2013",
+  "pipeline": 0.5618373549850882,
+  "recomputed": 0.5618373549850882,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/pca/2013",
+  "pipeline": 8307,
+  "recomputed": 8307,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/pca/2013",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/pca/2013",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/pca/2013",
+  "pipeline": 83856,
+  "recomputed": 83856,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/pca/2013",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/pca/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "primary/ae",
+  "pipeline": 38221,
+  "recomputed": 38221,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "primary/ae",
+  "pipeline": 38221,
+  "recomputed": 38221,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "primary/ae",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "primary/ae",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "primary/ae",
+  "pipeline": 38221,
+  "recomputed": 38221,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "primary/ae",
+  "pipeline": 38221,
+  "recomputed": 38221,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "primary/ae",
+  "pipeline": "38221 rows",
+  "recomputed": "38221 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 38221,
+  "n_matched": 38221,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/ae/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/ae/2007",
+  "pipeline": 0.0234160958904109,
+  "recomputed": 0.023416095890410958,
+  "abs_diff": 5.898059818321144e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/ae/2007",
+  "pipeline": 1524,
+  "recomputed": 1524,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/ae/2007",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/ae/2007",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/ae/2007",
+  "pipeline": 2328,
+  "recomputed": 2328,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/ae/2007",
+  "pipeline": 3,
+  "recomputed": 3,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/ae/2007",
+  "pipeline": 0.0081335616438356,
+  "recomputed": 0.008133561643835616,
+  "abs_diff": 1.5612511283791264e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/ae/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/ae/2008",
+  "pipeline": 0.0119156041287188,
+  "recomputed": 0.011915604128718883,
+  "abs_diff": 8.326672684688674e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/ae/2008",
+  "pipeline": 1652,
+  "recomputed": 1652,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/ae/2008",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/ae/2008",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/ae/2008",
+  "pipeline": 77,
+  "recomputed": 77,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/ae/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/ae/2008",
+  "pipeline": 0.0007115209471766,
+  "recomputed": 0.0007115209471766848,
+  "abs_diff": 8.4893030105615e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/ae/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/ae/2009",
+  "pipeline": 0.0833713850837138,
+  "recomputed": 0.08337138508371385,
+  "abs_diff": 4.163336342344337e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/ae/2009",
+  "pipeline": 1858,
+  "recomputed": 1858,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/ae/2009",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/ae/2009",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/ae/2009",
+  "pipeline": 14514,
+  "recomputed": 14514,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/ae/2009",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/ae/2009",
+  "pipeline": 0.0768074581430745,
+  "recomputed": 0.07680745814307458,
+  "abs_diff": 6.938893903907228e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/ae/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/ae/2010",
+  "pipeline": 0.0408390410958904,
+  "recomputed": 0.04083904109589041,
+  "abs_diff": 1.3877787807814457e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/ae/2010",
+  "pipeline": 4841,
+  "recomputed": 4841,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/ae/2010",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/ae/2010",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/ae/2010",
+  "pipeline": 1331,
+  "recomputed": 1331,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/ae/2010",
+  "pipeline": 24,
+  "recomputed": 24,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/ae/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/ae/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/ae/2011",
+  "pipeline": 0.0548658675799086,
+  "recomputed": 0.054865867579908675,
+  "abs_diff": 7.632783294297951e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/ae/2011",
+  "pipeline": 7594,
+  "recomputed": 7594,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/ae/2011",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/ae/2011",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/ae/2011",
+  "pipeline": 44,
+  "recomputed": 44,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/ae/2011",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/ae/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/ae/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/ae/2012",
+  "pipeline": 0.0777312917425622,
+  "recomputed": 0.07773129174256223,
+  "abs_diff": 2.7755575615628914e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/ae/2012",
+  "pipeline": 10599,
+  "recomputed": 10599,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/ae/2012",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/ae/2012",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/ae/2012",
+  "pipeline": 19,
+  "recomputed": 19,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/ae/2012",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/ae/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "primary/ae/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "primary/ae/2013",
+  "pipeline": 0.579141635392438,
+  "recomputed": 0.579141635392438,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "primary/ae/2013",
+  "pipeline": 10153,
+  "recomputed": 10153,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "primary/ae/2013",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "primary/ae/2013",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "primary/ae/2013",
+  "pipeline": 56610,
+  "recomputed": 56610,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "primary/ae/2013",
+  "pipeline": 2,
+  "recomputed": 2,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "primary/ae/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "light/lr",
+  "pipeline": 112878,
+  "recomputed": 112878,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "light/lr",
+  "pipeline": 112878,
+  "recomputed": 112878,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "light/lr",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "light/lr",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "light/lr",
+  "pipeline": 112878,
+  "recomputed": 112878,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "light/lr",
+  "pipeline": 112878,
+  "recomputed": 112878,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "light/lr",
+  "pipeline": "112878 rows",
+  "recomputed": "112878 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 112878,
+  "n_matched": 112878,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/lr/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/lr/2007",
+  "pipeline": 0.1386225266362252,
+  "recomputed": 0.13862252663622526,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/lr/2007",
+  "pipeline": 12380,
+  "recomputed": 12380,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/lr/2007",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/lr/2007",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/lr/2007",
+  "pipeline": 1604,
+  "recomputed": 1604,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/lr/2007",
+  "pipeline": 11,
+  "recomputed": 11,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/lr/2007",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/lr/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/lr/2008",
+  "pipeline": 0.0518319292653309,
+  "recomputed": 0.0518319292653309,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/lr/2008",
+  "pipeline": 6629,
+  "recomputed": 6629,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/lr/2008",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/lr/2008",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/lr/2008",
+  "pipeline": 47,
+  "recomputed": 47,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/lr/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/lr/2008",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/lr/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/lr/2009",
+  "pipeline": 0.185630707762557,
+  "recomputed": 0.18563070776255708,
+  "abs_diff": 8.326672684688674e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/lr/2009",
+  "pipeline": 12681,
+  "recomputed": 12681,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/lr/2009",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/lr/2009",
+  "pipeline": 5.0,
+  "recomputed": 5.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/lr/2009",
+  "pipeline": 1892,
+  "recomputed": 1892,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/lr/2009",
+  "pipeline": 5,
+  "recomputed": 5,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/lr/2009",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/lr/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/lr/2010",
+  "pipeline": 0.3848030821917808,
+  "recomputed": 0.38480308219178083,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/lr/2010",
+  "pipeline": 25390,
+  "recomputed": 25390,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/lr/2010",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/lr/2010",
+  "pipeline": 6.0,
+  "recomputed": 6.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/lr/2010",
+  "pipeline": 30,
+  "recomputed": 30,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/lr/2010",
+  "pipeline": 51,
+  "recomputed": 51,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/lr/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/lr/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/lr/2011",
+  "pipeline": 0.1617579908675799,
+  "recomputed": 0.16175799086757991,
+  "abs_diff": 2.7755575615628914e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/lr/2011",
+  "pipeline": 16133,
+  "recomputed": 16133,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/lr/2011",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/lr/2011",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/lr/2011",
+  "pipeline": 52,
+  "recomputed": 52,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/lr/2011",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/lr/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/lr/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/lr/2012",
+  "pipeline": 0.1668753794778384,
+  "recomputed": 0.16687537947783848,
+  "abs_diff": 8.326672684688674e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/lr/2012",
+  "pipeline": 15521,
+  "recomputed": 15521,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/lr/2012",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/lr/2012",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/lr/2012",
+  "pipeline": 34,
+  "recomputed": 34,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/lr/2012",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/lr/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/lr/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/lr/2013",
+  "pipeline": 0.3502713604170531,
+  "recomputed": 0.35027136041705315,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/lr/2013",
+  "pipeline": 24144,
+  "recomputed": 24144,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/lr/2013",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/lr/2013",
+  "pipeline": 6.0,
+  "recomputed": 6.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/lr/2013",
+  "pipeline": 74,
+  "recomputed": 74,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/lr/2013",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/lr/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "light/dtree",
+  "pipeline": 78787,
+  "recomputed": 78787,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "light/dtree",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "light/dtree",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "light/dtree",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "light/dtree",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "light/dtree",
+  "pipeline": 78787,
+  "recomputed": 78787,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "light/dtree",
+  "pipeline": 78787,
+  "recomputed": 78787,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "light/dtree",
+  "pipeline": "78787 rows",
+  "recomputed": "78787 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 78787,
+  "n_matched": 78787,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/dtree/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/dtree/2007",
+  "pipeline": 0.0423040334855403,
+  "recomputed": 0.042304033485540335,
+  "abs_diff": 3.469446951953614e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/dtree/2007",
+  "pipeline": 2566,
+  "recomputed": 2566,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/dtree/2007",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/dtree/2007",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/dtree/2007",
+  "pipeline": 1715,
+  "recomputed": 1715,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/dtree/2007",
+  "pipeline": 2,
+  "recomputed": 2,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/dtree/2007",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/dtree/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/dtree/2008",
+  "pipeline": 0.0359792425622343,
+  "recomputed": 0.035979242562234365,
+  "abs_diff": 6.245004513516506e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/dtree/2008",
+  "pipeline": 3648,
+  "recomputed": 3648,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/dtree/2008",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/dtree/2008",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/dtree/2008",
+  "pipeline": 48,
+  "recomputed": 48,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/dtree/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/dtree/2008",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/dtree/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/dtree/2009",
+  "pipeline": 0.4769834474885844,
+  "recomputed": 0.47698344748858446,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/dtree/2009",
+  "pipeline": 10632,
+  "recomputed": 10632,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/dtree/2009",
+  "pipeline": 5.0,
+  "recomputed": 5.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/dtree/2009",
+  "pipeline": 18.0,
+  "recomputed": 18.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/dtree/2009",
+  "pipeline": 14503,
+  "recomputed": 14503,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/dtree/2009",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/dtree/2009",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/dtree/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/dtree/2010",
+  "pipeline": 0.6838660578386606,
+  "recomputed": 0.6838660578386606,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/dtree/2010",
+  "pipeline": 17585,
+  "recomputed": 17585,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/dtree/2010",
+  "pipeline": 5.0,
+  "recomputed": 5.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/dtree/2010",
+  "pipeline": 18.0,
+  "recomputed": 18.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/dtree/2010",
+  "pipeline": 1254,
+  "recomputed": 1254,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/dtree/2010",
+  "pipeline": 42,
+  "recomputed": 42,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/dtree/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/dtree/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/dtree/2011",
+  "pipeline": 0.7321775114155251,
+  "recomputed": 0.7321775114155251,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/dtree/2011",
+  "pipeline": 19470,
+  "recomputed": 19470,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/dtree/2011",
+  "pipeline": 5.0,
+  "recomputed": 5.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/dtree/2011",
+  "pipeline": 18.0,
+  "recomputed": 18.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/dtree/2011",
+  "pipeline": 136,
+  "recomputed": 136,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/dtree/2011",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/dtree/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/dtree/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/dtree/2012",
+  "pipeline": 0.5712042729204615,
+  "recomputed": 0.5712042729204615,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/dtree/2012",
+  "pipeline": 16642,
+  "recomputed": 16642,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/dtree/2012",
+  "pipeline": 5.0,
+  "recomputed": 5.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/dtree/2012",
+  "pipeline": 13.0,
+  "recomputed": 13.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/dtree/2012",
+  "pipeline": 156,
+  "recomputed": 156,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/dtree/2012",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/dtree/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/dtree/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/dtree/2013",
+  "pipeline": 0.1233417524032401,
+  "recomputed": 0.12334175240324015,
+  "abs_diff": 4.163336342344337e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/dtree/2013",
+  "pipeline": 8244,
+  "recomputed": 8244,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/dtree/2013",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/dtree/2013",
+  "pipeline": 5.0,
+  "recomputed": 5.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/dtree/2013",
+  "pipeline": 99,
+  "recomputed": 99,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/dtree/2013",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/dtree/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "light/iforest",
+  "pipeline": 57802,
+  "recomputed": 57802,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "light/iforest",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "light/iforest",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "light/iforest",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "light/iforest",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "light/iforest",
+  "pipeline": 57802,
+  "recomputed": 57802,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "light/iforest",
+  "pipeline": 57802,
+  "recomputed": 57802,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "light/iforest",
+  "pipeline": "57802 rows",
+  "recomputed": "57802 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 57802,
+  "n_matched": 57802,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/iforest/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/iforest/2007",
+  "pipeline": 0.029304604261796,
+  "recomputed": 0.02930460426179604,
+  "abs_diff": 4.163336342344337e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/iforest/2007",
+  "pipeline": 2261,
+  "recomputed": 2261,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/iforest/2007",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/iforest/2007",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/iforest/2007",
+  "pipeline": 3432,
+  "recomputed": 3432,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/iforest/2007",
+  "pipeline": 16,
+  "recomputed": 16,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/iforest/2007",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/iforest/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/iforest/2008",
+  "pipeline": 0.0160898603521554,
+  "recomputed": 0.016089860352155434,
+  "abs_diff": 3.469446951953614e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/iforest/2008",
+  "pipeline": 2919,
+  "recomputed": 2919,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/iforest/2008",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/iforest/2008",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/iforest/2008",
+  "pipeline": 48,
+  "recomputed": 48,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/iforest/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/iforest/2008",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/iforest/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/iforest/2009",
+  "pipeline": 0.1331478310502283,
+  "recomputed": 0.13314783105022832,
+  "abs_diff": 2.7755575615628914e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/iforest/2009",
+  "pipeline": 8609,
+  "recomputed": 8609,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/iforest/2009",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/iforest/2009",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/iforest/2009",
+  "pipeline": 16343,
+  "recomputed": 16343,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/iforest/2009",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/iforest/2009",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/iforest/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/iforest/2010",
+  "pipeline": 0.0930888508371385,
+  "recomputed": 0.09308885083713851,
+  "abs_diff": 1.3877787807814457e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/iforest/2010",
+  "pipeline": 13960,
+  "recomputed": 13960,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/iforest/2010",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/iforest/2010",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/iforest/2010",
+  "pipeline": 234,
+  "recomputed": 234,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/iforest/2010",
+  "pipeline": 24,
+  "recomputed": 24,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/iforest/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/iforest/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/iforest/2011",
+  "pipeline": 0.0939164764079147,
+  "recomputed": 0.09391647640791477,
+  "abs_diff": 6.938893903907228e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/iforest/2011",
+  "pipeline": 14624,
+  "recomputed": 14624,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/iforest/2011",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/iforest/2011",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/iforest/2011",
+  "pipeline": 67,
+  "recomputed": 67,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/iforest/2011",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/iforest/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/iforest/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/iforest/2012",
+  "pipeline": 0.0727269277474195,
+  "recomputed": 0.07272692774741955,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/iforest/2012",
+  "pipeline": 11717,
+  "recomputed": 11717,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/iforest/2012",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/iforest/2012",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/iforest/2012",
+  "pipeline": 9,
+  "recomputed": 9,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/iforest/2012",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/iforest/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/iforest/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/iforest/2013",
+  "pipeline": 0.021894338294401,
+  "recomputed": 0.02189433829440108,
+  "abs_diff": 7.979727989493313e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/iforest/2013",
+  "pipeline": 3712,
+  "recomputed": 3712,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/iforest/2013",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/iforest/2013",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/iforest/2013",
+  "pipeline": 126,
+  "recomputed": 126,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/iforest/2013",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/iforest/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "light/hgb",
+  "pipeline": 47257,
+  "recomputed": 47257,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "light/hgb",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "light/hgb",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "light/hgb",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "light/hgb",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "light/hgb",
+  "pipeline": 47257,
+  "recomputed": 47257,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "light/hgb",
+  "pipeline": 47257,
+  "recomputed": 47257,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "light/hgb",
+  "pipeline": "47257 rows",
+  "recomputed": "47257 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 47257,
+  "n_matched": 47257,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/hgb/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/hgb/2007",
+  "pipeline": 0.1134465372907153,
+  "recomputed": 0.11344653729071537,
+  "abs_diff": 6.938893903907228e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/hgb/2007",
+  "pipeline": 7626,
+  "recomputed": 7626,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/hgb/2007",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/hgb/2007",
+  "pipeline": 6.0,
+  "recomputed": 6.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/hgb/2007",
+  "pipeline": 3464,
+  "recomputed": 3464,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/hgb/2007",
+  "pipeline": 13,
+  "recomputed": 13,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/hgb/2007",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/hgb/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/hgb/2008",
+  "pipeline": 0.1697024893746205,
+  "recomputed": 0.1697024893746205,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/hgb/2008",
+  "pipeline": 10568,
+  "recomputed": 10568,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/hgb/2008",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/hgb/2008",
+  "pipeline": 7.0,
+  "recomputed": 7.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/hgb/2008",
+  "pipeline": 89,
+  "recomputed": 89,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/hgb/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/hgb/2008",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/hgb/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/hgb/2009",
+  "pipeline": 0.6299657534246575,
+  "recomputed": 0.6299657534246575,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/hgb/2009",
+  "pipeline": 4522,
+  "recomputed": 4522,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/hgb/2009",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/hgb/2009",
+  "pipeline": 32.0,
+  "recomputed": 32.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/hgb/2009",
+  "pipeline": 16341,
+  "recomputed": 16341,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/hgb/2009",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/hgb/2009",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/hgb/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/hgb/2010",
+  "pipeline": 0.9027920471841704,
+  "recomputed": 0.9027920471841705,
+  "abs_diff": 1.1102230246251565e-16,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/hgb/2010",
+  "pipeline": 3120,
+  "recomputed": 3120,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/hgb/2010",
+  "pipeline": 9.0,
+  "recomputed": 9.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/hgb/2010",
+  "pipeline": 275.0,
+  "recomputed": 275.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/hgb/2010",
+  "pipeline": 1331,
+  "recomputed": 1331,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/hgb/2010",
+  "pipeline": 11,
+  "recomputed": 11,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/hgb/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/hgb/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/hgb/2011",
+  "pipeline": 0.9517884322678845,
+  "recomputed": 0.9517884322678843,
+  "abs_diff": 1.1102230246251565e-16,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/hgb/2011",
+  "pipeline": 1982,
+  "recomputed": 1982,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/hgb/2011",
+  "pipeline": 13.0,
+  "recomputed": 13.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/hgb/2011",
+  "pipeline": 301.0,
+  "recomputed": 301.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/hgb/2011",
+  "pipeline": 6796,
+  "recomputed": 6796,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/hgb/2011",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/hgb/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/hgb/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/hgb/2012",
+  "pipeline": 0.7996451882210079,
+  "recomputed": 0.7996451882210079,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/hgb/2012",
+  "pipeline": 5303,
+  "recomputed": 5303,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/hgb/2012",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/hgb/2012",
+  "pipeline": 92.0,
+  "recomputed": 92.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/hgb/2012",
+  "pipeline": 4676,
+  "recomputed": 4676,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/hgb/2012",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/hgb/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/hgb/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/hgb/2013",
+  "pipeline": 0.3128041210633713,
+  "recomputed": 0.31280412106337135,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/hgb/2013",
+  "pipeline": 14136,
+  "recomputed": 14136,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/hgb/2013",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/hgb/2013",
+  "pipeline": 12.0,
+  "recomputed": 12.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/hgb/2013",
+  "pipeline": 174,
+  "recomputed": 174,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/hgb/2013",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/hgb/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "light/pca",
+  "pipeline": 9007,
+  "recomputed": 9007,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "light/pca",
+  "pipeline": 9007,
+  "recomputed": 9007,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "light/pca",
+  "pipeline": 9007,
+  "recomputed": 9007,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "light/pca",
+  "pipeline": 9007,
+  "recomputed": 9007,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "light/pca",
+  "pipeline": 9007,
+  "recomputed": 9007,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "light/pca",
+  "pipeline": "9007 rows",
+  "recomputed": "9007 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 9007,
+  "n_matched": 9007,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/pca/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/pca/2007",
+  "pipeline": 0.0174895357686453,
+  "recomputed": 0.017489535768645356,
+  "abs_diff": 5.551115123125783e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/pca/2007",
+  "pipeline": 1459,
+  "recomputed": 1459,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/pca/2007",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/pca/2007",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/pca/2007",
+  "pipeline": 1758,
+  "recomputed": 1758,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/pca/2007",
+  "pipeline": 23,
+  "recomputed": 23,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/pca/2007",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/pca/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/pca/2008",
+  "pipeline": 0.005706397996357,
+  "recomputed": 0.005706397996357013,
+  "abs_diff": 1.3010426069826053e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/pca/2008",
+  "pipeline": 990,
+  "recomputed": 990,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/pca/2008",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/pca/2008",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/pca/2008",
+  "pipeline": 19,
+  "recomputed": 19,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/pca/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/pca/2008",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/pca/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/pca/2009",
+  "pipeline": 0.0744625190258752,
+  "recomputed": 0.0744625190258752,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/pca/2009",
+  "pipeline": 1665,
+  "recomputed": 1665,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/pca/2009",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/pca/2009",
+  "pipeline": 12.0,
+  "recomputed": 12.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/pca/2009",
+  "pipeline": 7751,
+  "recomputed": 7751,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/pca/2009",
+  "pipeline": 11,
+  "recomputed": 11,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/pca/2009",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/pca/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/pca/2010",
+  "pipeline": 0.0118198249619482,
+  "recomputed": 0.01181982496194825,
+  "abs_diff": 5.0306980803327406e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/pca/2010",
+  "pipeline": 1533,
+  "recomputed": 1533,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/pca/2010",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/pca/2010",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/pca/2010",
+  "pipeline": 38,
+  "recomputed": 38,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/pca/2010",
+  "pipeline": 3,
+  "recomputed": 3,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/pca/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/pca/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/pca/2011",
+  "pipeline": 0.0059170471841704,
+  "recomputed": 0.005917047184170472,
+  "abs_diff": 7.19910242530375e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/pca/2011",
+  "pipeline": 1110,
+  "recomputed": 1110,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/pca/2011",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/pca/2011",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/pca/2011",
+  "pipeline": 7,
+  "recomputed": 7,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/pca/2011",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/pca/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/pca/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/pca/2012",
+  "pipeline": 0.0056067850637522,
+  "recomputed": 0.0056067850637522764,
+  "abs_diff": 7.632783294297951e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/pca/2012",
+  "pipeline": 1052,
+  "recomputed": 1052,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/pca/2012",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/pca/2012",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/pca/2012",
+  "pipeline": 4,
+  "recomputed": 4,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/pca/2012",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/pca/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/pca/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/pca/2013",
+  "pipeline": 0.0065116987019411,
+  "recomputed": 0.006511698701941143,
+  "abs_diff": 4.336808689942018e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/pca/2013",
+  "pipeline": 1198,
+  "recomputed": 1198,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/pca/2013",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/pca/2013",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/pca/2013",
+  "pipeline": 10,
+  "recomputed": 10,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/pca/2013",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/pca/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: n episodes",
+  "scope": "light/ae",
+  "pipeline": 68273,
+  "recomputed": 68273,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: episode index 0..n-1",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273
+ },
+ {
+  "quantity": "episode_rows: start_window",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273
+ },
+ {
+  "quantity": "episode_rows: peak_window",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273
+ },
+ {
+  "quantity": "episode_rows: length_windows",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273
+ },
+ {
+  "quantity": "episode_rows: fa",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273
+ },
+ {
+  "quantity": "episode_rows: ta",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273
+ },
+ {
+  "quantity": "episode_rows: other_labeled",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273
+ },
+ {
+  "quantity": "episode_rows: n_events (scoreable events overlapped)",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273
+ },
+ {
+  "quantity": "episode_rows: subperiod",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273
+ },
+ {
+  "quantity": "episode_rows: year",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273
+ },
+ {
+  "quantity": "episode_rows: peak_stale",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273
+ },
+ {
+  "quantity": "episode_rows: top_peak_native rows available (cap)",
+  "scope": "light/ae",
+  "pipeline": 68273,
+  "recomputed": 68273,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_native channel",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion rows available (cap)",
+  "scope": "light/ae",
+  "pipeline": 20000,
+  "recomputed": 20000,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_occlusion channel",
+  "scope": "light/ae",
+  "pipeline": "20000 rows",
+  "recomputed": "20000 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 20000,
+  "n_matched": 20000,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw rows available (cap)",
+  "scope": "light/ae",
+  "pipeline": 68273,
+  "recomputed": 68273,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_raw channel",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature rows available (cap)",
+  "scope": "light/ae",
+  "pipeline": 68273,
+  "recomputed": 68273,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "episode_rows: top_peak_feature channel",
+  "scope": "light/ae",
+  "pipeline": "68273 rows",
+  "recomputed": "68273 rows match",
+  "abs_diff": null,
+  "tolerance": "exact",
+  "match": true,
+  "n_rows": 68273,
+  "n_matched": 68273,
+  "note": "ties broken by lowest channel index in the recomputation"
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/ae/2007",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/ae/2007",
+  "pipeline": 0.0207524733637747,
+  "recomputed": 0.020752473363774733,
+  "abs_diff": 3.469446951953614e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/ae/2007",
+  "pipeline": 1154,
+  "recomputed": 1154,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/ae/2007",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/ae/2007",
+  "pipeline": 3.0,
+  "recomputed": 3.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/ae/2007",
+  "pipeline": 1937,
+  "recomputed": 1937,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/ae/2007",
+  "pipeline": 16,
+  "recomputed": 16,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/ae/2007",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/ae/2008",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/ae/2008",
+  "pipeline": 0.0055925546448087,
+  "recomputed": 0.005592554644808743,
+  "abs_diff": 4.336808689942018e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/ae/2008",
+  "pipeline": 816,
+  "recomputed": 816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/ae/2008",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/ae/2008",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/ae/2008",
+  "pipeline": 50,
+  "recomputed": 50,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/ae/2008",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/ae/2008",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/ae/2009",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/ae/2009",
+  "pipeline": 0.1817779680365296,
+  "recomputed": 0.18177796803652968,
+  "abs_diff": 8.326672684688674e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/ae/2009",
+  "pipeline": 10893,
+  "recomputed": 10893,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/ae/2009",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/ae/2009",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/ae/2009",
+  "pipeline": 16342,
+  "recomputed": 16342,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/ae/2009",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/ae/2009",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/ae/2010",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/ae/2010",
+  "pipeline": 0.1680983637747336,
+  "recomputed": 0.16809836377473364,
+  "abs_diff": 2.7755575615628914e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/ae/2010",
+  "pipeline": 18575,
+  "recomputed": 18575,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/ae/2010",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/ae/2010",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/ae/2010",
+  "pipeline": 1255,
+  "recomputed": 1255,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/ae/2010",
+  "pipeline": 32,
+  "recomputed": 32,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/ae/2010",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/ae/2011",
+  "pipeline": 210240,
+  "recomputed": 210240,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/ae/2011",
+  "pipeline": 0.1950722983257229,
+  "recomputed": 0.19507229832572298,
+  "abs_diff": 8.326672684688674e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/ae/2011",
+  "pipeline": 20293,
+  "recomputed": 20293,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/ae/2011",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/ae/2011",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/ae/2011",
+  "pipeline": 31,
+  "recomputed": 31,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/ae/2011",
+  "pipeline": 1,
+  "recomputed": 1,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/ae/2011",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/ae/2012",
+  "pipeline": 210816,
+  "recomputed": 210816,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/ae/2012",
+  "pipeline": 0.1480295613236187,
+  "recomputed": 0.1480295613236187,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/ae/2012",
+  "pipeline": 15468,
+  "recomputed": 15468,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/ae/2012",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/ae/2012",
+  "pipeline": 4.0,
+  "recomputed": 4.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/ae/2012",
+  "pipeline": 26,
+  "recomputed": 26,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/ae/2012",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/ae/2012",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context valid_test_windows",
+  "scope": "light/ae/2013",
+  "pipeline": 210237,
+  "recomputed": 210237,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context flag_rate",
+  "scope": "light/ae/2013",
+  "pipeline": 0.0064498637252243,
+  "recomputed": 0.006449863725224389,
+  "abs_diff": 8.933825901280557e-17,
+  "tolerance": "1e-12",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episodes",
+  "scope": "light/ae/2013",
+  "pipeline": 1074,
+  "recomputed": 1074,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_median",
+  "scope": "light/ae/2013",
+  "pipeline": 1.0,
+  "recomputed": 1.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_p90",
+  "scope": "light/ae/2013",
+  "pipeline": 2.0,
+  "recomputed": 2.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-09",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context episode_len_max",
+  "scope": "light/ae/2013",
+  "pipeline": 19,
+  "recomputed": 19,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context multi_event_episodes",
+  "scope": "light/ae/2013",
+  "pipeline": 0,
+  "recomputed": 0,
+  "abs_diff": 0.0,
+  "tolerance": "exact",
+  "match": true
+ },
+ {
+  "quantity": "E4_year_context stale_window_share",
+  "scope": "light/ae/2013",
+  "pipeline": 0.0,
+  "recomputed": 0.0,
+  "abs_diff": 0.0,
+  "tolerance": "1e-12",
+  "match": true
+ }
+]

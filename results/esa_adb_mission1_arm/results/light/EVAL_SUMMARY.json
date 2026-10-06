@@ -1,0 +1,27 @@
+{
+ "channels": 6,
+ "events_with_0_lt_m_lt_C": 3,
+ "events_with_m_equal_C": 62,
+ "events_without_valid_window": 0,
+ "guarded_feature_channels": [],
+ "guarded_raw_channels": [],
+ "opened_test_labels_at": "2026-09-28T01:25:38.005761+00:00",
+ "overlapping_test_event_pairs": 10,
+ "scoreable_by_category": {
+  "Anomaly": 29,
+  "Rare Event": 36
+ },
+ "scoreable_by_subperiod": {
+  "drift": 14,
+  "pre_drift": 51
+ },
+ "scoreable_events": 65,
+ "set": "light",
+ "stale_valid_test_window_share": {
+  "drift": 0.0,
+  "pre_drift": 0.0
+ },
+ "test_events_total": 91,
+ "test_gap_label_rows": 0,
+ "test_label_rows": 1711
+}
