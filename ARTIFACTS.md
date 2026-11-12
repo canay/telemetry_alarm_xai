@@ -1,8 +1,6 @@
 # Artifact Map
 
 Date/time: 2026-08-30 04:32 +03:00
-Tool: Codex
-Model: GPT-5.6
 Operation ID: `f07-v2-2-1-hash-portability-20260830`
 
 | Evidence layer | Frozen artifact | Reproduction entry point | Valid interpretation |
@@ -25,8 +23,6 @@ Operation ID: `f07-v2-2-1-hash-portability-20260830`
 The package intentionally excludes manuscript sources, submission files, internal workflow state, private logs, generated dataset caches, and third-party dataset files.
 
 Date/time: 2026-08-30 04:32 +03:00
-Tool: Codex
-Model: GPT-5.6
 Operation ID: `f07-v2-2-1-hash-portability-20260830`
 
 ## Fresh MTA internal replication
@@ -36,8 +32,6 @@ Release `f07-fresh-mta-results-20260920` and `results/f07-fresh-mta-20260920/PUB
 ## Current figure and summary reproduction (2026-09-20 correction)
 
 Date/time: 2026-09-20T23:19:20+03:00
-Tool: Codex
-Model: gpt-6-astra / xhigh
 Operation ID: f07-mta-fresh-to-round-f-20260920
 
 The current five-seed summary uses sample SD (ddof=1). Pooled detector-seed
@@ -55,15 +49,15 @@ python code/reproduce_curated_artifacts.py --output-dir rebuilt-curated
 
 This verifies the full summary against the 30 saved detector/seed outputs
 and five cross-model records, rebuilds signature-pair validity from saved
-vectors, and renders current Figure 5 (scenario-conditioned utility) and
-Figure S1 (KDD signature pairs). It uses only stored outputs; neither
+vectors, and renders Supplementary Figure S2 (scenario-conditioned utility) and
+Supplementary Figure S3 (KDD signature pairs). It uses only stored outputs; neither
 training nor V4/V5 endpoint analysis runs. Floating-point comparisons use
 rtol=1e-10 and atol=1e-12; rendered PDF bytes may differ by metadata/fonts.
 
-Figure 5 inputs are in results/scenario_utility_v1_2/figure_inputs. The
+Supplementary Figure S2 inputs are in results/scenario_utility_v1_2/figure_inputs. The
 original generator is code/build_criticality_manuscript_artifacts.py; its
-build_figure function is used by the portable consumer. Supplement Figure
-S1 uses code/plot_round_b_kdd_signature_pairs.py and the complete saved
+build_figure function is used by the portable consumer. Supplementary Figure
+S3 uses code/plot_round_b_kdd_signature_pairs.py and the complete saved
 results/signature_pair_audit tables. OPSSAT has 10 valid and zero degenerate
 pairs for each model; the current stability CSV includes these counts.
 Legacy figures.py option e now writes fig_legacy_ndcg_priority, preventing
@@ -76,17 +70,17 @@ prospective runtime record. The fresh four result archives are unchanged.
 ## Round F additions (2026-10-06): mechanism tables, ESA-ADB derived outputs, title alignment
 
 Date/time: 2026-10-06 11:49 +03:00
-Tool: Cowork-Claude
-Model: claude-fable-5-1 (max, user-attested)
 Operation ID: `f07-round-f-eswa-package-20261006`
 
 | Evidence layer | Frozen artifact | Reproduction entry point | Valid interpretation |
 | --- | --- | --- | --- |
-| Model-free channel salience (manuscript Table 5) | `results/table8_modelfree_salience.csv`; `results/table8_modelfree_salience_seed_rows.csv` | `code/make_table8_modelfree_salience.py` | Standardized-feature mass versus native explanations on detected synthetic events; file names keep their historical table number |
-| False-alarm channel concentration and criticality multipliers (manuscript Table 10) | `results/table13_mechanism.csv` | `code/reproduce_mechanism_table.py` | Post hoc mechanism analysis of the payload-first occlusion loss; not a confirmatory endpoint; file name keeps its historical table number |
+| Model-free channel salience (manuscript Table 4) | `results/table8_modelfree_salience.csv`; `results/table8_modelfree_salience_seed_rows.csv` | `code/make_table8_modelfree_salience.py` | Standardized-feature mass versus native explanations on detected synthetic events; file names keep their historical table number |
+| False-alarm channel concentration and criticality multipliers (manuscript Table 8) | `results/table13_mechanism.csv` | `code/reproduce_mechanism_table.py` | Post hoc mechanism analysis of the payload-first occlusion loss; not a confirmatory endpoint; file name keeps its historical table number |
 | Signature-pair norm sensitivity | `results/signature_pair_audit/norm_sensitivity.json` | `code/plot_round_b_kdd_signature_pairs.py` and the saved `results/signature_pair_audit` tables | Exploratory sensitivity of the zero-norm exclusion rule; the exact-zero rule and the published numbers are unchanged |
 | ESA-ADB Mission1 bounded arm, derived outputs and verification | `results/esa_adb_mission1_arm/` (`README.md`, `SHA256SUMS.txt`) | `preregistrations/f07-esa-adb-20260926/` (frozen protocol and code) | Channel-evidence non-inferiority test on one annotated real mission at detections near or below chance; not an alarm-utility or operational validation |
 
-File names with a table number (`table8_*`, `table13_*`) were frozen under an earlier manuscript numbering; the current manuscript numbers these tables 5 and 10. The names are kept so that published hashes and earlier citations of the files stay valid.
+File names with a table number (`table8_*`, `table13_*`) were frozen under an earlier manuscript numbering; the submitted manuscript numbers these tables 4 and 8. The names are kept so that published hashes and earlier citations of the files stay valid; for the same reason the docstrings of `code/make_table8_modelfree_salience.py` and `code/reproduce_mechanism_table.py` keep the earlier numbers (Table 8 and Table 13).
+
+Numbering update (2026-11-12): the figure and table references in this file follow the submitted manuscript (Tables 4 and 8) and its supplementary document (Supplementary Figures S2 and S3). No data, code or result file changed.
 
 The repository title, `README.md` heading and `CITATION.cff` title now carry the article title "Locating the fault is not ranking the alarm: Evaluating explanations against channel deviation in spacecraft telemetry" (the earlier titles are retired). No release or tag accompanies this change; the version in `CITATION.cff` is unchanged.

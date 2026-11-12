@@ -5,3 +5,9 @@
 *.zip binary
 # Preserve the byte-level hash bound by confirmatory_failure.json.
 results/scenario_utility_v1_2/replication_property_tests.json binary
+# Keep run outputs byte-identical to the digests in checksums.sha256, SHA256SUMS.txt,
+# INPUT_MANIFEST.json and CHECKPOINT_INDEX.json (stored with their original line endings).
+results/esa_adb_mission1_arm/** -text
+results/opssat_transfer_benchmark/benchmark_results.csv -text
+results/scenario_utility_v2_1/v5_confirmatory_failure.json -text
+results/signature_pair_audit/norm_sensitivity.json -text
