@@ -1,0 +1,16 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "implementation": "CPython",
+  "version": "3.12.12 (main, Feb 12 2026, 00:40:26) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+  "numpy": "2.3.5",
+  "scipy": "1.17.1",
+  "sklearn": "1.8.0",
+  "matplotlib": "3.10.8",
+  "torch": "2.10.0+cpu",
+  "shap": "0.50.0",
+  "torch_cuda_available": false,
+  "torch_num_threads_default": 10,
+  "note": "torch reports 2.10.0+cpu: the PyPI win_amd64 wheel of release 2.10.0 carries the +cpu local label; results/versions.txt says 2.10.0 (the Linux default build). Same release, different build variant."
+}

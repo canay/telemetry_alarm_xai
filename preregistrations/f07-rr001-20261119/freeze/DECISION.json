@@ -1,0 +1,68 @@
+{
+ "schema": "f07-rr001-lineage-decision-1",
+ "at": "2026-11-19T23:28:36+03:00",
+ "tool": "Claude Code (Windows) lead",
+ "model": "claude-opus-5-5 (max)",
+ "host": "author-workstation",
+ "operation_id": "f07-rr001-lock-chain-20261119",
+ "change_id": "MCC-F07-FAULT-TYPE-CONDITIONAL-20261117",
+ "freeze_id": "F07-RR001-FAULT-TYPE-CONDITIONAL",
+ "status": "ACCEPT_FOR_PROSPECTIVE_FREEZE",
+ "binds_candidate_sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884",
+ "binds_review_sha256": "d4f106b0a1dbb76afcacb564505cdf9d9f331af8a3e120114219bcbff460471e",
+ "review_verdict": "APPROVE_FOR_FREEZE",
+ "reviewer_model": "gpt-6-astra",
+ "dispositions": [
+  {
+   "id": "CR-01",
+   "severity": "P3",
+   "finding": "Completed lineage and the actual prelaunch PASS are not verified by the candidate review.",
+   "disposition": "ACCEPT",
+   "action": "DECISION.json, FINAL.json and the schema-3 contract are written from the files on disk in this operation; experiment_freeze.py --phase prelaunch runs on the completed contract before methodology_protocol_lock.py record and again after it (the Candidate lock check).",
+   "status": "closes in this operation before the lock record"
+  },
+  {
+   "id": "CR-02",
+   "severity": "P2",
+   "finding": "Completion of the separate relational-comparator record (C2-02) is not verified; the candidate's out_of_scope_reference cannot substitute for it.",
+   "disposition": "ACCEPT",
+   "action": "Verified by the lead: MD/_state/METHODOLOGY_CHANGE_LEDGER.md line 1786, entry MCC-F07-RELATIONAL-COMPARATOR-20261119 written 2026-11-19 23:24 +03:00, before this decision and before the lock record; reserved block 33000-33999 measured by two methods in MD/02_design/relational_comparator/SEED_BLOCK_RESERVATION_20261119.md (c039e6b0e17fc8d28100d3eb9623a66cef9e783916c1aa95b6e671c11cab6aaf).",
+   "status": "CLOSED"
+  }
+ ],
+ "candidate_changes_after_review": "none: the reviewed bytes (d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884, 10,332 bytes) are the candidate this decision binds",
+ "author_authority": {
+  "decision": "MD/_state/DECISION_LOG.md D40",
+  "author_words": "Onay + kaydet",
+  "answered_at": "2026-11-19T21:22:28+03:00",
+  "scope": "lock FINAL as written; narrowed scope acknowledged; relational-comparator rationale before the lock record"
+ },
+ "gate_record": {
+  "G04": "CONDITIONAL, no FINAL byte or AD value change (run f07-rr001-g04-final-fable-20261119-01)",
+  "consult1": "AGREE_WITH_CHANGES, LOCK_AS_WRITTEN yes",
+  "consult2": "LOCK_AS_WRITTEN, onay + kaydet",
+  "disposition_file": {
+   "path": "q1-audit/rr001_g04_final_20261118/G04_FINAL_DISPOSITION.md",
+   "sha256": "27508ef8dcd29ae1d8b32d68905a98c4b61a52b57287e691ab2826ea371c491d",
+   "size_bytes": 33256
+  }
+ },
+ "relational_comparator_rationale": {
+  "change_id": "MCC-F07-RELATIONAL-COMPARATOR-20261119",
+  "ledger": "MD/_state/METHODOLOGY_CHANGE_LEDGER.md",
+  "entry_stamp": "2026-11-19 23:24 +03:00",
+  "reserved_seed_block": "33000-33999",
+  "evidence": {
+   "path": "MD/02_design/relational_comparator/SEED_BLOCK_RESERVATION_20261119.md",
+   "sha256": "c039e6b0e17fc8d28100d3eb9623a66cef9e783916c1aa95b6e671c11cab6aaf"
+  },
+  "recorded_before_lock_record": true,
+  "b1_outcomes_opened": false
+ },
+ "notes": [
+  "The reviewer marked the ledger contents and the operational conditions of methodology_protocol_lock.py record as not verified; the lead runs record and verify next and records the result in the methodology ledger.",
+  "The earlier reviews of the protocol bytes (G04 CONDITIONAL; Codex consults 1 and 2) are context; the lineage review is REVIEW.json, which bound this candidate after it was written."
+ ],
+ "scientific_results_available": false,
+ "fresh_seeds_touched": false
+}

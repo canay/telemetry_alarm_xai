@@ -1,0 +1,740 @@
+{
+ "at": "2026-11-20T02:02:21+03:00",
+ "operation_id": "f07-rr001-public-prereg-20261120",
+ "schema_version": 1,
+ "scope": "Prospective F07-RR-001 (b1) preregistration: locked protocol, freeze lineage, code, environment and E0a evidence",
+ "change_id": "MCC-F07-FAULT-TYPE-CONDITIONAL-20261117",
+ "protocol_private_sha256": "3c2ea505d2e6195c683fe1cb41d2c053c6414cfb753e9124c5ae9089bf3c99cb",
+ "candidate_sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884",
+ "freeze_contract_private_sha256": "a9af4d2495ac382d6238cfadbdac0184414b586723b6c0d19766c0c885c2b39c",
+ "fresh_seed_block": "22000-22599",
+ "public_files": [
+  {
+   "path": "protocol/F07_RR001_PROTOCOL_FINAL_CANDIDATE_20261118.md",
+   "sha256": "8e8f385231a63d850657a3ca3e9f0f7a45954f4fa1e56c8ae5014fac720b4471",
+   "size_bytes": 116828
+  },
+  {
+   "path": "freeze/EXPERIMENT_FREEZE_CONTRACT.json",
+   "sha256": "5345e9c6c3dc76b9c938a0f39c2e7d24e84ab58ef1b4e515e5a5df0f5d9a4dea",
+   "size_bytes": 9124
+  },
+  {
+   "path": "freeze/CANDIDATE.json",
+   "sha256": "f236a11174a1f42e72cc6fb367328ad94954567b0d02c6b4310b8cba4ac7cff6",
+   "size_bytes": 10341
+  },
+  {
+   "path": "freeze/REVIEW.json",
+   "sha256": "60381356da21240a1f33c4aabf87f2889615a0616ca15992e9db710c0be1c8d0",
+   "size_bytes": 3988
+  },
+  {
+   "path": "freeze/DECISION.json",
+   "sha256": "ec013ec9ca8009d8e9137af3148fcba9bff15c2314ae315292ef42781fe0e03d",
+   "size_bytes": 3741
+  },
+  {
+   "path": "freeze/FINAL.json",
+   "sha256": "fb2c5fb1db46c875dea09b6fbe028b764ed003481dd018ef7771cd7995f20039",
+   "size_bytes": 2915
+  },
+  {
+   "path": "freeze/PRELAUNCH_VALIDATION_before_lock.json",
+   "sha256": "01a4f6789841f7482eda0d42ce6631fe99878cba711842c6c7737a6c99428709",
+   "size_bytes": 1650
+  },
+  {
+   "path": "freeze/PRELAUNCH_VALIDATION_after_lock.json",
+   "sha256": "250dcd0f81d7e029218e67100b18e2618dda1671718448b8a980d83de34aa85a",
+   "size_bytes": 1649
+  },
+  {
+   "path": "freeze/FROZEN_INPUTS_REHASH.json",
+   "sha256": "ed882683df32b5aca37d304252aa093c5562e75db70ab7c44fe57ea61d0a8758",
+   "size_bytes": 6106
+  },
+  {
+   "path": "freeze/protocol_argument_preflight.md",
+   "sha256": "e49d37ff2e69a6bca67905f7c2a5a5987d0a8039771666c5703733eea63168f9",
+   "size_bytes": 4869
+  },
+  {
+   "path": "code/telemetry_generator.py",
+   "sha256": "544128bf98b67c1ddc8ddfe76dbcaa2ff2c3867a429ca82cc140e08f14106fd0",
+   "size_bytes": 8174
+  },
+  {
+   "path": "code/common.py",
+   "sha256": "9f327b6536b094b659983efaa5823d325dacf2ffaebbfe1f71d012fa75ceeb12",
+   "size_bytes": 3565
+  },
+  {
+   "path": "code/run_unit.py",
+   "sha256": "5849a82c25ca802b290a1cb276ea885589c1cfdb766fcc95709c4347df5a22b8",
+   "size_bytes": 8257
+  },
+  {
+   "path": "code/models.py",
+   "sha256": "f4d6b23560ca511e9299fddf2dadaed79f9979d7f8c69e5e06318f9983a7d05a",
+   "size_bytes": 4772
+  },
+  {
+   "path": "code/driver.sh",
+   "sha256": "dbab515a16f2436a0a29d61f7e6787a1d0a9d3bc0100ba19116c45656a0ec622",
+   "size_bytes": 1239
+  },
+  {
+   "path": "code/make_table8_modelfree_salience.py",
+   "sha256": "96d2c2eb53eb581fe3eea061134da5349ab409cbd8db2f25a1028637bd198aff",
+   "size_bytes": 6118
+  },
+  {
+   "path": "code/rr001/final_candidate/rr001_analysis.py",
+   "sha256": "89642b031cc3b6147f823e81962ce0c75c1d4652c9d3a5cfa64864a1e0105769",
+   "size_bytes": 88979
+  },
+  {
+   "path": "code/rr001/rr001_analysis.py",
+   "sha256": "2d44a8136a1d031e0c84f0c78bdfcccb7bfef2111351c541754ca03dbe708e6f",
+   "size_bytes": 88762
+  },
+  {
+   "path": "code/rr001/rr001_supervisor.py",
+   "sha256": "452fe90a4a502602961babba9843f94c14e4f87b112b8e939b4edd1e815fa46d",
+   "size_bytes": 105386
+  },
+  {
+   "path": "code/rr001/run_unit_first.py",
+   "sha256": "3a5ebb0c222f6c743a0f668beb2fd35f14bd62994da75c799953d99498c51525",
+   "size_bytes": 8558
+  },
+  {
+   "path": "code/rr001/e0a_harness.py",
+   "sha256": "f36a38a616e4a7025c0c6440381a4896a6788b17610808b7b678d4bd66f0f9ee",
+   "size_bytes": 78975
+  },
+  {
+   "path": "code/rr001/power_sim.py",
+   "sha256": "29664555c7f58a6e67cc7bcec4ba5ec4a7c7ee660c766ba94407ad384fd78af6",
+   "size_bytes": 29256
+  },
+  {
+   "path": "code/rr001/calib_sim.py",
+   "sha256": "9ececf581642a3fa65b2196318f2d632fdb325b5bf83940bb5a68e55810a18c1",
+   "size_bytes": 19045
+  },
+  {
+   "path": "design/power_sim_result_v2.json",
+   "sha256": "d1a3228c6dbc0b7014bd03ce37a766120e9374bf0db81229a3cf8be3f2f8f4b6",
+   "size_bytes": 1539707
+  },
+  {
+   "path": "design/calibration_result_v2.json",
+   "sha256": "009b092f427113361b1ea6788f05843da7f2026c5ac6dd0a657133c4367b2223",
+   "size_bytes": 1084996
+  },
+  {
+   "path": "design/SEED_INVENTORY_RECONCILIATION_20261117.md",
+   "sha256": "62e1caa39f412eab4851c1d3daf7b25c6e4f8b4d797da7acc8a9f9c88c59ea0e",
+   "size_bytes": 12482
+  },
+  {
+   "path": "design/SEED_DISJOINTNESS_TOOL_20261118.md",
+   "sha256": "17cce6d53bf21b326c2bb78f9c1ae7666db29dec4f7585f3542667c6f3b56707",
+   "size_bytes": 3549
+  },
+  {
+   "path": "environment/versions.txt",
+   "sha256": "5958c020e44c330006236c8d3f9b48193d2bac23e0cd3a5f6a9380de438bfdb9",
+   "size_bytes": 104
+  },
+  {
+   "path": "environment/pip_freeze.txt",
+   "sha256": "cd0dc349e7a4985247ceb257273ad97b44e909e93aed95b2f7f64a04c77b64a3",
+   "size_bytes": 588
+  },
+  {
+   "path": "environment/platform.json",
+   "sha256": "83d824f74ac4f1cb732ddd46fc96c16538386f73f7b1068be1d2c5f3afbf0eda",
+   "size_bytes": 690
+  },
+  {
+   "path": "environment/measure_pinned.json",
+   "sha256": "c16a4d12501d8cc76355d6451d7ede2775748d39f0815bf2cbc898a66795e064",
+   "size_bytes": 11578
+  },
+  {
+   "path": "e0a/E0A_REPORT.md",
+   "sha256": "e2c1de574c3ad58edeb0cc1c7de9f8fae534103bb8e4dc5e873eadca4835cc31",
+   "size_bytes": 22809
+  },
+  {
+   "path": "e0a/E0A_RESULTS.json",
+   "sha256": "95bcd86f42c6bf6e943d8e01e90cd19a752b7a9e223a44dec5ad8b37b3acc863",
+   "size_bytes": 153726
+  },
+  {
+   "path": "e0a/PINNED_ENV_EVIDENCE_MANIFEST.json",
+   "sha256": "fc5adf15db037f20eb924700b99e92d7d8972f19b2e477766a45d067a2094cb4",
+   "size_bytes": 48507
+  },
+  {
+   "path": "e0a/a1_pinned.json",
+   "sha256": "f7cb53254d75d08ffd720696dff9f1df275ac6f10e4a8d163e9a3c3d22a5aba7",
+   "size_bytes": 26904
+  },
+  {
+   "path": "e0a/a7_pinned.json",
+   "sha256": "05835c15873466b26558b7f01cba858d0a8ab6a1e782801f911a585307461b87",
+   "size_bytes": 3874
+  },
+  {
+   "path": "e0a/a8_pinned.json",
+   "sha256": "fa82d68847f32aa366cd08907a7c2a4bb68bc208be3995370bd1d8b1329e3054",
+   "size_bytes": 8775
+  },
+  {
+   "path": "SEED_ALLOW_LIST.txt",
+   "sha256": "64271694a8dc2b8336e4d08c109bda6e62e1f9bd8215504a0ddeb25d8dce8b4a",
+   "size_bytes": 12
+  },
+  {
+   "path": "LOCK_RECORD.txt",
+   "sha256": "3e47e3dc5e7b2686bcf67d01d9e2e15c84658b5ee528036ae31aa7122e62334b",
+   "size_bytes": 650
+  },
+  {
+   "path": ".gitattributes",
+   "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+   "size_bytes": 8
+  },
+  {
+   "path": "LICENSE",
+   "sha256": "77b0c416b28904375d5b49278712fb8aecd41970f2ad74aaf5f8ccc83e18b166",
+   "size_bytes": 1068
+  },
+  {
+   "path": "README.md",
+   "sha256": "8c498f70441b638cc599f84560294784861de47d1cd8e8bd72b8821300c74925",
+   "size_bytes": 2729
+  }
+ ],
+ "source_map": {
+  "protocol/F07_RR001_PROTOCOL_FINAL_CANDIDATE_20261118.md": "MD/02_design/rr001/final_candidate/F07_RR001_PROTOCOL_FINAL_CANDIDATE_20261118.md",
+  "freeze/EXPERIMENT_FREEZE_CONTRACT.json": "MD/03_experiments/RR001_FREEZE_20261119/EXPERIMENT_FREEZE_CONTRACT.json",
+  "freeze/CANDIDATE.json": "MD/03_experiments/RR001_FREEZE_20261119/CANDIDATE.json",
+  "freeze/REVIEW.json": "MD/03_experiments/RR001_FREEZE_20261119/REVIEW.json",
+  "freeze/DECISION.json": "MD/03_experiments/RR001_FREEZE_20261119/DECISION.json",
+  "freeze/FINAL.json": "MD/03_experiments/RR001_FREEZE_20261119/FINAL.json",
+  "freeze/PRELAUNCH_VALIDATION_before_lock.json": "MD/03_experiments/RR001_FREEZE_20261119/PRELAUNCH_VALIDATION_before_lock.json",
+  "freeze/PRELAUNCH_VALIDATION_after_lock.json": "MD/03_experiments/RR001_FREEZE_20261119/PRELAUNCH_VALIDATION_after_lock.json",
+  "freeze/FROZEN_INPUTS_REHASH.json": "MD/03_experiments/RR001_FREEZE_20261119/FROZEN_INPUTS_REHASH.json",
+  "freeze/protocol_argument_preflight.md": "MD/03_experiments/RR001_FREEZE_20261119/protocol_argument_preflight/protocol_argument_preflight.md",
+  "code/telemetry_generator.py": "code/telemetry_generator.py",
+  "code/common.py": "code/common.py",
+  "code/run_unit.py": "code/run_unit.py",
+  "code/models.py": "code/models.py",
+  "code/driver.sh": "code/driver.sh",
+  "code/make_table8_modelfree_salience.py": "github-telemetry_alarm_xai/code/make_table8_modelfree_salience.py",
+  "code/rr001/final_candidate/rr001_analysis.py": "code/rr001/final_candidate/rr001_analysis.py",
+  "code/rr001/rr001_analysis.py": "code/rr001/rr001_analysis.py",
+  "code/rr001/rr001_supervisor.py": "code/rr001/rr001_supervisor.py",
+  "code/rr001/run_unit_first.py": "code/rr001/run_unit_first.py",
+  "code/rr001/e0a_harness.py": "code/rr001/e0a_harness.py",
+  "code/rr001/power_sim.py": "code/rr001/power_sim.py",
+  "code/rr001/calib_sim.py": "code/rr001/calib_sim.py",
+  "design/power_sim_result_v2.json": "MD/02_design/rr001/power_sim_result_v2.json",
+  "design/calibration_result_v2.json": "MD/02_design/rr001/calibration_result_v2.json",
+  "design/SEED_INVENTORY_RECONCILIATION_20261117.md": "MD/02_design/rr001/SEED_INVENTORY_RECONCILIATION_20261117.md",
+  "design/SEED_DISJOINTNESS_TOOL_20261118.md": "MD/02_design/rr001/SEED_DISJOINTNESS_TOOL_20261118.md",
+  "environment/versions.txt": "results/versions.txt",
+  "environment/pip_freeze.txt": "q1-audit/rr001_e0a_20261118/pinned_env/environment/pip_freeze.txt",
+  "environment/platform.json": "q1-audit/rr001_e0a_20261118/pinned_env/environment/platform.json",
+  "environment/measure_pinned.json": "q1-audit/rr001_e0a_20261118/pinned_env/harness/results/measure_pinned.json",
+  "e0a/E0A_REPORT.md": "q1-audit/rr001_e0a_20261118/E0A_REPORT.md",
+  "e0a/E0A_RESULTS.json": "q1-audit/rr001_e0a_20261118/E0A_RESULTS.json",
+  "e0a/PINNED_ENV_EVIDENCE_MANIFEST.json": "q1-audit/rr001_e0a_20261118/pinned_env/PINNED_ENV_EVIDENCE_MANIFEST.json",
+  "e0a/a1_pinned.json": "q1-audit/rr001_e0a_20261118/pinned_env/harness/results/a1_pinned.json",
+  "e0a/a7_pinned.json": "q1-audit/rr001_e0a_20261118/pinned_env/harness/results/a7_pinned.json",
+  "e0a/a8_pinned.json": "q1-audit/rr001_e0a_20261118/pinned_env/harness/results/a8_pinned.json"
+ },
+ "projections": [
+  {
+   "path": "protocol/F07_RR001_PROTOCOL_FINAL_CANDIDATE_20261118.md",
+   "sha256": "8e8f385231a63d850657a3ca3e9f0f7a45954f4fa1e56c8ae5014fac720b4471",
+   "size_bytes": 116828,
+   "private_original": {
+    "path": "MD/02_design/rr001/final_candidate/F07_RR001_PROTOCOL_FINAL_CANDIDATE_20261118.md",
+    "sha256": "3c2ea505d2e6195c683fe1cb41d2c053c6414cfb753e9124c5ae9089bf3c99cb",
+    "size_bytes": 116784
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 6
+    },
+    {
+     "replaced": "controlled-workspace path prefix",
+     "with": "<controlled-workspace>",
+     "count": 4
+    },
+    {
+     "replaced": "physical host name",
+     "with": "author-workstation",
+     "count": 4
+    },
+    {
+     "replaced": "compact host token in the planned run id",
+     "with": "authorws",
+     "count": 2
+    },
+    {
+     "replaced": "tool token in historical run ids (YYYY-MM-DD_<tool>_)",
+     "with": "YYYY-MM-DD_",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "freeze/EXPERIMENT_FREEZE_CONTRACT.json",
+   "sha256": "5345e9c6c3dc76b9c938a0f39c2e7d24e84ab58ef1b4e515e5a5df0f5d9a4dea",
+   "size_bytes": 9124,
+   "private_original": {
+    "path": "MD/03_experiments/RR001_FREEZE_20261119/EXPERIMENT_FREEZE_CONTRACT.json",
+    "sha256": "a9af4d2495ac382d6238cfadbdac0184414b586723b6c0d19766c0c885c2b39c",
+    "size_bytes": 9123
+   },
+   "replacements": [
+    {
+     "replaced": "compact host token in the planned run id",
+     "with": "authorws",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "freeze/CANDIDATE.json",
+   "sha256": "f236a11174a1f42e72cc6fb367328ad94954567b0d02c6b4310b8cba4ac7cff6",
+   "size_bytes": 10341,
+   "private_original": {
+    "path": "MD/03_experiments/RR001_FREEZE_20261119/CANDIDATE.json",
+    "sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884",
+    "size_bytes": 10332
+   },
+   "replacements": [
+    {
+     "replaced": "physical host name",
+     "with": "author-workstation",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "freeze/REVIEW.json",
+   "sha256": "60381356da21240a1f33c4aabf87f2889615a0616ca15992e9db710c0be1c8d0",
+   "size_bytes": 3988,
+   "private_original": {
+    "path": "MD/03_experiments/RR001_FREEZE_20261119/REVIEW.json",
+    "sha256": "d4f106b0a1dbb76afcacb564505cdf9d9f331af8a3e120114219bcbff460471e",
+    "size_bytes": 3953
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 1
+    },
+    {
+     "replaced": "controlled-workspace path prefix",
+     "with": "<controlled-workspace>",
+     "count": 5
+    },
+    {
+     "replaced": "physical host name",
+     "with": "author-workstation",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "freeze/DECISION.json",
+   "sha256": "ec013ec9ca8009d8e9137af3148fcba9bff15c2314ae315292ef42781fe0e03d",
+   "size_bytes": 3741,
+   "private_original": {
+    "path": "MD/03_experiments/RR001_FREEZE_20261119/DECISION.json",
+    "sha256": "807929b3d4b3e821e8a367ab162d50e7de6b8764b361a01c86f702fd5bc68e3b",
+    "size_bytes": 3732
+   },
+   "replacements": [
+    {
+     "replaced": "physical host name",
+     "with": "author-workstation",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "freeze/FINAL.json",
+   "sha256": "fb2c5fb1db46c875dea09b6fbe028b764ed003481dd018ef7771cd7995f20039",
+   "size_bytes": 2915,
+   "private_original": {
+    "path": "MD/03_experiments/RR001_FREEZE_20261119/FINAL.json",
+    "sha256": "4580393379559b25d83c144c82f21e2054941004557453a7f6faf38e27042615",
+    "size_bytes": 2908
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 1
+    },
+    {
+     "replaced": "physical host name",
+     "with": "author-workstation",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "freeze/PRELAUNCH_VALIDATION_before_lock.json",
+   "sha256": "01a4f6789841f7482eda0d42ce6631fe99878cba711842c6c7737a6c99428709",
+   "size_bytes": 1650,
+   "private_original": {
+    "path": "MD/03_experiments/RR001_FREEZE_20261119/PRELAUNCH_VALIDATION_before_lock.json",
+    "sha256": "6a65e234245b8ba50d9cab0528222e8ef785f068fbf423b6ffdcccb9416cbeab",
+    "size_bytes": 1623
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 1
+    },
+    {
+     "replaced": "controlled-workspace path prefix",
+     "with": "<controlled-workspace>",
+     "count": 4
+    },
+    {
+     "replaced": "physical host name",
+     "with": "author-workstation",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "freeze/PRELAUNCH_VALIDATION_after_lock.json",
+   "sha256": "250dcd0f81d7e029218e67100b18e2618dda1671718448b8a980d83de34aa85a",
+   "size_bytes": 1649,
+   "private_original": {
+    "path": "MD/03_experiments/RR001_FREEZE_20261119/PRELAUNCH_VALIDATION_after_lock.json",
+    "sha256": "97a487d55bc0d2d7a3022f5debe0534ce3d9dc6a08f1dabf593f6eadb41accf1",
+    "size_bytes": 1622
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 1
+    },
+    {
+     "replaced": "controlled-workspace path prefix",
+     "with": "<controlled-workspace>",
+     "count": 4
+    },
+    {
+     "replaced": "physical host name",
+     "with": "author-workstation",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "code/rr001/final_candidate/rr001_analysis.py",
+   "sha256": "89642b031cc3b6147f823e81962ce0c75c1d4652c9d3a5cfa64864a1e0105769",
+   "size_bytes": 88979,
+   "private_original": {
+    "path": "code/rr001/final_candidate/rr001_analysis.py",
+    "sha256": "9e34d012801cae6ea46b2b8276527accab1daadb79a95a8c48d7ba81b50ed9bb",
+    "size_bytes": 88991
+   },
+   "replacements": [
+    {
+     "replaced": "tool token in historical run ids (YYYY-MM-DD_<tool>_)",
+     "with": "YYYY-MM-DD_",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "path": "code/rr001/rr001_analysis.py",
+   "sha256": "2d44a8136a1d031e0c84f0c78bdfcccb7bfef2111351c541754ca03dbe708e6f",
+   "size_bytes": 88762,
+   "private_original": {
+    "path": "code/rr001/rr001_analysis.py",
+    "sha256": "186ab9900fcf84d3665a2f9817b95e75352ec0df09949277eca5018484c1b1b1",
+    "size_bytes": 88768
+   },
+   "replacements": [
+    {
+     "replaced": "tool token in historical run ids (YYYY-MM-DD_<tool>_)",
+     "with": "YYYY-MM-DD_",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "code/rr001/e0a_harness.py",
+   "sha256": "f36a38a616e4a7025c0c6440381a4896a6788b17610808b7b678d4bd66f0f9ee",
+   "size_bytes": 78975,
+   "private_original": {
+    "path": "code/rr001/e0a_harness.py",
+    "sha256": "bc63ff2396f80946fef1bd6c1c0ecdbcd35988968bcfe0ab80004ad1ed7e425d",
+    "size_bytes": 78969
+   },
+   "replacements": [
+    {
+     "replaced": "controlled-workspace path prefix",
+     "with": "<controlled-workspace>",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "design/power_sim_result_v2.json",
+   "sha256": "d1a3228c6dbc0b7014bd03ce37a766120e9374bf0db81229a3cf8be3f2f8f4b6",
+   "size_bytes": 1539707,
+   "private_original": {
+    "path": "MD/02_design/rr001/power_sim_result_v2.json",
+    "sha256": "9974c67a2bf449d9bd0dfae8cd25a803c513a158ea7c87a8ad1903ab02c9d668",
+    "size_bytes": 1539697
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 2
+    },
+    {
+     "replaced": "controlled-workspace path prefix",
+     "with": "<controlled-workspace>",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "path": "design/calibration_result_v2.json",
+   "sha256": "009b092f427113361b1ea6788f05843da7f2026c5ac6dd0a657133c4367b2223",
+   "size_bytes": 1084996,
+   "private_original": {
+    "path": "MD/02_design/rr001/calibration_result_v2.json",
+    "sha256": "d24fec898fa99eb90124de00fb057c8ba5fb8a60c52378851d905b301e1d5ab4",
+    "size_bytes": 1084986
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 2
+    },
+    {
+     "replaced": "controlled-workspace path prefix",
+     "with": "<controlled-workspace>",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "path": "design/SEED_INVENTORY_RECONCILIATION_20261117.md",
+   "sha256": "62e1caa39f412eab4851c1d3daf7b25c6e4f8b4d797da7acc8a9f9c88c59ea0e",
+   "size_bytes": 12482,
+   "private_original": {
+    "path": "MD/02_design/rr001/SEED_INVENTORY_RECONCILIATION_20261117.md",
+    "sha256": "4d77b04052379c7b42f0de9b0779f440e59b4b100cf164abb11f9e83383430f9",
+    "size_bytes": 12496
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 1
+    },
+    {
+     "replaced": "tool token in historical run ids (YYYY-MM-DD_<tool>_)",
+     "with": "YYYY-MM-DD_",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "path": "environment/platform.json",
+   "sha256": "83d824f74ac4f1cb732ddd46fc96c16538386f73f7b1068be1d2c5f3afbf0eda",
+   "size_bytes": 690,
+   "private_original": {
+    "path": "q1-audit/rr001_e0a_20261118/pinned_env/environment/platform.json",
+    "sha256": "ddfbf74d2f06ae2fd089a211c2b13534c7f05512dbd1b3d9209b86ccd6b0498f",
+    "size_bytes": 694
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "environment/measure_pinned.json",
+   "sha256": "c16a4d12501d8cc76355d6451d7ede2775748d39f0815bf2cbc898a66795e064",
+   "size_bytes": 11578,
+   "private_original": {
+    "path": "q1-audit/rr001_e0a_20261118/pinned_env/harness/results/measure_pinned.json",
+    "sha256": "0d909da75d4556f8b8e7996495ef28d907a02c85d0527509b9e35c9da8996869",
+    "size_bytes": 11582
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "e0a/E0A_REPORT.md",
+   "sha256": "e2c1de574c3ad58edeb0cc1c7de9f8fae534103bb8e4dc5e873eadca4835cc31",
+   "size_bytes": 22809,
+   "private_original": {
+    "path": "q1-audit/rr001_e0a_20261118/E0A_REPORT.md",
+    "sha256": "0d58459aea75c7160057f54846944a0b799d5827f0d4dbcacdd9a9d608da1215",
+    "size_bytes": 22772
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 1
+    },
+    {
+     "replaced": "controlled-workspace path prefix",
+     "with": "<controlled-workspace>",
+     "count": 5
+    },
+    {
+     "replaced": "physical host name",
+     "with": "author-workstation",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "path": "e0a/E0A_RESULTS.json",
+   "sha256": "95bcd86f42c6bf6e943d8e01e90cd19a752b7a9e223a44dec5ad8b37b3acc863",
+   "size_bytes": 153726,
+   "private_original": {
+    "path": "q1-audit/rr001_e0a_20261118/E0A_RESULTS.json",
+    "sha256": "202a8e9bde80077e9cfd6cfb4efe7e280fdab3a5f7704d7fca8488ae48903005",
+    "size_bytes": 153798
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 16
+    },
+    {
+     "replaced": "physical host name",
+     "with": "author-workstation",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "path": "e0a/PINNED_ENV_EVIDENCE_MANIFEST.json",
+   "sha256": "fc5adf15db037f20eb924700b99e92d7d8972f19b2e477766a45d067a2094cb4",
+   "size_bytes": 48507,
+   "private_original": {
+    "path": "q1-audit/rr001_e0a_20261118/pinned_env/PINNED_ENV_EVIDENCE_MANIFEST.json",
+    "sha256": "eb17d24c65b5e9b75a7e1960ecf2d781d794a40f53cc30ce059b9aacbec6c072",
+    "size_bytes": 48515
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "path": "e0a/a1_pinned.json",
+   "sha256": "f7cb53254d75d08ffd720696dff9f1df275ac6f10e4a8d163e9a3c3d22a5aba7",
+   "size_bytes": 26904,
+   "private_original": {
+    "path": "q1-audit/rr001_e0a_20261118/pinned_env/harness/results/a1_pinned.json",
+    "sha256": "8d02e1ad54328b01a48ad7a482c4143a5c9ce3e27b2a001f6d99358f1ebd007c",
+    "size_bytes": 26916
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 5
+    },
+    {
+     "replaced": "controlled-workspace path prefix",
+     "with": "<controlled-workspace>",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "path": "e0a/a7_pinned.json",
+   "sha256": "05835c15873466b26558b7f01cba858d0a8ab6a1e782801f911a585307461b87",
+   "size_bytes": 3874,
+   "private_original": {
+    "path": "q1-audit/rr001_e0a_20261118/pinned_env/harness/results/a7_pinned.json",
+    "sha256": "f31bf51b70e68882b500cce46096ef75dd7e01e72e1b26144d0923e1d39e0a86",
+    "size_bytes": 3886
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 5
+    },
+    {
+     "replaced": "controlled-workspace path prefix",
+     "with": "<controlled-workspace>",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "path": "e0a/a8_pinned.json",
+   "sha256": "fa82d68847f32aa366cd08907a7c2a4bb68bc208be3995370bd1d8b1329e3054",
+   "size_bytes": 8775,
+   "private_original": {
+    "path": "q1-audit/rr001_e0a_20261118/pinned_env/harness/results/a8_pinned.json",
+    "sha256": "002111d4542f893b80948c7442fa4d0e1b64c03ce0c8d42be338fc3c8f2f5a38",
+    "size_bytes": 8799
+   },
+   "replacements": [
+    {
+     "replaced": "Windows user-profile path prefix",
+     "with": "<user-home>",
+     "count": 9
+    },
+    {
+     "replaced": "controlled-workspace path prefix",
+     "with": "<controlled-workspace>",
+     "count": 3
+    }
+   ]
+  }
+ ],
+ "private_hash_only_refs": [],
+ "scientific_compute_on_fresh_seeds": false
+}

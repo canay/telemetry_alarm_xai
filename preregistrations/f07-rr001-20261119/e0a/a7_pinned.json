@@ -1,0 +1,139 @@
+{
+ "test": "a7",
+ "tag": "pinned",
+ "started_at": "2026-11-18T17:58:37.008+03:00",
+ "python": "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+ "harness": "code/rr001/e0a_harness.py",
+ "harness_sha256": "bc63ff2396f80946fef1bd6c1c0ecdbcd35988968bcfe0ab80004ad1ed7e425d",
+ "steps": [
+  {
+   "label": "init",
+   "command": [
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "utf8",
+    "<controlled-workspace>\\CALISMALAR\\60_GONDERILDI\\SCI-f07-telemetry_alarm_xai\\code\\rr001\\rr001_supervisor.py",
+    "init",
+    "--root",
+    "C:\\F07_RR001_E0A\\a7_noext_pinned",
+    "--seeds",
+    "0-4",
+    "--allow-seeds",
+    "0-4",
+    "--python",
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "--project",
+    "<controlled-workspace>\\CALISMALAR\\60_GONDERILDI\\SCI-f07-telemetry_alarm_xai",
+    "--watchdog-seconds",
+    "7200",
+    "--cpu-ceiling-seconds",
+    "7200",
+    "--disk-ceiling-bytes",
+    "2000000000",
+    "--no-extension"
+   ],
+   "rc": 0,
+   "seconds": 5.188,
+   "started_at": "2026-11-18T17:58:37.010+03:00",
+   "log": "logs/a7_pinned/00_init.log",
+   "log_sha256": "63e77faa1fde33e30eac5d72aa7050d5edf29ee55854722fdfca6860b19b127d"
+  },
+  {
+   "label": "run",
+   "command": [
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\F07_RR001_E0A\\a7_noext_pinned\\src\\rr001_supervisor.py",
+    "run",
+    "--root",
+    "C:\\F07_RR001_E0A\\a7_noext_pinned",
+    "--allow-seeds",
+    "0-4"
+   ],
+   "rc": 0,
+   "seconds": 186.562,
+   "started_at": "2026-11-18T17:58:42.198+03:00",
+   "log": "logs/a7_pinned/01_run.log",
+   "log_sha256": "025f8347b8fdf44f4597c41a5befd93d7055b446b693a97c6d01c7d4fcacec69"
+  },
+  {
+   "label": "rr001_analysis_design_on_a1",
+   "command": [
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\src\\rr001_analysis.py",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned",
+    "--mode",
+    "design",
+    "--seeds",
+    "0-4",
+    "--allow-seeds",
+    "0-4",
+    "--procedure",
+    "percentile_1_240",
+    "--data-dir",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\data",
+    "--ckpt-dir",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\ckpt",
+    "--published-dir",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\ckpt",
+    "--out",
+    "C:\\F07_RR001_E0A\\evidence_pinned\\results\\a7_design_on_a1"
+   ],
+   "rc": 0,
+   "seconds": 9.579,
+   "started_at": "2026-11-18T18:01:48.957+03:00",
+   "log": "logs/a7_pinned/02_rr001_analysis_design_on_a1.log",
+   "log_sha256": "04ff0372517d738e9eceac30ce35074a4bd3af33124646f2452f9a61e80db813"
+  }
+ ],
+ "checks": [
+  {
+   "name": "run without the extension COMPLETED/0",
+   "passed": true,
+   "detail": "rc 0"
+  },
+  {
+   "name": "primary arrays (and files) with the extension identical to a run without it: data, feature units, model npz byte-identical; model JSON identical except runtime",
+   "passed": true,
+   "detail": {
+    "files": 70,
+    "differences": []
+   }
+  },
+  {
+   "name": "extension files present for all 30 A1 units and valid under the supervisor's validation",
+   "passed": true,
+   "detail": "30/30"
+  },
+  {
+   "name": "rr001_analysis (format validation of section 12.3) accepts the extension files and runs the native and occlusion first-alert contrasts",
+   "passed": true,
+   "detail": {
+    "rc": 0,
+    "verdict": "EXPLORATORY_DESIGN_RUN",
+    "present": true
+   }
+  }
+ ],
+ "kept_roots": [
+  {
+   "root": "C:\\F07_RR001_E0A\\a7_noext_pinned",
+   "evidence_copy": "roots/a7_noext_pinned",
+   "files": 50,
+   "not_copied": []
+  }
+ ],
+ "verdict": "PASS",
+ "ended_at": "2026-11-18T18:01:58.659+03:00",
+ "root": "C:\\F07_RR001_E0A\\a7_noext_pinned",
+ "reference": "C:\\F07_RR001_E0A\\a1_reference_pinned"
+}

@@ -1,0 +1,292 @@
+{
+ "test": "a8",
+ "tag": "pinned",
+ "started_at": "2026-11-18T17:57:54.297+03:00",
+ "python": "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+ "harness": "code/rr001/e0a_harness.py",
+ "harness_sha256": "bc63ff2396f80946fef1bd6c1c0ecdbcd35988968bcfe0ab80004ad1ed7e425d",
+ "steps": [
+  {
+   "label": "positive_control_scratch",
+   "command": [
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\src\\rr001_analysis.py",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned",
+    "--mode",
+    "positive-control",
+    "--seeds",
+    "0-4",
+    "--allow-seeds",
+    "0-4",
+    "--data-dir",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\data",
+    "--ckpt-dir",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\ckpt",
+    "--published-dir",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\ckpt",
+    "--out",
+    "C:\\F07_RR001_E0A\\evidence_pinned\\results\\a8\\pc_scratch"
+   ],
+   "rc": 0,
+   "seconds": 1.735,
+   "started_at": "2026-11-18T17:57:54.297+03:00",
+   "log": "logs/a8_pinned/00_positive_control_scratch.log",
+   "log_sha256": "87eaae8e97922a31703c7ee22f5cc115503e8047da6c0d5875b6b48dba72ea5c"
+  },
+  {
+   "label": "positive_control_scratch_vs_results_raw",
+   "command": [
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\src\\rr001_analysis.py",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned",
+    "--mode",
+    "positive-control",
+    "--seeds",
+    "0-4",
+    "--allow-seeds",
+    "0-4",
+    "--data-dir",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\data",
+    "--ckpt-dir",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\ckpt",
+    "--published-dir",
+    "<controlled-workspace>\\CALISMALAR\\60_GONDERILDI\\SCI-f07-telemetry_alarm_xai\\results\\raw",
+    "--out",
+    "C:\\F07_RR001_E0A\\evidence_pinned\\results\\a8\\pc_scratch_vs_raw"
+   ],
+   "rc": 0,
+   "seconds": 1.875,
+   "started_at": "2026-11-18T17:57:56.031+03:00",
+   "log": "logs/a8_pinned/01_positive_control_scratch_vs_results_raw.log",
+   "log_sha256": "70056f605096f4821e46232cdafee39a1d35e485498362e875e6e6b0600e583a"
+  },
+  {
+   "label": "positive_control_project_control",
+   "command": [
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\src\\rr001_analysis.py",
+    "<controlled-workspace>\\CALISMALAR\\60_GONDERILDI\\SCI-f07-telemetry_alarm_xai",
+    "--mode",
+    "positive-control",
+    "--seeds",
+    "0-4",
+    "--allow-seeds",
+    "0-4",
+    "--out",
+    "C:\\F07_RR001_E0A\\evidence_pinned\\results\\a8\\pc_project"
+   ],
+   "rc": 0,
+   "seconds": 1.671,
+   "started_at": "2026-11-18T17:57:57.909+03:00",
+   "log": "logs/a8_pinned/02_positive_control_project_control.log",
+   "log_sha256": "5956ef23f506546aec3d071527a8fb40cc4f8a729f965e4a62de0d55663c2ffc"
+  },
+  {
+   "label": "design_scratch",
+   "command": [
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\src\\rr001_analysis.py",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned",
+    "--mode",
+    "design",
+    "--seeds",
+    "0-4",
+    "--allow-seeds",
+    "0-4",
+    "--procedure",
+    "percentile_1_240",
+    "--data-dir",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\data",
+    "--ckpt-dir",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\ckpt",
+    "--published-dir",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\ckpt",
+    "--out",
+    "C:\\F07_RR001_E0A\\evidence_pinned\\results\\a8\\design_scratch"
+   ],
+   "rc": 0,
+   "seconds": 8.61,
+   "started_at": "2026-11-18T17:57:59.580+03:00",
+   "log": "logs/a8_pinned/03_design_scratch.log",
+   "log_sha256": "92e2e4d758d9f34a081ba9bd5fbf89586adf90540c27ab327c9e42484c5c8c0e"
+  },
+  {
+   "label": "selftest_on_scratch_view",
+   "command": [
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\src\\rr001_analysis.py",
+    "C:\\F07_RR001_E0A\\a8_view_pinned",
+    "--mode",
+    "selftest",
+    "--seeds",
+    "0-4",
+    "--allow-seeds",
+    "0-4",
+    "--scratch-root",
+    "C:\\F07_RR001_E0A\\a8_selftest_scratch_pinned"
+   ],
+   "rc": 0,
+   "seconds": 42.015,
+   "started_at": "2026-11-18T17:58:08.290+03:00",
+   "log": "logs/a8_pinned/04_selftest_on_scratch_view.log",
+   "log_sha256": "66f49714e6c6a37bc466a708304c55e191a93749b35c66475cefbe6441a5d0fa"
+  },
+  {
+   "label": "selftest_on_project",
+   "command": [
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\src\\rr001_analysis.py",
+    "<controlled-workspace>\\CALISMALAR\\60_GONDERILDI\\SCI-f07-telemetry_alarm_xai",
+    "--mode",
+    "selftest",
+    "--seeds",
+    "0-4",
+    "--allow-seeds",
+    "0-4",
+    "--scratch-root",
+    "C:\\F07_RR001_E0A\\a8_selftest_scratch_pinned"
+   ],
+   "rc": 0,
+   "seconds": 48.813,
+   "started_at": "2026-11-18T17:58:50.304+03:00",
+   "log": "logs/a8_pinned/05_selftest_on_project.log",
+   "log_sha256": "b351b6a0cafadf8ea314bbd3098c05631c7d281dd6ff1945adccb59f27d85d61"
+  },
+  {
+   "label": "confirmatory_refusal",
+   "command": [
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\src\\rr001_analysis.py",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned",
+    "--mode",
+    "confirmatory",
+    "--seeds",
+    "22000-22599",
+    "--allow-seeds",
+    "22000-22599"
+   ],
+   "rc": 1,
+   "seconds": 0.469,
+   "started_at": "2026-11-18T17:59:39.121+03:00",
+   "log": "logs/a8_pinned/06_confirmatory_refusal.log",
+   "log_sha256": "a933c95c60fdad73330b69f1a1c31fa4797ec60aff8f308dbb7232ee57946751"
+  },
+  {
+   "label": "confirmatory_refusal_used_seeds",
+   "command": [
+    "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned\\src\\rr001_analysis.py",
+    "C:\\F07_RR001_E0A\\a1_reference_pinned",
+    "--mode",
+    "confirmatory",
+    "--seeds",
+    "0-4",
+    "--allow-seeds",
+    "0-4"
+   ],
+   "rc": 1,
+   "seconds": 0.234,
+   "started_at": "2026-11-18T17:59:39.593+03:00",
+   "log": "logs/a8_pinned/07_confirmatory_refusal_used_seeds.log",
+   "log_sha256": "3bf693cc3ee2f3921009976156343f8aba349433e0800d5f293fb12a3488288a"
+  }
+ ],
+ "checks": [
+  {
+   "name": "positive-control mode on the scratch outputs (published-dir = scratch ckpt)",
+   "passed": true,
+   "detail": "rc 0; 22 PASS / 0 FAIL (22/22 expected only when the scratch units equal the published ones)"
+  },
+  {
+   "name": "positive-control: scratch checkpoints against the published results/raw JSON (information)",
+   "passed": true,
+   "detail": {
+    "rc": 0,
+    "passed": 22,
+    "failed": 0
+   }
+  },
+  {
+   "name": "control: positive-control from the flat src/ copy on the project's own checkpoints is 22/22",
+   "passed": true,
+   "detail": "rc 0; 22 PASS"
+  },
+  {
+   "name": "design mode runs on the scratch outputs (EXPLORATORY_DESIGN_RUN)",
+   "passed": true,
+   "detail": "verdict: EXPLORATORY_DESIGN_RUN\nH1       coupling  native_minus_feature     est=+0.0618 LB[percentile_1_240]=-inf threshold=3/100 -> EXPLORATORY_NOT_SUPPORTED (NONE; 95% [+0.0175, +0.1213]; sens jackk"
+  },
+  {
+   "name": "selftest from the flat src/ copy on a project-shaped view of the scratch outputs (--scratch-root under the E0a scratch root)",
+   "passed": true,
+   "detail": "SELFTEST PASSED (29/29)"
+  },
+  {
+   "name": "selftest from the flat src/ copy on the project's stored seeds 0-4 (read-only)",
+   "passed": true,
+   "detail": "SELFTEST PASSED (29/29)"
+  },
+  {
+   "name": "selftest scratch copies were removed (only under the E0a scratch root)",
+   "passed": true,
+   "detail": []
+  },
+  {
+   "name": "confirmatory mode refuses while FRESH_BLOCK is unset (argument-level refusal; nothing read or written)",
+   "passed": true,
+   "detail": "REFUSED: FRESH_BLOCK is unset; it is fixed only in the locked FINAL copy of this file"
+  },
+  {
+   "name": "confirmatory mode also refuses the used seeds 0-4",
+   "passed": true,
+   "detail": "REFUSED: confirmatory mode never runs on an already used seed: [0, 1, 2, 3, 4]"
+  }
+ ],
+ "verdict": "PASS",
+ "ended_at": "2026-11-18T17:59:39.832+03:00",
+ "reference": "C:\\F07_RR001_E0A\\a1_reference_pinned",
+ "a1_verdict": "PASS",
+ "positive_control_scratch": {
+  "rc": 0,
+  "passed": 22,
+  "failed": 0
+ },
+ "positive_control_scratch_vs_raw": {
+  "rc": 0,
+  "passed": 22,
+  "failed": 0
+ },
+ "view": "C:\\F07_RR001_E0A\\a8_view_pinned"
+}

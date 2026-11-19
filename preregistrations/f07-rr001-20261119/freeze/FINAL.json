@@ -1,0 +1,63 @@
+{
+ "schema": "f07-rr001-lineage-final-1",
+ "at": "2026-11-19T23:28:36+03:00",
+ "tool": "Claude Code (Windows) lead",
+ "model": "claude-opus-5-5 (max)",
+ "host": "author-workstation",
+ "operation_id": "f07-rr001-lock-chain-20261119",
+ "change_id": "MCC-F07-FAULT-TYPE-CONDITIONAL-20261117",
+ "freeze_id": "F07-RR001-FAULT-TYPE-CONDITIONAL",
+ "status": "FINAL_PROSPECTIVELY_FROZEN_LOCK_RECORD_NEXT_PREREGISTRATION_AUTHOR_GATED",
+ "binds_candidate_sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884",
+ "binds_decision_sha256": "807929b3d4b3e821e8a367ab162d50e7de6b8764b361a01c86f702fd5bc68e3b",
+ "protocol": {
+  "path": "MD/02_design/rr001/final_candidate/F07_RR001_PROTOCOL_FINAL_CANDIDATE_20261118.md",
+  "sha256": "3c2ea505d2e6195c683fe1cb41d2c053c6414cfb753e9124c5ae9089bf3c99cb",
+  "size_bytes": 116784
+ },
+ "analysis_code": {
+  "path": "code/rr001/final_candidate/rr001_analysis.py",
+  "sha256": "9e34d012801cae6ea46b2b8276527accab1daadb79a95a8c48d7ba81b50ed9bb",
+  "size_bytes": 88991
+ },
+ "frozen_inputs_rehash": {
+  "path": "MD/03_experiments/RR001_FREEZE_20261119/FROZEN_INPUTS_REHASH.json",
+  "sha256": "ed882683df32b5aca37d304252aa093c5562e75db70ab7c44fe57ea61d0a8758",
+  "size_bytes": 6106,
+  "rows_total": 17,
+  "rows_equal": 17
+ },
+ "protocol_argument_preflight": {
+  "result": "PREFLIGHT PASSED (53/53); mutation control flagged the planted mismatch",
+  "script": {
+   "path": "q1-audit/rr001_final_20261118/checks/protocol_argument_preflight.py",
+   "sha256": "bfbeb0741e297e10499f0ae5ad3bf343c3a652e9a3efbacf6d8786bf0dfafb08",
+   "size_bytes": 18766
+  },
+  "outputs": [
+   {
+    "path": "MD/03_experiments/RR001_FREEZE_20261119/protocol_argument_preflight/protocol_argument_preflight.json",
+    "sha256": "a83978180405835ce0ff330022e37551d015f3a192a1ab0368a5b277e0384e5f",
+    "size_bytes": 14655
+   },
+   {
+    "path": "MD/03_experiments/RR001_FREEZE_20261119/protocol_argument_preflight/protocol_argument_preflight.md",
+    "sha256": "e49d37ff2e69a6bca67905f7c2a5a5987d0a8039771666c5703733eea63168f9",
+    "size_bytes": 4869
+   },
+   {
+    "path": "MD/03_experiments/RR001_FREEZE_20261119/protocol_argument_preflight/protocol_argument_preflight.log",
+    "sha256": "0f8de115dac251edc20bc85f79ef7675ecc01c55ccb85b3e45ba9bee921b35b8",
+    "size_bytes": 5846
+   }
+  ]
+ },
+ "lock_plan": "methodology_protocol_lock.py record <project> --change-id MCC-F07-FAULT-TYPE-CONDITIONAL-20261117 --protocol <FINAL> --candidate MD/03_experiments/RR001_FREEZE_20261119/CANDIDATE.json; then verify with the pinned interpreter <user-home>/.cache/akis-f07-rr001/venv/Scripts/python.exe (no flags), rc 0 expected",
+ "next_gates": [
+  "public preregistration: FINAL section 17 item 8, author-gated",
+  "E2 in the pinned environment (FINAL section 12.8)",
+  "QUALITY_LEDGER F07-RR001-RUN-PREREQUISITES closed before E3"
+ ],
+ "scientific_execution_started": false,
+ "fresh_seeds_touched": false
+}

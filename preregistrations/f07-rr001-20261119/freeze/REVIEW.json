@@ -1,0 +1,55 @@
+{
+ "schema": "f07-rr001-lineage-review-1",
+ "at": "2026-11-19T23:28:05+03:00",
+ "tool": "Claude Code (Windows) lead",
+ "model": "claude-opus-5-5 (max)",
+ "host": "author-workstation",
+ "operation_id": "f07-rr001-lock-chain-20261119",
+ "change_id": "MCC-F07-FAULT-TYPE-CONDITIONAL-20261117",
+ "freeze_id": "F07-RR001-FAULT-TYPE-CONDITIONAL",
+ "review_id": "f07-rr001-lock-chain-20261119-candidate-review1",
+ "reviewer": "Codex",
+ "reviewer_model": "gpt-6-astra",
+ "reviewer_effort": "xhigh",
+ "surface": "codex_round_guard.py launch; read-only sandbox; ephemeral; the reviewer wrote no file",
+ "record_written_by": "the lead, from the reviewer's report and the guard records (this file is not the report)",
+ "binds_candidate_sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884",
+ "candidate": {
+  "path": "MD/03_experiments/RR001_FREEZE_20261119/CANDIDATE.json",
+  "sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884",
+  "size_bytes": 10332
+ },
+ "prompt": {
+  "path": "q1-audit/rr001_freeze_20261119/codex_review/CANDIDATE_REVIEW_PROMPT.md",
+  "sha256": "eee2634afe73e1b2e3a1fc792851445cebb3ff9a2323f0c8e125e1b60afdbf1a",
+  "size_bytes": 7188
+ },
+ "report": {
+  "path": "q1-audit/rr001_freeze_20261119/codex_review/f07-rr001-lock-chain-20261119-candidate-review1/codex_last_message.txt",
+  "sha256": "380d9552a2aae2382b13a590cd9d52a9204b256dc11695b2fc1ad62577907079",
+  "size_bytes": 11902,
+  "words": 1161
+ },
+ "terminal_status": {
+  "path": "q1-audit/rr001_freeze_20261119/codex_review/f07-rr001-lock-chain-20261119-candidate-review1/terminal_status.json",
+  "sha256": "615fa54b1cd5a1a24f6313b350c887d82713254eb95f1b3d498ebbac29939dae",
+  "size_bytes": 2527
+ },
+ "terminal_summary": {
+  "status": "completed",
+  "exit_code": 0,
+  "started_at": "2026-11-19T20:21:45.132007Z"
+ },
+ "guard_verify_output": {
+  "command": "<user-home>\\anaconda3\\python.exe <controlled-workspace>/AkademikAkisMerkezi/Akis1_AnaPipeline/tools/codex_round_guard.py verify-output --stdout-jsonl <controlled-workspace>/CALISMALAR/60_GONDERILDI/SCI-f07-telemetry_alarm_xai\\q1-audit\\rr001_freeze_20261119\\codex_review\\f07-rr001-lock-chain-20261119-candidate-review1/codex_stdout.jsonl --last-message <controlled-workspace>/CALISMALAR/60_GONDERILDI/SCI-f07-telemetry_alarm_xai\\q1-audit\\rr001_freeze_20261119\\codex_review\\f07-rr001-lock-chain-20261119-candidate-review1/codex_last_message.txt --terminal-json <controlled-workspace>/CALISMALAR/60_GONDERILDI/SCI-f07-telemetry_alarm_xai\\q1-audit\\rr001_freeze_20261119\\codex_review\\f07-rr001-lock-chain-20261119-candidate-review1/terminal_status.json --stderr-log <controlled-workspace>/CALISMALAR/60_GONDERILDI/SCI-f07-telemetry_alarm_xai\\q1-audit\\rr001_freeze_20261119\\codex_review\\f07-rr001-lock-chain-20261119-candidate-review1/codex_stderr.log --require-result-marker F07_RR001_CANDIDATE_REVIEW_COMPLETE --max-result-words 3000 --max-result-bytes 30000",
+  "rc": 0,
+  "stdout": "{\"status\": \"PASS\", \"errors\": [], \"warnings\": []}",
+  "stderr": ""
+ },
+ "verdict": "APPROVE_FOR_FREEZE",
+ "findings_table_rows_verbatim": [
+  "| CR-01 | P3 | FINAL:1031; contract `lineage` | Completed lineage and actual full prelaunch PASS are not verified by this candidate review. | Lead binds this review to the measured candidate, completes decision/final and schema-3 contract, and obtains the required prelaunch PASS before the lock record. | no | before_lock_record |",
+  "| CR-02 | P2 | `G04_FINAL_DISPOSITION.md:275`; candidate `out_of_scope_reference` | Completion of the already-required separate relational-comparator record is not verified; the candidate’s statement cannot substitute for that record. | Lead verifies the C2-02 rationale, separate change ID and disjoint fresh synthetic seed-block record. | no | before_lock_record |"
+ ],
+ "earlier_reviews_of_the_protocol_bytes": "G04 (claude-fable-5-2, CONDITIONAL) and Codex consults 1-2; see the candidate's prior_reviews_of_the_protocol_bytes"
+}

@@ -1,0 +1,152 @@
+{
+ "at": "2026-11-19T23:28:36+03:00",
+ "tool": "Claude Code (Windows) lead",
+ "model": "claude-opus-5-5 (max)",
+ "operation_id": "f07-rr001-lock-chain-20261119",
+ "schema_version": 3,
+ "freeze_id": "F07-RR001-FAULT-TYPE-CONDITIONAL",
+ "run_id": "<launch date YYYY-MM-DD>_claude_authorws_f07_rr001",
+ "run_id_note": "the launch-date token is fixed at the E3 launch (FINAL section 12.7: '<run_id> is the only free token'); the closure contract carries the concrete value",
+ "status": "PROSPECTIVE_FROZEN_LOCK_RECORD_NEXT_PREREGISTRATION_AUTHOR_GATED",
+ "change_id": "MCC-F07-FAULT-TYPE-CONDITIONAL-20261117",
+ "protocol_markdown": {
+  "path": "MD/02_design/rr001/final_candidate/F07_RR001_PROTOCOL_FINAL_CANDIDATE_20261118.md",
+  "sha256": "3c2ea505d2e6195c683fe1cb41d2c053c6414cfb753e9124c5ae9089bf3c99cb",
+  "size_bytes": 116784,
+  "status": "FINAL protocol, locked as written by the author's decision D40; the methodology_protocol_lock.py record follows this contract's prelaunch PASS (FINAL section 17 item 7)"
+ },
+ "completed_from": {
+  "draft": {
+   "path": "MD/02_design/rr001/final_candidate/EXPERIMENT_FREEZE_CONTRACT.draft.json",
+   "sha256": "6c30f5b9392fa04a30d2fa8cd86661e2130e5a1dffcb68d5080c30a1f0d6b7cb",
+   "size_bytes": 6449
+  },
+  "candidate": {
+   "path": "MD/03_experiments/RR001_FREEZE_20261119/CANDIDATE.json",
+   "sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884",
+   "size_bytes": 10332
+  },
+  "rule": "judgment blocks taken from the reviewed candidate; lineage filled from the files on disk"
+ },
+ "lineage": {
+  "candidate": {
+   "path": "MD/03_experiments/RR001_FREEZE_20261119/CANDIDATE.json",
+   "sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884",
+   "size_bytes": 10332
+  },
+  "review": {
+   "path": "MD/03_experiments/RR001_FREEZE_20261119/REVIEW.json",
+   "sha256": "d4f106b0a1dbb76afcacb564505cdf9d9f331af8a3e120114219bcbff460471e",
+   "size_bytes": 3953,
+   "binds_candidate_sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884"
+  },
+  "decision": {
+   "path": "MD/03_experiments/RR001_FREEZE_20261119/DECISION.json",
+   "sha256": "807929b3d4b3e821e8a367ab162d50e7de6b8764b361a01c86f702fd5bc68e3b",
+   "size_bytes": 3732,
+   "binds_review_sha256": "d4f106b0a1dbb76afcacb564505cdf9d9f331af8a3e120114219bcbff460471e"
+  },
+  "final": {
+   "path": "MD/03_experiments/RR001_FREEZE_20261119/FINAL.json",
+   "sha256": "4580393379559b25d83c144c82f21e2054941004557453a7f6faf38e27042615",
+   "size_bytes": 2908,
+   "binds_candidate_sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884",
+   "binds_decision_sha256": "807929b3d4b3e821e8a367ab162d50e7de6b8764b361a01c86f702fd5bc68e3b"
+  }
+ },
+ "design_contract": {
+  "required_metrics": [
+   "per_event_auroc_native_peak_window",
+   "per_event_auroc_occlusion_peak_window",
+   "per_event_auroc_feature_peak_window",
+   "per_event_auroc_raw_peak_window",
+   "per_event_auroc_native_first_alert_window",
+   "per_event_auroc_occlusion_first_alert_window",
+   "per_event_auroc_feature_first_alert_window",
+   "per_event_auroc_raw_first_alert_window",
+   "H1_coupling_native_minus_feature_decision_and_bounds",
+   "H2_stuck_native_minus_feature_decision_and_bounds",
+   "H3_bias_feature_minus_native_decision_and_bounds",
+   "H4_drift_feature_minus_native_decision_and_bounds",
+   "H5_dropout_feature_minus_native_decision_and_bounds",
+   "H6_runaway_feature_minus_native_decision_and_bounds",
+   "S_OCC1_to_S_OCC6_occlusion_decisions_and_bounds",
+   "NC1_permuted_native_auroc_interval",
+   "NC2_permuted_native_minus_permuted_feature_interval",
+   "NC3_permuted_native_superiority_coupling_and_stuck",
+   "coverage_detected_events_and_seeds_per_type_and_primary_detector",
+   "resamples_undefined_per_contrast",
+   "detector_balanced_mean_auroc_per_mass_per_type_with_two_sided_95_intervals",
+   "raw_minus_native_and_raw_minus_feature_per_type_with_two_sided_95_intervals",
+   "event_weighted_pooled_feature_minus_native_per_type",
+   "share_of_events_explanation_better_and_share_of_exact_ties_per_type",
+   "detector_specific_family_30_contrasts_decisions_and_bounds",
+   "reverse_descriptive_labels_per_contrast",
+   "first_alert_six_contrasts_native_and_occlusion_decisions_and_bounds",
+   "seed_jackknife_t_sensitivity_bound_per_contrast",
+   "dtree_descriptive_sensitivity_per_type",
+   "two_sided_95_percentile_interval_ranks_600_23401_per_contrast"
+  ],
+  "required_baselines": [
+   "native",
+   "occlusion",
+   "feature",
+   "raw",
+   "chance_level_0_5"
+  ],
+  "evaluator_semantics": {
+   "applicability": "not_applicable",
+   "not_applicable_reason": "Channel-ranking evaluation of fixed detector outputs on fresh seeds of the unchanged core generator: no intervention, policy, failure-aversion mechanism or averted-failure credit is modelled, and the comparison cannot alter the data, the detections or the injected events (FINAL sections 1, 7, 8)."
+  }
+ },
+ "calibration_boundary": {
+  "calibration_scope": "normal_only",
+  "calibration_note": "detector thresholds are the 0.99 quantile of the ensemble-mean nominal validation scores (FINAL section 6); no labelled calibration",
+  "protected_confirmatory_labels_opened": false
+ },
+ "confirmatory_binding": {
+  "source_artifact_id": "prospective_candidate",
+  "source_artifact_sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884",
+  "threshold_id": "RR001_H1_H6_fault_type_conditional_native_vs_feature_channel_auroc",
+  "threshold_value": "{\"delta_S\": \"3/100\", \"delta_NI\": \"3/100\", \"superiority\": \"H1-H2: decision bound of native minus feature > +3/100\", \"noninferiority\": \"H3-H6: decision bound of feature minus native > -3/100\", \"decision\": \"strict > on exact rationals\", \"procedure\": \"percentile_1_240\", \"family\": \"H1-H6, Bonferroni over six one-sided tests\", \"alpha_family\": \"1/20\", \"level_per_hypothesis\": \"1/240\", \"rank\": 100, \"detector_family_level\": \"1/1200\", \"detector_family_rank\": 20, \"bootstrap\": \"whole-seed\", \"bootstrap_resamples\": 24000, \"bootstrap_entropy\": [20261117, 101], \"negative_control_entropy\": [20261117, 202], \"two_sided_interval_ranks\": [600, 23401], \"grid\": 440, \"coverage\": {\"fixed_family\": [\"lr\", \"iforest\", \"hgb\", \"pca\", \"ae\"], \"min_detected_events\": 30, \"min_seeds_with_events\": 10, \"failure\": \"INCONCLUSIVE_COVERAGE\"}, \"max_excluded_seed_fraction\": \"1/20\", \"nc1_band\": [\"45/100\", \"55/100\"], \"nc2_band\": [\"-5/100\", \"5/100\"], \"fresh_block\": [22000, 22599], \"S\": 600}",
+  "level_note": "alpha_family 1/20 is the Bonferroni base parameter: 1/20 over the six one-sided H1-H6 tests gives 1/120 per test, and over the 30 detector-specific tests 1/600. percentile_1_240 divides every family's per-test level by two (the divisor two; code: level = ALPHA_FAMILY / (number of hypotheses x 2)): 1/240 per H1-H6 test (rank 100 of 24,000) and 1/1200 per detector-specific test (rank 20). The nominal Bonferroni sum over H1-H6 is therefore 6 x 1/240 = 1/40, not 1/20. The value 0.05 is the simulation acceptance target of the calibration (FINAL section 9.7): the upper 95% Clopper-Pearson Monte Carlo bound of the family-wise boundary rejection under the global boundary null must not exceed 0.05 under the main model J at the chosen S. The simulated per-hypothesis rejection rates of percentile_1_240 are not exactly 1/240 (largest 0.0083), so the calibrated quantity is the family-wise error of the six-hypothesis family, not a per-test level. The calibration concerns the specified simulation models and the global boundary null and is not distribution-free; the secondary families (S-OCC1-6, detector-specific, first-alert) are not separately calibrated and do not share one 5% guarantee with H1-H6 (G4F-11).",
+  "locked_final_sha256": "4580393379559b25d83c144c82f21e2054941004557453a7f6faf38e27042615",
+  "reuse_policy": "forbidden",
+  "reused_artifacts": []
+ },
+ "post_gate_continuation": {
+  "confirmatory_on_primary_fail": "forbidden",
+  "primary_verdict_immutable": true,
+  "exploratory_result_may_upgrade_primary_verdict": false,
+  "exploratory_result_may_raise_claim_level": false,
+  "hard_stops": [
+   "ethics",
+   "license",
+   "leakage",
+   "invalid_data",
+   "resource_ceiling",
+   "hash_drift"
+  ],
+  "exploratory_non_rescue": {
+   "authorization": "none"
+  },
+  "no_rescue_rules": "FINAL section 13: no re-stratification, no detector subsetting, no alternative windows or masses, no margin or procedure change, no added seeds, no control-driven rerun",
+  "prospective_contract_sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884"
+ },
+ "timebase_binding": {
+  "design_timebase": "core_generator_sampling_30s_window20_stride5"
+ },
+ "terminal_provenance": {
+  "expected_status": "verified",
+  "status_artifact_id": "",
+  "registry_path": "experiments/EXPERIMENT_REGISTRY.csv"
+ },
+ "postrun_obligations_pending": [
+  "run_manifest",
+  "artifact_inventory_and_cardinality",
+  "produced_metrics_and_baselines",
+  "timebase_equivalence_evidence",
+  "terminal_status_and_registry"
+ ],
+ "scientific_execution_started": false
+}

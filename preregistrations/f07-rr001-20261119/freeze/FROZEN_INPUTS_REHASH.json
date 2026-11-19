@@ -1,0 +1,151 @@
+{
+ "at": "2026-11-19T23:22:09+03:00",
+ "tool": "Claude Code (Windows) lead",
+ "model": "claude-opus-5-5 (max)",
+ "operation_id": "f07-rr001-lock-chain-20261119",
+ "final_protocol": {
+  "path": "MD/02_design/rr001/final_candidate/F07_RR001_PROTOCOL_FINAL_CANDIDATE_20261118.md",
+  "sha256": "3c2ea505d2e6195c683fe1cb41d2c053c6414cfb753e9124c5ae9089bf3c99cb",
+  "size_bytes": 116784
+ },
+ "rows": [
+  {
+   "path": "code/telemetry_generator.py",
+   "role": "V2 frozen input",
+   "expected_sha256": "544128bf98b67c1ddc8ddfe76dbcaa2ff2c3867a429ca82cc140e08f14106fd0",
+   "actual_sha256": "544128bf98b67c1ddc8ddfe76dbcaa2ff2c3867a429ca82cc140e08f14106fd0",
+   "size_bytes": 8174,
+   "equal": true
+  },
+  {
+   "path": "code/common.py",
+   "role": "V2 frozen input",
+   "expected_sha256": "9f327b6536b094b659983efaa5823d325dacf2ffaebbfe1f71d012fa75ceeb12",
+   "actual_sha256": "9f327b6536b094b659983efaa5823d325dacf2ffaebbfe1f71d012fa75ceeb12",
+   "size_bytes": 3565,
+   "equal": true
+  },
+  {
+   "path": "code/run_unit.py",
+   "role": "V2 frozen input",
+   "expected_sha256": "5849a82c25ca802b290a1cb276ea885589c1cfdb766fcc95709c4347df5a22b8",
+   "actual_sha256": "5849a82c25ca802b290a1cb276ea885589c1cfdb766fcc95709c4347df5a22b8",
+   "size_bytes": 8257,
+   "equal": true
+  },
+  {
+   "path": "code/models.py",
+   "role": "V2 frozen input",
+   "expected_sha256": "f4d6b23560ca511e9299fddf2dadaed79f9979d7f8c69e5e06318f9983a7d05a",
+   "actual_sha256": "f4d6b23560ca511e9299fddf2dadaed79f9979d7f8c69e5e06318f9983a7d05a",
+   "size_bytes": 4772,
+   "equal": true
+  },
+  {
+   "path": "code/driver.sh",
+   "role": "V2 frozen input",
+   "expected_sha256": "dbab515a16f2436a0a29d61f7e6787a1d0a9d3bc0100ba19116c45656a0ec622",
+   "actual_sha256": "dbab515a16f2436a0a29d61f7e6787a1d0a9d3bc0100ba19116c45656a0ec622",
+   "size_bytes": 1239,
+   "equal": true
+  },
+  {
+   "path": "github-telemetry_alarm_xai/code/make_table8_modelfree_salience.py",
+   "role": "V2 frozen input",
+   "expected_sha256": "96d2c2eb53eb581fe3eea061134da5349ab409cbd8db2f25a1028637bd198aff",
+   "actual_sha256": "96d2c2eb53eb581fe3eea061134da5349ab409cbd8db2f25a1028637bd198aff",
+   "size_bytes": 6118,
+   "equal": true
+  },
+  {
+   "path": "results/versions.txt",
+   "role": "V2 frozen input",
+   "expected_sha256": "5958c020e44c330006236c8d3f9b48193d2bac23e0cd3a5f6a9380de438bfdb9",
+   "actual_sha256": "5958c020e44c330006236c8d3f9b48193d2bac23e0cd3a5f6a9380de438bfdb9",
+   "size_bytes": 104,
+   "equal": true
+  },
+  {
+   "path": "code/rr001/rr001_analysis.py",
+   "role": "V2 analysis code: development copy only; never copied into a run's `src/` and never run in E2-E5 (section 12.7, OI-1)",
+   "expected_sha256": "186ab9900fcf84d3665a2f9817b95e75352ec0df09949277eca5018484c1b1b1",
+   "actual_sha256": "186ab9900fcf84d3665a2f9817b95e75352ec0df09949277eca5018484c1b1b1",
+   "size_bytes": 88768,
+   "equal": true
+  },
+  {
+   "path": "code/rr001/power_sim.py",
+   "role": "V2 design-time code",
+   "expected_sha256": "29664555c7f58a6e67cc7bcec4ba5ec4a7c7ee660c766ba94407ad384fd78af6",
+   "actual_sha256": "29664555c7f58a6e67cc7bcec4ba5ec4a7c7ee660c766ba94407ad384fd78af6",
+   "size_bytes": 29256,
+   "equal": true
+  },
+  {
+   "path": "code/rr001/calib_sim.py",
+   "role": "V2 design-time code",
+   "expected_sha256": "9ececf581642a3fa65b2196318f2d632fdb325b5bf83940bb5a68e55810a18c1",
+   "actual_sha256": "9ececf581642a3fa65b2196318f2d632fdb325b5bf83940bb5a68e55810a18c1",
+   "size_bytes": 19045,
+   "equal": true
+  },
+  {
+   "path": "code/rr001/rr001_supervisor.py",
+   "role": "E0a supervisor (written in E0a; the run's controller)",
+   "expected_sha256": "452fe90a4a502602961babba9843f94c14e4f87b112b8e939b4edd1e815fa46d",
+   "actual_sha256": "452fe90a4a502602961babba9843f94c14e4f87b112b8e939b4edd1e815fa46d",
+   "size_bytes": 105386,
+   "equal": true
+  },
+  {
+   "path": "code/rr001/run_unit_first.py",
+   "role": "E0a first-alert extension (AD-5)",
+   "expected_sha256": "3a5ebb0c222f6c743a0f668beb2fd35f14bd62994da75c799953d99498c51525",
+   "actual_sha256": "3a5ebb0c222f6c743a0f668beb2fd35f14bd62994da75c799953d99498c51525",
+   "size_bytes": 8558,
+   "equal": true
+  },
+  {
+   "path": "code/rr001/e0a_harness.py",
+   "role": "E0a acceptance-test harness (P0b at E2)",
+   "expected_sha256": "bc63ff2396f80946fef1bd6c1c0ecdbcd35988968bcfe0ab80004ad1ed7e425d",
+   "actual_sha256": "bc63ff2396f80946fef1bd6c1c0ecdbcd35988968bcfe0ab80004ad1ed7e425d",
+   "size_bytes": 78969,
+   "equal": true
+  },
+  {
+   "path": "code/rr001/final_candidate/rr001_analysis.py",
+   "role": "FINAL copy of the analysis code; the run uses it (diff: `q1-audit/rr001_final_20261118/final_code.diff`, SHA-256 d18f68415c4ec78f3f775c062c64e8cc4f8a92cad818074ba6bd7d5ae39ec74c)",
+   "expected_sha256": "9e34d012801cae6ea46b2b8276527accab1daadb79a95a8c48d7ba81b50ed9bb",
+   "actual_sha256": "9e34d012801cae6ea46b2b8276527accab1daadb79a95a8c48d7ba81b50ed9bb",
+   "size_bytes": 88991,
+   "equal": true
+  },
+  {
+   "path": "q1-audit/rr001_e0a_20261118/pinned_env/environment/pip_freeze.txt",
+   "role": "pinned environment, `pip freeze --all` record (D39)",
+   "expected_sha256": "cd0dc349e7a4985247ceb257273ad97b44e909e93aed95b2f7f64a04c77b64a3",
+   "actual_sha256": "cd0dc349e7a4985247ceb257273ad97b44e909e93aed95b2f7f64a04c77b64a3",
+   "size_bytes": 588,
+   "equal": true
+  },
+  {
+   "path": "q1-audit/rr001_e0a_20261118/pinned_env/environment/platform.json",
+   "role": "pinned environment, platform record (D39)",
+   "expected_sha256": "ddfbf74d2f06ae2fd089a211c2b13534c7f05512dbd1b3d9209b86ccd6b0498f",
+   "actual_sha256": "ddfbf74d2f06ae2fd089a211c2b13534c7f05512dbd1b3d9209b86ccd6b0498f",
+   "size_bytes": 694,
+   "equal": true
+  },
+  {
+   "path": "q1-audit/rr001_e0a_20261118/pinned_env/harness/results/measure_pinned.json",
+   "role": "pinned-environment measurement behind the ceilings of section 12.2",
+   "expected_sha256": "0d909da75d4556f8b8e7996495ef28d907a02c85d0527509b9e35c9da8996869",
+   "actual_sha256": "0d909da75d4556f8b8e7996495ef28d907a02c85d0527509b9e35c9da8996869",
+   "size_bytes": 11582,
+   "equal": true
+  }
+ ],
+ "rows_total": 17,
+ "rows_equal": 17
+}

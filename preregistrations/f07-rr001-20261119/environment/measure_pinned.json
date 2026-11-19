@@ -1,0 +1,549 @@
+{
+ "test": "measure",
+ "tag": "pinned",
+ "started_at": "2026-11-18T18:02:09.238+03:00",
+ "python": "<user-home>\\.cache\\akis-f07-rr001\\venv\\Scripts\\python.exe",
+ "harness": "code/rr001/e0a_harness.py",
+ "harness_sha256": "bc63ff2396f80946fef1bd6c1c0ecdbcd35988968bcfe0ab80004ad1ed7e425d",
+ "steps": [],
+ "checks": [],
+ "verdict": "PASS",
+ "ended_at": "2026-11-18T18:02:09.243+03:00",
+ "reference": "C:\\F07_RR001_E0A\\a1_reference_pinned",
+ "units": [
+  {
+   "unit_id": "gen:0",
+   "kind": "gen",
+   "seed": 0,
+   "model": null,
+   "wall_seconds": 1.015,
+   "cpu_seconds": 0.9688,
+   "output_bytes": 2931423,
+   "peak_memory_bytes": 73113600
+  },
+  {
+   "unit_id": "feat:0",
+   "kind": "feat",
+   "seed": 0,
+   "model": null,
+   "wall_seconds": 3.781,
+   "cpu_seconds": 3.375,
+   "output_bytes": 4923130,
+   "peak_memory_bytes": 165732352
+  },
+  {
+   "unit_id": "model:0:lr",
+   "kind": "model",
+   "seed": 0,
+   "model": "lr",
+   "wall_seconds": 2.531,
+   "cpu_seconds": 2.2969,
+   "output_bytes": 64879,
+   "peak_memory_bytes": 188485632
+  },
+  {
+   "unit_id": "model:0:dtree",
+   "kind": "model",
+   "seed": 0,
+   "model": "dtree",
+   "wall_seconds": 3.797,
+   "cpu_seconds": 3.5312,
+   "output_bytes": 8519,
+   "peak_memory_bytes": 238653440
+  },
+  {
+   "unit_id": "model:0:iforest",
+   "kind": "model",
+   "seed": 0,
+   "model": "iforest",
+   "wall_seconds": 10.562,
+   "cpu_seconds": 10.0938,
+   "output_bytes": 47256,
+   "peak_memory_bytes": 250937344
+  },
+  {
+   "unit_id": "model:0:hgb",
+   "kind": "model",
+   "seed": 0,
+   "model": "hgb",
+   "wall_seconds": 4.266,
+   "cpu_seconds": 3.9844,
+   "output_bytes": 71949,
+   "peak_memory_bytes": 241004544
+  },
+  {
+   "unit_id": "model:0:pca",
+   "kind": "model",
+   "seed": 0,
+   "model": "pca",
+   "wall_seconds": 1.781,
+   "cpu_seconds": 1.5312,
+   "output_bytes": 70784,
+   "peak_memory_bytes": 159559680
+  },
+  {
+   "unit_id": "model:0:ae",
+   "kind": "model",
+   "seed": 0,
+   "model": "ae",
+   "wall_seconds": 9.782,
+   "cpu_seconds": 9.1094,
+   "output_bytes": 70687,
+   "peak_memory_bytes": 399257600
+  },
+  {
+   "unit_id": "gen:1",
+   "kind": "gen",
+   "seed": 1,
+   "model": null,
+   "wall_seconds": 1.016,
+   "cpu_seconds": 0.7969,
+   "output_bytes": 2931475,
+   "peak_memory_bytes": 72847360
+  },
+  {
+   "unit_id": "feat:1",
+   "kind": "feat",
+   "seed": 1,
+   "model": null,
+   "wall_seconds": 3.031,
+   "cpu_seconds": 2.6562,
+   "output_bytes": 4924626,
+   "peak_memory_bytes": 166010880
+  },
+  {
+   "unit_id": "model:1:lr",
+   "kind": "model",
+   "seed": 1,
+   "model": "lr",
+   "wall_seconds": 2.515,
+   "cpu_seconds": 2.2969,
+   "output_bytes": 68471,
+   "peak_memory_bytes": 188837888
+  },
+  {
+   "unit_id": "model:1:dtree",
+   "kind": "model",
+   "seed": 1,
+   "model": "dtree",
+   "wall_seconds": 4.297,
+   "cpu_seconds": 3.9844,
+   "output_bytes": 9745,
+   "peak_memory_bytes": 238133248
+  },
+  {
+   "unit_id": "model:1:iforest",
+   "kind": "model",
+   "seed": 1,
+   "model": "iforest",
+   "wall_seconds": 9.047,
+   "cpu_seconds": 8.6562,
+   "output_bytes": 53831,
+   "peak_memory_bytes": 251453440
+  },
+  {
+   "unit_id": "model:1:hgb",
+   "kind": "model",
+   "seed": 1,
+   "model": "hgb",
+   "wall_seconds": 4.015,
+   "cpu_seconds": 3.9375,
+   "output_bytes": 83085,
+   "peak_memory_bytes": 241242112
+  },
+  {
+   "unit_id": "model:1:pca",
+   "kind": "model",
+   "seed": 1,
+   "model": "pca",
+   "wall_seconds": 1.781,
+   "cpu_seconds": 1.625,
+   "output_bytes": 79370,
+   "peak_memory_bytes": 159457280
+  },
+  {
+   "unit_id": "model:1:ae",
+   "kind": "model",
+   "seed": 1,
+   "model": "ae",
+   "wall_seconds": 7.531,
+   "cpu_seconds": 7.0938,
+   "output_bytes": 78349,
+   "peak_memory_bytes": 399372288
+  },
+  {
+   "unit_id": "gen:2",
+   "kind": "gen",
+   "seed": 2,
+   "model": null,
+   "wall_seconds": 1.266,
+   "cpu_seconds": 1.0469,
+   "output_bytes": 2931468,
+   "peak_memory_bytes": 73347072
+  },
+  {
+   "unit_id": "feat:2",
+   "kind": "feat",
+   "seed": 2,
+   "model": null,
+   "wall_seconds": 2.547,
+   "cpu_seconds": 2.2031,
+   "output_bytes": 4924325,
+   "peak_memory_bytes": 166346752
+  },
+  {
+   "unit_id": "model:2:lr",
+   "kind": "model",
+   "seed": 2,
+   "model": "lr",
+   "wall_seconds": 2.032,
+   "cpu_seconds": 1.875,
+   "output_bytes": 74441,
+   "peak_memory_bytes": 188665856
+  },
+  {
+   "unit_id": "model:2:dtree",
+   "kind": "model",
+   "seed": 2,
+   "model": "dtree",
+   "wall_seconds": 3.016,
+   "cpu_seconds": 2.8438,
+   "output_bytes": 12027,
+   "peak_memory_bytes": 239173632
+  },
+  {
+   "unit_id": "model:2:iforest",
+   "kind": "model",
+   "seed": 2,
+   "model": "iforest",
+   "wall_seconds": 9.296,
+   "cpu_seconds": 8.875,
+   "output_bytes": 48789,
+   "peak_memory_bytes": 251219968
+  },
+  {
+   "unit_id": "model:2:hgb",
+   "kind": "model",
+   "seed": 2,
+   "model": "hgb",
+   "wall_seconds": 4.266,
+   "cpu_seconds": 3.8906,
+   "output_bytes": 78666,
+   "peak_memory_bytes": 241459200
+  },
+  {
+   "unit_id": "model:2:pca",
+   "kind": "model",
+   "seed": 2,
+   "model": "pca",
+   "wall_seconds": 1.781,
+   "cpu_seconds": 1.4844,
+   "output_bytes": 76113,
+   "peak_memory_bytes": 158978048
+  },
+  {
+   "unit_id": "model:2:ae",
+   "kind": "model",
+   "seed": 2,
+   "model": "ae",
+   "wall_seconds": 7.531,
+   "cpu_seconds": 7.125,
+   "output_bytes": 76558,
+   "peak_memory_bytes": 399118336
+  },
+  {
+   "unit_id": "gen:3",
+   "kind": "gen",
+   "seed": 3,
+   "model": null,
+   "wall_seconds": 1.015,
+   "cpu_seconds": 0.9062,
+   "output_bytes": 2930671,
+   "peak_memory_bytes": 72896512
+  },
+  {
+   "unit_id": "feat:3",
+   "kind": "feat",
+   "seed": 3,
+   "model": null,
+   "wall_seconds": 2.516,
+   "cpu_seconds": 2.2344,
+   "output_bytes": 4924575,
+   "peak_memory_bytes": 165937152
+  },
+  {
+   "unit_id": "model:3:lr",
+   "kind": "model",
+   "seed": 3,
+   "model": "lr",
+   "wall_seconds": 2.016,
+   "cpu_seconds": 1.7812,
+   "output_bytes": 65999,
+   "peak_memory_bytes": 188702720
+  },
+  {
+   "unit_id": "model:3:dtree",
+   "kind": "model",
+   "seed": 3,
+   "model": "dtree",
+   "wall_seconds": 3.031,
+   "cpu_seconds": 2.8281,
+   "output_bytes": 18449,
+   "peak_memory_bytes": 238936064
+  },
+  {
+   "unit_id": "model:3:iforest",
+   "kind": "model",
+   "seed": 3,
+   "model": "iforest",
+   "wall_seconds": 9.546,
+   "cpu_seconds": 9.0312,
+   "output_bytes": 55055,
+   "peak_memory_bytes": 250519552
+  },
+  {
+   "unit_id": "model:3:hgb",
+   "kind": "model",
+   "seed": 3,
+   "model": "hgb",
+   "wall_seconds": 3.765,
+   "cpu_seconds": 3.6875,
+   "output_bytes": 67693,
+   "peak_memory_bytes": 241307648
+  },
+  {
+   "unit_id": "model:3:pca",
+   "kind": "model",
+   "seed": 3,
+   "model": "pca",
+   "wall_seconds": 1.765,
+   "cpu_seconds": 1.5469,
+   "output_bytes": 77473,
+   "peak_memory_bytes": 159985664
+  },
+  {
+   "unit_id": "model:3:ae",
+   "kind": "model",
+   "seed": 3,
+   "model": "ae",
+   "wall_seconds": 7.281,
+   "cpu_seconds": 6.875,
+   "output_bytes": 78477,
+   "peak_memory_bytes": 398823424
+  },
+  {
+   "unit_id": "gen:4",
+   "kind": "gen",
+   "seed": 4,
+   "model": null,
+   "wall_seconds": 1.015,
+   "cpu_seconds": 0.75,
+   "output_bytes": 2931590,
+   "peak_memory_bytes": 73289728
+  },
+  {
+   "unit_id": "feat:4",
+   "kind": "feat",
+   "seed": 4,
+   "model": null,
+   "wall_seconds": 2.281,
+   "cpu_seconds": 1.9531,
+   "output_bytes": 4924101,
+   "peak_memory_bytes": 165449728
+  },
+  {
+   "unit_id": "model:4:lr",
+   "kind": "model",
+   "seed": 4,
+   "model": "lr",
+   "wall_seconds": 2.031,
+   "cpu_seconds": 1.8438,
+   "output_bytes": 76345,
+   "peak_memory_bytes": 188891136
+  },
+  {
+   "unit_id": "model:4:dtree",
+   "kind": "model",
+   "seed": 4,
+   "model": "dtree",
+   "wall_seconds": 3.015,
+   "cpu_seconds": 2.75,
+   "output_bytes": 15637,
+   "peak_memory_bytes": 238428160
+  },
+  {
+   "unit_id": "model:4:iforest",
+   "kind": "model",
+   "seed": 4,
+   "model": "iforest",
+   "wall_seconds": 11.547,
+   "cpu_seconds": 10.7188,
+   "output_bytes": 59444,
+   "peak_memory_bytes": 251314176
+  },
+  {
+   "unit_id": "model:4:hgb",
+   "kind": "model",
+   "seed": 4,
+   "model": "hgb",
+   "wall_seconds": 4.781,
+   "cpu_seconds": 4.4844,
+   "output_bytes": 86342,
+   "peak_memory_bytes": 241639424
+  },
+  {
+   "unit_id": "model:4:pca",
+   "kind": "model",
+   "seed": 4,
+   "model": "pca",
+   "wall_seconds": 2.032,
+   "cpu_seconds": 1.7344,
+   "output_bytes": 73975,
+   "peak_memory_bytes": 158621696
+  },
+  {
+   "unit_id": "model:4:ae",
+   "kind": "model",
+   "seed": 4,
+   "model": "ae",
+   "wall_seconds": 8.281,
+   "cpu_seconds": 7.9375,
+   "output_bytes": 76728,
+   "peak_memory_bytes": 398888960
+  }
+ ],
+ "per_seed": {
+  "0": {
+   "wall_seconds": 37.515,
+   "cpu_seconds": 34.8907,
+   "output_bytes": 8188627,
+   "units": 8
+  },
+  "1": {
+   "wall_seconds": 33.233000000000004,
+   "cpu_seconds": 31.0469,
+   "output_bytes": 8228952,
+   "units": 8
+  },
+  "2": {
+   "wall_seconds": 31.735,
+   "cpu_seconds": 29.3438,
+   "output_bytes": 8222387,
+   "units": 8
+  },
+  "3": {
+   "wall_seconds": 30.935,
+   "cpu_seconds": 28.890500000000003,
+   "output_bytes": 8218392,
+   "units": 8
+  },
+  "4": {
+   "wall_seconds": 34.983000000000004,
+   "cpu_seconds": 32.172,
+   "output_bytes": 8244162,
+   "units": 8
+  }
+ },
+ "by_kind": {
+  "gen": {
+   "n": 5,
+   "wall_mean": 1.065,
+   "wall_max": 1.266,
+   "cpu_mean": 0.894,
+   "cpu_max": 1.0469,
+   "bytes_mean": 2931325,
+   "peak_memory_max": 73347072
+  },
+  "feat": {
+   "n": 5,
+   "wall_mean": 2.831,
+   "wall_max": 3.781,
+   "cpu_mean": 2.484,
+   "cpu_max": 3.375,
+   "bytes_mean": 4924151,
+   "peak_memory_max": 166346752
+  },
+  "model:lr": {
+   "n": 5,
+   "wall_mean": 2.225,
+   "wall_max": 2.531,
+   "cpu_mean": 2.019,
+   "cpu_max": 2.2969,
+   "bytes_mean": 70027,
+   "peak_memory_max": 188891136
+  },
+  "model:dtree": {
+   "n": 5,
+   "wall_mean": 3.431,
+   "wall_max": 4.297,
+   "cpu_mean": 3.188,
+   "cpu_max": 3.9844,
+   "bytes_mean": 12875,
+   "peak_memory_max": 239173632
+  },
+  "model:iforest": {
+   "n": 5,
+   "wall_mean": 10.0,
+   "wall_max": 11.547,
+   "cpu_mean": 9.475,
+   "cpu_max": 10.7188,
+   "bytes_mean": 52875,
+   "peak_memory_max": 251453440
+  },
+  "model:hgb": {
+   "n": 5,
+   "wall_mean": 4.219,
+   "wall_max": 4.781,
+   "cpu_mean": 3.997,
+   "cpu_max": 4.4844,
+   "bytes_mean": 77547,
+   "peak_memory_max": 241639424
+  },
+  "model:pca": {
+   "n": 5,
+   "wall_mean": 1.828,
+   "wall_max": 2.032,
+   "cpu_mean": 1.584,
+   "cpu_max": 1.7344,
+   "bytes_mean": 75543,
+   "peak_memory_max": 159985664
+  },
+  "model:ae": {
+   "n": 5,
+   "wall_mean": 8.081,
+   "wall_max": 9.782,
+   "cpu_mean": 7.628,
+   "cpu_max": 9.1094,
+   "bytes_mean": 76160,
+   "peak_memory_max": 399372288
+  }
+ },
+ "means_per_seed": {
+  "cpu_seconds": 31.269,
+  "unit_wall_seconds": 33.68,
+  "session_wall_seconds_per_seed": 35.235,
+  "output_bytes": 8220504
+ },
+ "derived_ceilings_S600": {
+  "S": 600,
+  "cpu_ceiling_formula": "3 x mean CPU s per seed x S, capped at 3 x 40 x S",
+  "cpu_ceiling_uncapped": 56283.8,
+  "cpu_ceiling_cap": 72000,
+  "cpu_ceiling_seconds": 56283.8,
+  "cpu_cap_binding": false,
+  "expected_cpu_seconds": 18761.3,
+  "disk_ceiling_formula": "2 x bytes per seed x S",
+  "disk_ceiling_bytes": 9864604800,
+  "expected_output_bytes": 4932302400,
+  "free_space_reserve_bytes": 20000000000,
+  "eta_basis": "A1 controller session wall time per seed (units plus supervisor validation, 1 worker)",
+  "eta_seconds": 21140.9,
+  "eta_hours": 5.87,
+  "watchdog_formula": "1.5 x measured ETA",
+  "whole_run_watchdog_seconds": 31711.3,
+  "per_unit_timeout_seconds": 600,
+  "max_unit_wall_seconds": 11.547,
+  "per_unit_timeout_headroom": 51.96
+ },
+ "template": "RUN_MANIFEST_TEMPLATE_S600.json"
+}

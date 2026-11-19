@@ -1,0 +1,29 @@
+{
+ "at": "2026-11-19T23:28:36+03:00",
+ "tool": "Claude Code (Windows) lead",
+ "model": "claude-opus-5-5 (max)",
+ "host": "author-workstation",
+ "operation_id": "f07-rr001-lock-chain-20261119",
+ "change_id": "MCC-F07-FAULT-TYPE-CONDITIONAL-20261117",
+ "label": "before_lock",
+ "status": "CENTRAL_PRELAUNCH_PASS",
+ "command": "<user-home>\\anaconda3\\python.exe <controlled-workspace>/AkademikAkisMerkezi/Akis1_AnaPipeline/tools/experiment_freeze.py <controlled-workspace>/CALISMALAR/60_GONDERILDI/SCI-f07-telemetry_alarm_xai --phase prelaunch --contract MD/03_experiments/RR001_FREEZE_20261119/EXPERIMENT_FREEZE_CONTRACT.json",
+ "exit_code": 0,
+ "stdout": "PASS experiment freeze PRELAUNCH: <controlled-workspace>\\CALISMALAR\\60_GONDERILDI\\SCI-f07-telemetry_alarm_xai\\MD\\03_experiments\\RR001_FREEZE_20261119\\EXPERIMENT_FREEZE_CONTRACT.json\nNOT: bu yalniz prospective yaridir. Hicbir gate kapanmaz ve final sozlesme dogrulamasinin (terminal provenance, registry, uretilen artifact envanteri) yerine GECMEZ.\n",
+ "stderr": "",
+ "contract": {
+  "path": "MD/03_experiments/RR001_FREEZE_20261119/EXPERIMENT_FREEZE_CONTRACT.json",
+  "sha256": "a9af4d2495ac382d6238cfadbdac0184414b586723b6c0d19766c0c885c2b39c",
+  "size_bytes": 9123
+ },
+ "candidate": {
+  "path": "MD/03_experiments/RR001_FREEZE_20261119/CANDIDATE.json",
+  "sha256": "d90af978c5ab381a0c91894877853d96371b0d1a15bbaab8f13dbbdf6493f884",
+  "size_bytes": 10332
+ },
+ "validator": {
+  "path": "<controlled-workspace>/AkademikAkisMerkezi/Akis1_AnaPipeline/tools/experiment_freeze.py",
+  "sha256": "a57e62f1a74434c1c86cfcdae2a7dff8b1a8e68d4cacedc385e26245f83712c7",
+  "size_bytes": 95700
+ }
+}
