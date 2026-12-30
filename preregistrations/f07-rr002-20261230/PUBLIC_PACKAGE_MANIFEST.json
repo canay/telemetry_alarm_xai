@@ -1,0 +1,44 @@
+{
+ "schema_version": 1,
+ "scope": "Preregistration of the ESA-ADB channel-evidence experiment (F07-RR-002): short text and hashes",
+ "state": "PUBLISHED TEXT",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+   "size_bytes": 8
+  },
+  {
+   "path": "LICENSE",
+   "sha256": "77b0c416b28904375d5b49278712fb8aecd41970f2ad74aaf5f8ccc83e18b166",
+   "size_bytes": 1068
+  },
+  {
+   "path": "PREREGISTRATION.md",
+   "sha256": "03e6714786d772a432c0d253189459e719a75d2a8c709d880cd7f7f4d1dc77a7",
+   "size_bytes": 35677
+  },
+  {
+   "path": "README.md",
+   "sha256": "3e6b2a71e2fe8696cc7fa7d58b69f2e44d0cc2cf83c271c138ebb474d3ff647d",
+   "size_bytes": 1159
+  },
+  {
+   "path": "hashes/BOUND_FILES.tsv",
+   "sha256": "210b6ee6013daa45bcf22a86d595ad386542ad7edd9f661981c61cd6226ef78e",
+   "size_bytes": 2769
+  },
+  {
+   "path": "hashes/ENVIRONMENT.tsv",
+   "sha256": "e1566e59f1bbd26364970cb8a9758fdcf222eec87ac59609862664965de9f547",
+   "size_bytes": 827
+  },
+  {
+   "path": "hashes/PROGRAM_FILES.sha256",
+   "sha256": "69ea62ad393ab7fc7236efe93b434c369b9e2170720c70592a64c740eac459dc",
+   "size_bytes": 21635
+  }
+ ],
+ "data": "none",
+ "results": "none"
+}

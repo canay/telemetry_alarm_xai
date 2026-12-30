@@ -1,0 +1,10 @@
+what	value
+Archive of the benchmark's official Python environment	272d4a2dc3877bba8dc16891cc628bd9f7eaa24659ccb1513d17152f9d0c078e
+Container of Telemanom-ESA (file)	c7eda84443820577f8de974d06f4ee635e411d0f48e47b7997bbc31d43ec39af
+Container of DC-VAE-ESA (image)	a39e39e2f85ff843e02bfac1639c8ae3d20b08b2104201f5fa8c517b36685080
+Container of the step that opens the labels	96e45204e50728b18988705b1629859a002295f940cfdb63f2bfb3b6c25c38e9
+Environment of the SMED arm, container and packages together	8ff7d7bcfc5fd404f48bdc60969215c2a18d9c45e0ce51a49f094dc6fabdebf2
+SMED, authors' repository, commit	ba095353913465c9974c3999ad26fdb3ca93cef9
+Digest of the four main program packages	39a00c1f0c863326aac804978cd716a193335f5e4b60042a35a1bfe4d0611ea9
+Python, NumPy, SciPy of the main run	3.9.0, 1.21.6, 1.11.2
+GPU	Tesla P100-PCIE-16GB
